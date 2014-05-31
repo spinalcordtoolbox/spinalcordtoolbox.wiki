@@ -11,7 +11,6 @@ File name prefix is always ``sct_``
 Use underscores. Don't use capitals. Example: 
 
 * ``sct_split_data.m`` --> :-)
-
 * `sctSplitData.m` --> :-(
 
 ### Attach "spinalcord"
@@ -19,17 +18,14 @@ Use underscores. Don't use capitals. Example:
 If you have to write "spinal cord", attach it together. Example: 
 
 * ``sct_straighten_spinalcord`` -->  :-)
-
 * ``sct_straighten_spinal_cord`` --> :-(
 
 ### Put the verb before the object
 
 * ``sct_register_slicewise.py`` --> :-)
-
 * ``sct_slicewise_register.py`` --> :-(
 
 ### Be explicit
 
 * ``sct_register_to_anat_slicewise.sh`` --> :-)
-
 * ``sct_register.sh`` --> :-(
