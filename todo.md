@@ -1,0 +1,38 @@
+# TODO
+
+In order of priority:
+
+* ADD RESULTS IN TESTING FOR CHECKING INTEGRITY
+* for WarpMultiTransform, create a function to replace NN interpolation with trilinear + thresholding.
+* use segmentation to register template with anat
+* find another location of naming for sct_utils, sct_numbs...
+* improve registration to template. More details [here](reg_to_template)
+* try `antsMotionCorr` for motion correction of DWI data. Example here: http://stnava.github.io/fMRIANTs/
+* develop a method to compute cross-sectional areas on a binary image, following the spinal cord curvature (must take partial volume into account). This module would provide CSAs based on the template registration (comparison with PropSeg results).
+* add denoising: https://github.com/nipy/dipy/blob/master/dipy/denoise/denspeed.pyx
+* Display probabilistic nerve root location on the template as perpendicular planes on the template.
+* Segmentation GM using initialization from AMU template. Two possible methods: (i) Using active shape model (Benjamin), (ii) Use ANTS (label fusion)
+* dmri and fmri slicewise moco with regularization along z and t (spline)
+* disco (revgrad) in python
+
+Good practice:
+
+* create temp folder based on date and time and put everything in there. E.g.: tmp.201404101823 --> see example in `sct_dmri_separate_b0_and_dwi.py`
+* Use environment variable for where the toolbox is, e.g. SCT_DIR (however, bug in my station)
+
+PropSeg:
+
+* comment and rearrange the code (particularly the propagation module)
+	- input: one or two directions of propagation
+	- input: one point instead of three points
+	- input: more parameter settings in the input
+* find cool correlation between spinal cord areas (or UCCA) and anatomical parameters
+
+ITK/VTK in Python
+
+* How to call ITK from Python?
+* utilisation de Cython?
+* Strategy to distribute libraries --> include all?
+* how to find library dependencies?
+* how to distribute a series of program to users: standalone? as a big toolbox? 
+* strategy for installation file
