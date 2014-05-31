@@ -1,7 +1,6 @@
 Convention for commit message:
 
 ```
-
 BUG:   - a change made to fix a runtime issue (crash, segmentation fault, exception, incorrect result)
 REF:   - refactoring (edits that don't impact the execution)
 OPT:   - a performance improvement, optimization
