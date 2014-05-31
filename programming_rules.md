@@ -2,11 +2,11 @@
 
 ## File names
 
-### Rule #1
+### Prefix
 
 File name prefix is always ``sct_``
 
-### Rule #2
+### Use underscore to separate words
 
 Use underscores. Don't use capitals. Example: 
 
@@ -14,7 +14,7 @@ Use underscores. Don't use capitals. Example:
 
 * `sctSplitData.m` --> :-(
 
-### Rule #3
+### Attach "spinalcord"
 
 If you have to write "spinal cord", attach it together. Example: 
 
@@ -22,17 +22,13 @@ If you have to write "spinal cord", attach it together. Example:
 
 * ``sct_straighten_spinal_cord`` --> :-(
 
-### Rule #4
-
-Put the verb before the object. Example: 
+### Put the verb before the object
 
 * ``sct_register_slicewise.py`` --> :-)
 
 * ``sct_slicewise_register.py`` --> :-(
 
-### Rule #5
-
-Be explicit.
+### Be explicit
 
 * ``sct_register_to_anat_slicewise.sh`` --> :-)
 
