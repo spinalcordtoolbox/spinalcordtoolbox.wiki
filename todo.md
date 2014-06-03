@@ -3,6 +3,7 @@
 In order of priority:
 
 * ADD RESULTS IN TESTING FOR CHECKING INTEGRITY
+* change create_package.py for Debian (remove Apple double files)
 * for WarpMultiTransform, create a function to replace NN interpolation with trilinear + thresholding.
 * use segmentation to register template with anat
 * find another location of naming for sct_utils, sct_numbs...
