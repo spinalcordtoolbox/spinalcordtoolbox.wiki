@@ -4,6 +4,7 @@ In order of priority:
 
 * Package creation
     * do not copy the testing folder in /usr/local and make it clear how to use it.
+    * check library existence: check for bash_profile extensively, and delete log file at the beginning
 * ADD RESULTS IN TESTING FOR CHECKING INTEGRITY
 * change create_package.py for Debian (remove Apple double files)
 * for WarpMultiTransform, create a function to replace NN interpolation with trilinear + thresholding.
