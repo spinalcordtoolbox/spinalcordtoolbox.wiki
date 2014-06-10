@@ -4,12 +4,13 @@ In order of priority:
 
 * Package creation
     * do not copy the testing folder in /usr/local and make it clear how to use it.
-    * check library existence: check for bash_profile extensively, and delete log file at the beginning
+    * check library existence: check for bash_profile extensively, delete log file at the beginning and add date after "#SPINALCORDTOOLBOX"
 * installer
     * do not run sct_check_existence... because bad interaction with sudo
-* sct_check_existance
+* sct_check_existence
     * deal with non-OSX OS for bash_profile (cshrc) and c3d installation
 * ADD RESULTS IN TESTING FOR CHECKING INTEGRITY
+* fix uncomplete segmentation problem on sct_straighten_spinalcord
 * change create_package.py for Debian (remove Apple double files)
 * for WarpMultiTransform, create a function to replace NN interpolation with trilinear + thresholding.
 * use segmentation to register template with anat
@@ -28,8 +29,14 @@ Good practice:
 * create temp folder based on date and time and put everything in there. E.g.: tmp.201404101823 --> see example in `sct_dmri_separate_b0_and_dwi.py`
 * Use environment variable for where the toolbox is, e.g. SCT_DIR (however, bug in my station)
 
-PropSeg:
+PropSeg (and relatives):
 
+* add -init option to sct_detect_spinalcord
+* add -init option to PropSeg when using centerline input
+* fix the random error (probably due to optimizer's initialization...)
+* improve stability
+* add regularization on surface deformation (minimization of the first derivative)
+* fix the documentation about dimensions on binaries
 * comment and rearrange the code (particularly the propagation module)
 	- input: one or two directions of propagation
 	- input: one point instead of three points
