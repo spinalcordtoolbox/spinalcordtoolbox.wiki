@@ -33,6 +33,7 @@ Good practice:
 
 PropSeg (and relatives):
 
+* fix the spinal cord detection module problem -> gap?
 * add -init option to sct_detect_spinalcord
 * add -init option to PropSeg when using centerline input
 * fix the random error (probably due to optimizer's initialization...)
