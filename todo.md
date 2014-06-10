@@ -7,6 +7,7 @@ In order of priority:
     * check library existence: check for bash_profile extensively, delete log file at the beginning and add date after "#SPINALCORDTOOLBOX"
 * installer
     * do not run sct_check_existence... because bad interaction with sudo
+    * check for NeuroDebian-style installation of FSL -> http://lcni.uoregon.edu/mediawiki/index.php/.bash_profile
 * sct_check_existence
     * deal with non-OSX OS for bash_profile (cshrc) and c3d installation
 * ADD RESULTS IN TESTING FOR CHECKING INTEGRITY
