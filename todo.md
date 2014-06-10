@@ -8,6 +8,7 @@ In order of priority:
 * installer
     * do not run sct_check_existence... because bad interaction with sudo
     * check for NeuroDebian-style installation of FSL -> http://lcni.uoregon.edu/mediawiki/index.php/.bash_profile
+    * replace "source .bash_profile" by ". .bash_profile"
 * sct_check_existence
     * deal with non-OSX OS for bash_profile (cshrc) and c3d installation
 * ADD RESULTS IN TESTING FOR CHECKING INTEGRITY
