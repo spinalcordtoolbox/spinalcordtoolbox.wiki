@@ -1,11 +1,12 @@
 # TODO
 
+** PLEASE NOW USE THIS LINK: https://www.nitrc.org/pm/task.php?group_id=831&group_project_id=1521 **
+
 In order of priority:
 
 * Package creation
     * do not copy the testing folder in /usr/local and make it clear how to use it.
     * check library existence: check for bash_profile extensively, delete log file at the beginning and add date after "#SPINALCORDTOOLBOX"
-* warp_atlas_to_metric: also warp spinal levels
 * installer
     * do not run sct_check_existence... because bad interaction with sudo
     * check for NeuroDebian-style installation of FSL -> http://lcni.uoregon.edu/mediawiki/index.php/.bash_profile
