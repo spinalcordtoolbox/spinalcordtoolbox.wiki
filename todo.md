@@ -9,6 +9,12 @@ In order of priority:
     * do not run sct_check_existence... because bad interaction with sudo
     * check for NeuroDebian-style installation of FSL -> http://lcni.uoregon.edu/mediawiki/index.php/.bash_profile
     * replace "source .bash_profile" by ". .bash_profile"
+* INST: automatic update / installation of patches
+    * if users finds a bug, we fix it and update the version: X.X.+1. Then we give the user a patch that:
+       * compare his version and the latest version
+       * download the appropriate patches (curl or wget)
+       * replace his current files (use sudo and chmod 775)
+       * update his version.txt file
 * sct_check_existence
     * deal with non-OSX OS for bash_profile (cshrc) and c3d installation
 * ADD RESULTS IN TESTING FOR CHECKING INTEGRITY
