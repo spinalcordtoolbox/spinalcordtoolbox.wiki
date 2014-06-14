@@ -1,11 +1,11 @@
 ## BETA VERSIONS
 
-[spinalcordtoolbox_v0.7.0_debian7.5 (2014-06-14)]()
-[spinalcordtoolbox_v0.7.0_debian7.5 (2014-06-14)]()
+[spinalcordtoolbox_v0.7.0_osx (2014-06-14)](https://www.dropbox.com/s/65mkn43en4qkoxs/spinalcordtoolbox_v0.7.0_osx.tar.gz)\\
+[spinalcordtoolbox_v0.7.0_debian (2014-06-14)](https://www.dropbox.com/s/04pedmflctxs1yk/spinalcordtoolbox_v0.7.0_debian.tar.gz)
   - NEW: dMRI moco
   - INST: libraries are now statically compiled
 
-[spinalcordtoolbox_v0.6_debian7.5 (2014-06-13)](https://www.dropbox.com/s/22ujqywogzh1t2d/spinalcordtoolbox_v0.6_debian7.5.tar.gz)
+[spinalcordtoolbox_v0.6_debian (2014-06-13)](https://www.dropbox.com/s/22ujqywogzh1t2d/spinalcordtoolbox_v0.6_debian7.5.tar.gz)
 [spinalcordtoolbox_v0.6_osx (2014-06-13)](https://www.dropbox.com/s/lrxf6in4uxmk3pv/spinalcordtoolbox_v0.6_osx.tar.gz)
   - Debian + OSX binaries
   - BUG: fixed registration2template issue when labels were larger than 9
