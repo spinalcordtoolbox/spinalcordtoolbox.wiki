@@ -10,3 +10,6 @@ MAC OS X (10.8)
 
     Darwin STATION-NAME 12.5.0 Darwin Kernel Version 12.5.0: Sun Sep 29 13:33:47 PDT 2013; root:xnu-2050.48.12~1/RELEASE_X86_64 x86_64
 
+LINUX UBUNTU (12.04)
+
+    Linux STATION-NAME 3.11.0-15-generic #25~precise1-Ubuntu SMP Thu Jan 30 17:39:31 UTC 2014 x86_64 x86_64 x86_64 GNU/Linux
