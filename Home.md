@@ -5,3 +5,4 @@ Welcome to the spinalcordtoolbox wiki!
 * [GIT commit rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
 * [Releases](https://github.com/neuropoly/spinalcordtoolbox/wiki/releases)
 * [Testing](https://github.com/neuropoly/spinalcordtoolbox/wiki/testing)
+* [Notes](https://github.com/neuropoly/spinalcordtoolbox/wiki/notes)
