@@ -1,5 +1,15 @@
 ## BETA VERSIONS
 
+[spinalcordtoolbox_v0.7.0_debian7.5 (2014-06-14)]()
+[spinalcordtoolbox_v0.7.0_debian7.5 (2014-06-14)]()
+  - NEW: dMRI moco
+  - INST: libraries are now statically compiled
+
+[spinalcordtoolbox_v0.6_debian7.5 (2014-06-13)](https://www.dropbox.com/s/22ujqywogzh1t2d/spinalcordtoolbox_v0.6_debian7.5.tar.gz)
+[spinalcordtoolbox_v0.6_osx (2014-06-13)](https://www.dropbox.com/s/lrxf6in4uxmk3pv/spinalcordtoolbox_v0.6_osx.tar.gz)
+  - Debian + OSX binaries
+  - BUG: fixed registration2template issue when labels were larger than 9
+
 [spinalcordtoolbox_v0.5 (2014-06-03)](https://www.dropbox.com/s/333bfec3wamwn9x/spinalcordtoolbox_v0.5.tar.gz)
   - now possible to get both template2EPI and EPI2template warping fields
   - fixed major bug in registration (labels were cropped)
