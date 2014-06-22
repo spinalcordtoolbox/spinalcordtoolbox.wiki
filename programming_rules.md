@@ -1,5 +1,7 @@
 # Programming rules
 
+Please follow the PEP8 rules defined here: http://legacy.python.org/dev/peps/pep-0008/#whitespace-in-expressions-and-statements
+
 ## File names
 
 ### Prefix
