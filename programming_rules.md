@@ -6,7 +6,8 @@ Please follow the PEP8 rules defined here: http://legacy.python.org/dev/peps/pep
 
 ### Maximum Line Length
 
-Please use maximum line length of 120 characters (even though PEP8 suggests 80).
+In the code: 120 characters (even though PEP8 suggests 80).
+For the user (e.g. in usage()): 100 characters.
 
 ## File names
 
