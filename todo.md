@@ -1,5 +1,7 @@
 # TODO
 
+PLEASE DO NOT USE THIS PAGE ANY MORE-- USE THE "GIT ISSUES" INSTEAD.
+
 In order of priority:
 
 * Package creation
