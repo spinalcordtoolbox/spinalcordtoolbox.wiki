@@ -1,5 +1,10 @@
 # Testing
 
+## Testing account at NeuroPoly
+
+  - username: sct
+  - password: sct
+
 ## Location of data
 
 new repository on github?
