@@ -2,8 +2,7 @@
 
 ## Testing account at NeuroPoly
 
-  - username: sct
-  - password: sct
+  - username/password: sct/sct
 
 ## Location of data
 
