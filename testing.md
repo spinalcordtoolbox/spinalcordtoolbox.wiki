@@ -3,7 +3,7 @@
 ## Testing account at NeuroPoly
 
   - computer: pass
-  - username/password: sct/sct (admin account)
+  - username/password: sct/sct33 (admin account)
 
 ## Location of data
 
