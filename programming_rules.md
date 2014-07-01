@@ -2,6 +2,12 @@
 
 Please follow the PEP8 rules defined here: http://legacy.python.org/dev/peps/pep-0008/
 
+## Code rules
+
+### Maximum Line Length
+
+Please use maximum line length of 120 characters (even though PEP8 suggests 80).
+
 ## File names
 
 ### Prefix
