@@ -13,7 +13,8 @@ Please follow the PEP8 rules defined here: http://legacy.python.org/dev/peps/pep
 
 ### Prefix
 
-File name prefix is always ``sct_``
+File prefix for users function: ``sct_`` (e.g., sct_register_multimodal.py)
+File prefix for internal use: ``isct_`` (e.g., isct_utils.py)
 
 ### Use underscore to separate words
 
