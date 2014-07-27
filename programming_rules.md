@@ -1,8 +1,8 @@
 # Programming rules
 
 - Please follow the [PEP8 rules](http://legacy.python.org/dev/peps/pep-0008/).
-- Example of nice code: https://svn.enthought.com/enthought/browser/sandbox/docs/coding_standard.py
-- Very good coding rules and general git procedure: http://scikit-learn.org/stable/developers/index.html#git-repo
+- [Example of nice code](https://svn.enthought.com/enthought/browser/sandbox/docs/coding_standard.py)
+- [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
 
 ## Code rules
 
