@@ -10,3 +10,5 @@ TEST:  - for adding or changing tests
 DEV:   - related to development (under /dev folder)
 INST:  - a modification in the installation/package creation of the toolbox
 ```
+
+Git doc: http://git-scm.com/documentation
