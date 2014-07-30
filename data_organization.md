@@ -16,5 +16,4 @@ Please respect the following path/file naming:
         - mt1.nii.gz
         - mtr.nii.gz
 
-An example batch to process multi-parametric data can be found [here](    [batch_process.sh](https://github.com/neuropoly/spinalcordtoolbox/blob/master/batch_processing.sh)
-)
+An example batch to process multi-parametric data can be found [here](https://github.com/neuropoly/spinalcordtoolbox/blob/master/batch_processing.sh)
