@@ -3,6 +3,7 @@
 Please respect the following path/file naming:
 
 - subject_x/
+    [batch_process.sh](URL)
     - t1/
         - t1.nii.gz
     - t2/
