@@ -19,3 +19,16 @@ LINUX UBUNTU (12.04)
 - http://surfer.nmr.mgh.harvard.edu/fswiki/Download
 - http://martinos.org/mne/stable/index.html
 - http://lcni.uoregon.edu/~jolinda/MRIConvert/
+
+## FSL dependencies
+
+- flirt
+- fslmaths
+- fslsplit
+- fslmerge
+- fslswapdim
+- fslroi
+- fslcpgeom
+- fslorient
+- fslsize
+- fslview
