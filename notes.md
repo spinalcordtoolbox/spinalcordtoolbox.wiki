@@ -13,3 +13,8 @@ MAC OS X (10.8)
 LINUX UBUNTU (12.04)
 
     Linux STATION-NAME 3.11.0-15-generic #25~precise1-Ubuntu SMP Thu Jan 30 17:39:31 UTC 2014 x86_64 x86_64 x86_64 GNU/Linux
+
+## Nice open source software
+
+- http://surfer.nmr.mgh.harvard.edu/fswiki/Download
+- http://martinos.org/mne/stable/index.html
