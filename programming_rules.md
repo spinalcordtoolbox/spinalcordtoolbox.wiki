@@ -1,6 +1,7 @@
 # Programming rules
 
 - Please follow the [PEP8 rules](http://legacy.python.org/dev/peps/pep-0008/).
+- [Variable names and flags](https://github.com/neuropoly/spinalcordtoolbox/wiki/programming_rules/variables)
 - [Example of nice code](https://svn.enthought.com/enthought/browser/sandbox/docs/coding_standard.py)
 - [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
 
