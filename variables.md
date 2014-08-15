@@ -1,5 +1,8 @@
 # Common variables, class and flags
 
+## example file
+sct_dmri_separate_b0_and_dwi
+
 ## Classes
 
 ```python
