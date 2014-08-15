@@ -14,7 +14,7 @@ class param:
 
 ## usage()
 
-````
+```python
 def usage():
     print """
 """+os.path.basename(__file__)+"""
@@ -43,5 +43,5 @@ EXAMPLE
 
     #Exit Program
     sys.exit(2)
-````
+```
 
