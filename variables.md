@@ -2,13 +2,13 @@
 
 ## Classes
 
-````
+```python
 class param:
     def __init__(self):
         self.debug = 0
         self.remove_tmp_files = 1
         self.verbose = 1
-````
+```
 
 ## Flags
 
