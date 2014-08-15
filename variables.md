@@ -10,15 +10,13 @@ class param:
         self.verbose = 1
 ```
 
-## Flags
-
-## usage()
+## Usage & common flags 
 
 ```python
 def usage():
     print """
 """+os.path.basename(__file__)+"""
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 Part of the Spinal Cord Toolbox <https://sourceforge.net/projects/spinalcordtoolbox>
 
 DESCRIPTION
