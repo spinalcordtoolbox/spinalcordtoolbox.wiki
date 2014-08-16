@@ -1,5 +1,9 @@
 # Common variables, class and flags
 
+## Variables
+
+For iteration, use ```i``` followed by meaningful character. Example, if you loop across z, then call your iterative variable ```iz```.
+
 ## Classes
 
 ```python
