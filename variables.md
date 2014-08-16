@@ -1,8 +1,5 @@
 # Common variables, class and flags
 
-## example file
-[sct_dmri_separate_b0_and_dwi](https://github.com/neuropoly/spinalcordtoolbox/blob/master/scripts/sct_dmri_separate_b0_and_dwi.py)
-
 ## Classes
 
 ```python
