@@ -34,9 +34,10 @@ MANDATORY ARGUMENTS
   -b <bvecs>       bvecs file
 
 OPTIONAL ARGUMENTS
-  -o <output>      output folder
-  -v {0,1}         verbose. Default="""+str(param.verbose)+"""
+  -o <output>      output folder (or file name)
+  -p {nn,trilinear,spline}  interpolation method.
   -r {0,1}         remove temporary files. Default="""+str(param.remove_tmp_files)+"""
+  -v {0,1}         verbose. Default="""+str(param.verbose)+"""
   -h               help. Show this message
 
 EXAMPLE
