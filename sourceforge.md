@@ -14,3 +14,8 @@ Run these two commands:
   ssh jcohenadad,spinalcordtoolbox@shell.sourceforge.net create
   ssh jcohenadad,spinalcordtoolbox@shell.sourceforge.net
 ~~~~
+Then go to folder hosting project files:
+~~~~
+  /home/frs/project/spinalcordtoolbox
+~~~~
+
