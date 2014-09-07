@@ -9,6 +9,8 @@ Example:
 
 ## Connect via ssh
 
+Run these two commands:
 ~~~~
+  ssh jcohenadad,spinalcordtoolbox@shell.sourceforge.net create
   ssh jcohenadad,spinalcordtoolbox@shell.sourceforge.net
 ~~~~
