@@ -4,6 +4,7 @@ Welcome to the spinalcordtoolbox wiki!
 * [Programming rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/programming_rules)
 * [Data organization](https://github.com/neuropoly/spinalcordtoolbox/wiki/data_organization)
 * [GIT commit rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
+* [Issues rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/issues_rules)
 * [Testing](https://github.com/neuropoly/spinalcordtoolbox/wiki/testing)
 * [Notes](https://github.com/neuropoly/spinalcordtoolbox/wiki/notes)
 * [SourceForge](https://github.com/neuropoly/spinalcordtoolbox/wiki/sourceforge)
