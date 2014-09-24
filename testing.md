@@ -5,9 +5,9 @@
   - computer: pass
   - username/password: sct/sct33 (local admin account)
 
-## Location of data
+## Testing data
 
-new repository on github?
+https://bitbucket.org/neuropoly/spinalcordtoolbox_data
 
 ## TODO
 
