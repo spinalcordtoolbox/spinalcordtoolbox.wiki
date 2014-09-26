@@ -11,6 +11,7 @@ Light testing data to use for Travis, users and developers.
 ~~~~
 git clone https://github.com/neuropoly/sct_testing_data.git
 ~~~~
+Environment variable: **SCT_TESTING_DATA_DIR** (update your .bash_profile)
 
 ## TODO
 
