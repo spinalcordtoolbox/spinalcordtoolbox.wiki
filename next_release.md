@@ -1,6 +1,16 @@
-# TODO
 
-PLEASE DO NOT USE THIS PAGE ANY MORE-- USE THE "GIT ISSUES" INSTEAD.
+1.1
+* integrate moco from brian avants (julien CA)
+* integrate new testing environment (augustin)
+* improved smoothing for straighten spinal cord (augustin)
+* propseg: issue #147, 
+* sct_check_integrity (ben)
+
+Future release
+* manage mailing lists of users.
+* spinal levels and fMRI
+* web interface
+
 
 In order of priority:
 
