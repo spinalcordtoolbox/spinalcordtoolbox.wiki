@@ -1,4 +1,3 @@
-
 1.1
 * integrate moco from brian avants (julien CA)
 * integrate new testing environment (augustin)
@@ -7,6 +6,8 @@
 * sct_check_integrity (ben)
 
 Future release
+* make our own parser
+  * use binary for remove_temp_file, verbose, etc.
 * manage mailing lists of users.
 * spinal levels and fMRI
 * web interface
