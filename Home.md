@@ -3,6 +3,7 @@ Welcome to the spinalcordtoolbox wiki!
 * [TODO](https://github.com/neuropoly/spinalcordtoolbox/wiki/todo)
 * [Programming rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/programming_rules)
 * [Data organization](https://github.com/neuropoly/spinalcordtoolbox/wiki/data_organization)
+* [Binaries](https://github.com/neuropoly/spinalcordtoolbox/wiki/binaries)
 * [GIT commit rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
 * [Branches](https://github.com/neuropoly/spinalcordtoolbox/wiki/branches)
 * [Issues rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/issues_rules)
