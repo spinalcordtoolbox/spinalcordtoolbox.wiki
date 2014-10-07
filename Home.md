@@ -1,6 +1,6 @@
 Welcome to the spinalcordtoolbox wiki!
 
-* [TODO](https://github.com/neuropoly/spinalcordtoolbox/wiki/todo)
+* [TODO for next release](https://github.com/neuropoly/spinalcordtoolbox/wiki/next_release)
 * [Programming rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/programming_rules)
 * [Data organization](https://github.com/neuropoly/spinalcordtoolbox/wiki/data_organization)
 * [Binaries](https://github.com/neuropoly/spinalcordtoolbox/wiki/binaries)
