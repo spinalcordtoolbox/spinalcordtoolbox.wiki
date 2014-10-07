@@ -14,8 +14,7 @@ Future release
 
 
 In order of priority:
-* use python environment variable that goes to /scripts for easier importation of sct_utils.
-  * to avoid doing that: `sys.path.append(path_sct + '/scripts')`
+* use python environment variable that goes to /scripts for easier importation of sct_utils to avoid doing that: `sys.path.append(path_sct + '/scripts')`
 * remove Apple double files
 * for WarpMultiTransform, create a function to replace NN interpolation with trilinear + thresholding.
 * improve registration to template. More details [here](reg_to_template)
