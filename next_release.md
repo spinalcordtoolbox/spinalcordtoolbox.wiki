@@ -1,4 +1,5 @@
 1.1
+* do we need to add empty file "__init.py__" in scripts? see: http://stackoverflow.com/questions/4142151/python-how-to-import-the-class-within-the-same-directory-or-sub-directory
 * integrate moco from brian avants (julien CA)
 * integrate new testing environment (augustin)
 * improved smoothing for straighten spinal cord (augustin)
