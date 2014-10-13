@@ -6,7 +6,7 @@
   -m <mask>        mask file
   -o <output>      output folder (or file name)
   -p {nn,trilinear,spline}  interpolation method.
-  -r {0,1}         remove temporary files. Default="""+str(param.remove_tmp_files)+"""
-  -v {0,1}         verbose. Default="""+str(param.verbose)+"""
+  -r {0,1}         remove temporary files.
+  -v {0,1}         verbose.
   -h               help. Show this message
 ```
