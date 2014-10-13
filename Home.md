@@ -1,7 +1,7 @@
 Welcome to the spinalcordtoolbox wiki!
 
 * [TODO for next release](https://github.com/neuropoly/spinalcordtoolbox/wiki/next_release)
-* [Programming rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/programming_rules)
+* Programming rules
   * [file names](https://github.com/neuropoly/spinalcordtoolbox/wiki/file_name)
   * [variable names & classes](https://github.com/neuropoly/spinalcordtoolbox/wiki/variables)
   * [flags](https://github.com/neuropoly/spinalcordtoolbox/wiki/flags)
