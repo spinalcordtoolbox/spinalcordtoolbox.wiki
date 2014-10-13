@@ -2,10 +2,11 @@ Welcome to the spinalcordtoolbox wiki!
 
 * [TODO for next release](https://github.com/neuropoly/spinalcordtoolbox/wiki/next_release)
 * [Programming rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/programming_rules)
-  * [PEP8 rules](http://legacy.python.org/dev/peps/pep-0008/)
   * [file names](https://github.com/neuropoly/spinalcordtoolbox/wiki/file_name)
   * [variable names & classes](https://github.com/neuropoly/spinalcordtoolbox/wiki/variables)
   * [flags](https://github.com/neuropoly/spinalcordtoolbox/wiki/flags)
+  * [editing](https://github.com/neuropoly/spinalcordtoolbox/wiki/editing)
+  * [PEP8 rules](http://legacy.python.org/dev/peps/pep-0008/)
   * [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
   * [Example file](https://github.com/neuropoly/spinalcordtoolbox/blob/master/scripts/sct_dmri_separate_b0_and_dwi.py)
 * [Data organization](https://github.com/neuropoly/spinalcordtoolbox/wiki/data_organization)
