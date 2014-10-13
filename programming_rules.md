@@ -1,10 +1,4 @@
-# Programming rules
-
-- Please follow the [PEP8 rules](http://legacy.python.org/dev/peps/pep-0008/).
-- [Example file](https://github.com/neuropoly/spinalcordtoolbox/blob/master/scripts/sct_dmri_separate_b0_and_dwi.py)
-- [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
-
-## Code rules
+## General rules
 
 ### Maximum Line Length
 
