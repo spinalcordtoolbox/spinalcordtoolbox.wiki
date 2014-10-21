@@ -3,7 +3,6 @@ Welcome to the spinalcordtoolbox wiki!
 ### General organization
 
 * [TODO for next release](https://github.com/neuropoly/spinalcordtoolbox/wiki/next_release)
-(https://github.com/neuropoly/spinalcordtoolbox/blob/master/scripts/sct_dmri_separate_b0_and_dwi.py)
 * [Data organization](https://github.com/neuropoly/spinalcordtoolbox/wiki/data_organization)
 * [Binaries](https://github.com/neuropoly/spinalcordtoolbox/wiki/binaries)
 * [GIT commit rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
