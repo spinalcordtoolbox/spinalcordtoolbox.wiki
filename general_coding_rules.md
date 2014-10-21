@@ -22,7 +22,7 @@ example from sct_create_mask:
         opts, args = getopt.getopt(sys.argv[1:], 'hf:i:m:o:r:s:v:')
     except getopt.GetoptError:
         usage()
-    if not args:
+    if not opts:
         usage()
     for opt, arg in opts:
         if opt == '-h':
