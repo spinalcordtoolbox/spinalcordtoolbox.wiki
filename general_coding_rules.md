@@ -10,6 +10,11 @@
 - usage()
   - refer to param_default
 
+### usage() & errors
+- if user enters -h --> usage() without error
+- if user enters no parameter --> usage() without error
+- if user enters params that are wrong --> usage() with error.
+
 ### modules
 
 
