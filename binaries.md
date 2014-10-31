@@ -20,4 +20,4 @@ terminal.   then:
 make -j 4
 ~~~
 
-to update an existing ANTs install, go to the ANTs directory and type `git pull origin master`
+to update an existing ANTs install, delete the `antsbin` folder, go to the ANTs directory and type `git pull origin master`. Then do what is described above.
