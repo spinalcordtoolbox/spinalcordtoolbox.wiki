@@ -3,6 +3,7 @@ Convention for commit message:
 ```
 BUG:   - a change made to fix a runtime issue (crash, segmentation fault, exception, incorrect result)
 OPT:   - a performance improvement, optimization, enhancement
+BIN:   - binaries
 NEW:   - new functionality added to the project (e.g., new function)
 REF:   - refactoring (edits that don't impact the execution)
 DOC:   - changes not related to the code (comments, documentation, removing/renaming file, ...).
