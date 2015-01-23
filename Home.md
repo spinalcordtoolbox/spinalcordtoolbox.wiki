@@ -9,6 +9,7 @@ Welcome to the spinalcordtoolbox wiki!
 * [Branches](https://github.com/neuropoly/spinalcordtoolbox/wiki/branches)
 * [Issues rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/issues_rules)
 * [Testing](https://github.com/neuropoly/spinalcordtoolbox/wiki/testing)
+* [Patches naming rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/patches_names)
 * [Notes](https://github.com/neuropoly/spinalcordtoolbox/wiki/notes)
 * [SourceForge](https://github.com/neuropoly/spinalcordtoolbox/wiki/sourceforge)
 
