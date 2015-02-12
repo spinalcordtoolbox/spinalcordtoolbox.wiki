@@ -2,7 +2,6 @@ Welcome to the spinalcordtoolbox wiki!
 
 ### General organization
 
-* [TODO for next release](https://github.com/neuropoly/spinalcordtoolbox/wiki/next_release)
 * [Data organization](https://github.com/neuropoly/spinalcordtoolbox/wiki/data_organization)
 * [Binaries](https://github.com/neuropoly/spinalcordtoolbox/wiki/binaries)
 * [GIT commit rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
