@@ -11,7 +11,7 @@
   -r {0,1}         remove temporary files.
   -s <seg>         segmentation file
   -t <path_template>  Path to template.
-  -v {0,1}         verbose.
+  -v {0,1,2,3}     Verbose. 0: nothing. 1: small. 2: extended. 3: fig.
   -w <warp>        warping field
   -h               help. Show this message
 ~~~
