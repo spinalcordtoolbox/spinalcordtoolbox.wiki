@@ -1,12 +1,13 @@
 ## Issues
 
+### Report an issue
 When reporting issue, **always** indicate: data, syntax and error.
-
 Example here: https://github.com/neuropoly/spinalcordtoolbox/issues/79
 
-Please also indicate issue number in the commit.
-
-DO NOT close issue by yourself-- please send me an email first. The issue will be closed when changes are pushed to master (not your branch).
+### Solve an issue
+  - NEVER solve an issue directly on Master (except for minor issues). Instead, open a Branch (see below)
+  - Fix the issue on your branch, and indicate issue number in the commit.
+  - DO NOT close issue by yourself. Send an email to the project manager first (Benjamin or Julien). The issue will then be closed when changes are pushed to master.
 
 ## Branches
 
