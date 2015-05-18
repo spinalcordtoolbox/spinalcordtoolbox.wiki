@@ -5,7 +5,7 @@ Welcome to the spinalcordtoolbox wiki!
 * [Installation for the developer](https://github.com/neuropoly/spinalcordtoolbox/wiki/installation_dev)
 * [Data organization](https://github.com/neuropoly/spinalcordtoolbox/wiki/data_organization)
 * [Binaries](https://github.com/neuropoly/spinalcordtoolbox/wiki/binaries)
-* [GIT commit rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
+* [GIT rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
 * [Branches](https://github.com/neuropoly/spinalcordtoolbox/wiki/branches)
 * [Issues rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/issues_rules)
 * [Testing](https://github.com/neuropoly/spinalcordtoolbox/wiki/testing)
