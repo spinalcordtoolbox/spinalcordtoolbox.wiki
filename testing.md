@@ -6,7 +6,7 @@
   - Installation user: sct/sct33
 
 **ferguson (Debian)**
-  - Installation user: sct/sct33
+  - Installation user: sct/sct333
   - Installation developer: neuropoly/___
 
 ## Testing data (light)
