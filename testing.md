@@ -1,9 +1,14 @@
 # Testing
 
-## Testing account at NeuroPoly
+## Testing computers at NeuroPoly
 
+### OSX Maverick
   - computer: pass
-  - username/password: sct/sct33 (local admin account)
+  - username/password: sct/sct33
+
+### Debian
+  - computer: ferguson
+  - username/password: sct/sct33
 
 ## Testing data (light)
 
