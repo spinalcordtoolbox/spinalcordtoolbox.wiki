@@ -2,13 +2,12 @@
 
 ## Testing computers at NeuroPoly
 
-### OSX Maverick
-  - computer: pass
-  - username/password: sct/sct33
+**pass (OSX Maverick)
+  - Installation user: sct/sct33
 
-### Debian
-  - computer: ferguson
-  - username/password: sct/sct33
+**ferguson (Debian)**
+  - Installation user: sct/sct33
+  - Installation developer: neuropoly/___
 
 ## Testing data (light)
 
