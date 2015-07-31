@@ -2,7 +2,7 @@
 
 ## Testing computers at NeuroPoly
 
-**pass (OSX Maverick)
+**pass (OSX Maverick)**
   - Installation user: sct/sct33
 
 **ferguson (Debian)**
