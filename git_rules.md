@@ -2,7 +2,7 @@
 
 #### Report an issue
 When reporting issue, **always** indicate: data, syntax and error.
-Example here: https://github.com/neuropoly/spinalcordtoolbox/issues/79
+Example here: https://github.com/neuropoly/spinalcordtoolbox/issues/444
 
 #### Solve an issue
   - NEVER solve an issue directly on Master (except for minor issues). Instead, open a Branch (see below)
