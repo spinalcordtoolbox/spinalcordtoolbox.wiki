@@ -6,8 +6,6 @@ Welcome to the spinalcordtoolbox wiki!
 * [Data organization](https://github.com/neuropoly/spinalcordtoolbox/wiki/data_organization)
 * [Binaries](https://github.com/neuropoly/spinalcordtoolbox/wiki/binaries)
 * [GIT rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
-* [Branches](https://github.com/neuropoly/spinalcordtoolbox/wiki/branches)
-* [Issues rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/issues_rules)
 * [Testing](https://github.com/neuropoly/spinalcordtoolbox/wiki/testing)
 * [Patches naming rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/patches_names)
 * [Notes](https://github.com/neuropoly/spinalcordtoolbox/wiki/notes)
