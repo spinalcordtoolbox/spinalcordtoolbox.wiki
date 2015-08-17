@@ -1,3 +1,11 @@
+## Branches
+- **master**: used for releases. Nobody (except Benjamin and Julien) should push on this branch.
+- **dev**: default branch used for development. Please use "pull requests" instead of "merge" if you wish to submit large changes to this branch.
+- FOR PROJECTS: "yourInitials_project". Example: ``jca_moco``, ``bdl_propsegImprovements``
+- FOR ISSUES: "issue_XXX". Example: ``issue_345``
+
+Please delete branches that you don't use anymore
+
 ## Issues
 
 #### Report an issue
@@ -8,14 +16,6 @@ Example here: https://github.com/neuropoly/spinalcordtoolbox/issues/444
   - NEVER solve an issue directly on Master (except for minor issues). Instead, open a Branch (see below)
   - Fix the issue on your branch, and indicate issue number in the commit.
   - DO NOT close issue by yourself. Send an email to the project manager first (Benjamin or Julien). The issue will then be closed when changes are pushed to master.
-
-## Branches
-
-- Name of branch:
-  - FOR PROJECTS: "yourInitials_project". Example: ``jca_moco``, ``bdl_propsegImprovements``
-  - FOR ISSUES: "issue_XXX". Example: ``issue_345``
-- Delete branches that you don't use anymore
-
 
 ## Commit message
 
