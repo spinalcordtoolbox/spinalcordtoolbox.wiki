@@ -1,5 +1,5 @@
 ## Branches
-- **master**: used for releases. Nobody (except Benjamin and Julien) should push on this branch.
+- **master**: used for releases. Nobody (except Benjamin and Julien) should push on this branch. If you push by mistake, please let us know.
 - **dev**: default branch used for development. Please use "pull requests" instead of "merge" if you wish to submit large changes to this branch.
 - FOR PROJECTS: "yourInitials_project". Example: ``jca_moco``, ``bdl_propsegImprovements``
 - FOR ISSUES: "issue_XXX". Example: ``issue_345``
