@@ -1,6 +1,4 @@
-# Testing
-
-## Testing computers at NeuroPoly
+# Testing computers at NeuroPoly
 
 **pass (OSX Maverick)**
   - Installation user: sct/sct33
@@ -9,7 +7,9 @@
   - Installation user: sct/sct333
   - Installation developer: neuropoly/___
 
-## Testing data (light)
+# Testing datasets
+
+## Light data
 
 Light testing data to use for Travis, users and developers.
 ~~~~
@@ -17,7 +17,13 @@ git clone https://github.com/neuropoly/sct_testing_data.git
 ~~~~
 Environment variable: **SCT_TESTING_DATA_DIR**
 
-## TODO
+## Large dataset
+
+~~~~
+data_shared/sct_testing
+~~~~
+
+# TODO
 
 sct_register_to_template
   - data with labels 2-9, 2-10, 3-11, 2-5-9, 2-5-10, 2-20
