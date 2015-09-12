@@ -4,7 +4,8 @@
 - FOR PROJECTS: "yourInitials_project". Example: ``jca_moco``, ``bdl_propsegImprovements``
 - FOR ISSUES: "issue_XXX". Example: ``issue_345``
 
-Please delete branches that you don't use anymore
+Please delete branches that you don't use anymore. More info about branch management here:
+https://github.com/neuropoly/spinalcordtoolbox/issues/443
 
 ## Issues
 
