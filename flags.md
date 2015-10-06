@@ -6,7 +6,7 @@
   -l <labels>      labels
   -m <mask>        mask file
   -o <output>      output folder (or file name)
-  -x {nn,trilinear,spline}  interpolation method.
+  -x {nn,linear,spline}  interpolation method.
   -p <param>       parameters for something (e.g., registration).
   -r {0,1}         remove temporary files.
   -s <seg>         segmentation file
