@@ -6,7 +6,8 @@
 
 Please delete branches that you don't use anymore.
 
-See schematics about branches here: https://www.dropbox.com/s/xz433dm69i8yvs9/github_branches.pdf?dl=0
+See schematics about branches here:
+https://cloud.githubusercontent.com/assets/2482071/10404982/17eae938-6ea4-11e5-85f9-f2d942b2a73f.png
 
 More info about branch management here:
 https://github.com/neuropoly/spinalcordtoolbox/issues/443
