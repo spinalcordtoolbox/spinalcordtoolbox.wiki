@@ -1,10 +1,14 @@
 ## Branches
-- **master**: used for releases. Nobody (except Benjamin and Julien) should push on this branch. If you push by mistake, please let us know.
-- **dev**: default branch used for development. Please use "pull requests" instead of "merge" if you wish to submit large changes to this branch.
+- **master**: default branch used for development. Please use "pull requests" instead of "merge" if you wish to submit large changes to this branch.
+- **release**: used for releases. Nobody (except Benjamin and Julien) can push on this branch.
 - FOR PROJECTS: "yourInitials_project". Example: ``jca_moco``, ``bdl_propsegImprovements``
 - FOR ISSUES: "issue_XXX". Example: ``issue_345``
 
-Please delete branches that you don't use anymore. More info about branch management here:
+Please delete branches that you don't use anymore.
+
+See schematics about branches here: https://www.dropbox.com/s/xz433dm69i8yvs9/github_branches.pdf?dl=0
+
+More info about branch management here:
 https://github.com/neuropoly/spinalcordtoolbox/issues/443
 
 ## Issues
