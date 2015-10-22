@@ -18,6 +18,7 @@ Welcome to the spinalcordtoolbox wiki!
 * [variable names & classes](https://github.com/neuropoly/spinalcordtoolbox/wiki/variables)
 * [flags](https://github.com/neuropoly/spinalcordtoolbox/wiki/flags)
 * [absolute versus relative path](https://github.com/neuropoly/spinalcordtoolbox/wiki/absolute_path)
+* [Commenting code](https://github/neuropoly/spinalcordtoolbox/wiki/commenting)
 * [editing](https://github.com/neuropoly/spinalcordtoolbox/wiki/editing)
 * [PEP8 rules](http://legacy.python.org/dev/peps/pep-0008/)
 * [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
