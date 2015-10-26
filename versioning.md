@@ -1,4 +1,5 @@
 Version is indicated in file ``version.txt``:
+
     X.Y_dev     development
     X.Y_betaZ   beta
     X.Y         stable version
