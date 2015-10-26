@@ -7,7 +7,7 @@ Welcome to the spinalcordtoolbox wiki!
 * [Binaries](https://github.com/neuropoly/spinalcordtoolbox/wiki/binaries)
 * [GIT rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
 * [Testing](https://github.com/neuropoly/spinalcordtoolbox/wiki/testing)
-* [Patches naming rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/patches_names)
+* [Versioning](https://github.com/neuropoly/spinalcordtoolbox/wiki/versioning)
 * [Notes](https://github.com/neuropoly/spinalcordtoolbox/wiki/notes)
 * [SourceForge](https://github.com/neuropoly/spinalcordtoolbox/wiki/sourceforge)
 
