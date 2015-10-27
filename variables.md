@@ -9,6 +9,7 @@ path_data      string     /users/john/data
 file_data      string     my_file
 ext_data       string     nii.gz
 fname_data     string     /users/john/data/my_file.nii.gz
+ftmp_date      string     temporary file name with extension that is updated within the code. E.g.: data.nii --> data_crop.nii --> data_crop_sub.nii
 im             object     msct_image object
 data           array      numpy array containing data
 ~~~
