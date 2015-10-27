@@ -14,6 +14,16 @@ im             object     msct_image object
 data           array      numpy array containing data
 ~~~
 
+Add suffix (not prefix) to these keywords. Examples:
+ ~~~
+path_input
+path_seg
+path_output
+im_input
+im_seg
+im_label
+
+
 ## Classes
 
 ```python
