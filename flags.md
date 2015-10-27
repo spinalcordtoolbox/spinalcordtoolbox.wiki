@@ -8,7 +8,7 @@
   -o <output>      output file
   -ofolder         output folder
   -x {nn,linear,spline}  interpolation method.
-  -p <param>       parameters for something (e.g., registration).
+  -p [list: ',']   parameters for something. E.g.: param1=x,param2=y
   -r {0,1}         remove temporary files.
   -s <seg>         segmentation file
   -t <path_template>  Path to template.
