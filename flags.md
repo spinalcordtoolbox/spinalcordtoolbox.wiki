@@ -5,7 +5,8 @@
   -b <bvecs>       bvecs file
   -l <labels>      labels
   -m <mask>        mask file
-  -o <output>      output folder (or file name)
+  -o <output>      output file
+  -ofolder         output folder
   -x {nn,linear,spline}  interpolation method.
   -p <param>       parameters for something (e.g., registration).
   -r {0,1}         remove temporary files.
