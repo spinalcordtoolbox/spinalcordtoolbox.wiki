@@ -5,7 +5,7 @@
 For iteration, use ```i``` followed by meaningful character. Example, if you loop across z, then call your iterative variable ```iz```.
 
 ~~~
-path_data      string     /users/john/data/  (e.g. use function: sct.slash_at_the_end(poufpouf, 1)
+path_data      string     /users/john/data/  (use function: sct.slash_at_the_end(poufpouf, 1)
 file_data      string     my_file
 ext_data       string     nii.gz
 fname_data     string     /users/john/data/my_file.nii.gz
