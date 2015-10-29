@@ -11,6 +11,12 @@ To import sct_utils, use:
 import sct_utils as sct
 ```
 
+To import other modules from SCT, use:
+```Python
+from sct_convert import convert
+```
+
+
 ### script organization
 
 - def get_parser
