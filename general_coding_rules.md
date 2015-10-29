@@ -1,3 +1,15 @@
+### Modules
+- to import Python modules, use: 
+
+```Python
+from os import chdir, path
+````
+
+To import sct_utils, use:
+```Python
+import sct_utils as sct
+```
+
 ### script organization
 
 - def get_parser
@@ -14,8 +26,6 @@
 - if user enters -h --> usage() without error
 - if user enters no parameter --> usage() without error
 - if user enters params that are wrong --> usage() with error.
-
-### modules
 
 
 
