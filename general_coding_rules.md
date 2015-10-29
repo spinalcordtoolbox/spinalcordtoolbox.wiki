@@ -1,8 +1,9 @@
 ### Modules
-- to import Python modules, use: 
+To import Python modules, use: 
 
 ```Python
 from os import chdir, path
+from numpy import mean, sqrt
 ````
 
 To import sct_utils, use:
