@@ -5,7 +5,6 @@ List of stations where SCT is installed:
   - **monk**: OSX Mountain Lion, user installation: sct/sct33
   - **ferguson**: Debian, user installation: sct/sct333; dev installation: neuropoly/___
 ### Testing datasets
-  - sct_testing_small on bitbucket
 
 #### Light data
 
