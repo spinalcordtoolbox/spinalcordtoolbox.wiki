@@ -5,6 +5,16 @@ Version is indicated in file **version.txt**:
     X.Y           stable version
     X.Y.Z.        patch for version X.Y
 
-http://semver.org/
-
+Schematic used for versioning:
 ![github_branches](https://cloud.githubusercontent.com/assets/2482071/10404982/17eae938-6ea4-11e5-85f9-f2d942b2a73f.png)
+
+Protocole for creating new release:
+- checkout branch: release
+- pull request master --> release
+- edit version.txt
+- on GitHub: create new release (new tag will be created automatically)
+- In Terminal: create packages for osx and linux
+- Upload packages on GitHub (beta+releases) and sourceforge (release only)
+
+Useful links:
+http://semver.org/
