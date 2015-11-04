@@ -1,13 +1,11 @@
 ### Testing computers at NeuroPoly
 
-**pass (OSX Maverick)**
-  - Installation user: sct/sct33
-
-**ferguson (Debian)**
-  - Installation user: sct/sct333
-  - Installation developer: neuropoly/___
-
+List of stations where SCT is installed:
+  - **pass**: OSX Mountain Lion, user installation: sct/sct33
+  - **monk**: OSX Mountain Lion, user installation: sct/sct33
+  - **ferguson**: Debian, user installation: sct/sct333; dev installation: neuropoly/___
 ### Testing datasets
+  - sct_testing_small on bitbucket
 
 #### Light data
 
