@@ -5,10 +5,10 @@ Version is indicated in file **version.txt**:
     X.Y           stable version
     X.Y.Z.        patch for version X.Y
 
-Schematic used for versioning
+### Versioning pipeline:
 ![github_branches](https://cloud.githubusercontent.com/assets/2482071/10404982/17eae938-6ea4-11e5-85f9-f2d942b2a73f.png)
 
-#### Checklist for creating a new release:
+### Checklist for creating a new release:
 - checkout branch: release
 - pull request master --> release
 - edit version.txt
