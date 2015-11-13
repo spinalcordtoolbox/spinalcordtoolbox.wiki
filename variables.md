@@ -27,7 +27,7 @@ im_label
 ## Classes
 
 ```python
-class param:
+class Param:
     def __init__(self):
         self.debug = 0
         self.remove_tmp_files = 1
