@@ -14,6 +14,7 @@ Version is indicated in file **version.txt**:
 - pull request master --> release
 - edit version.txt, then push
 - on GitHub: create new release (new tag will be created automatically)
+  - choose Target: release
 - In Terminal: create packages for osx and linux
 - Upload packages on GitHub (beta+releases) and sourceforge (release only)
 
