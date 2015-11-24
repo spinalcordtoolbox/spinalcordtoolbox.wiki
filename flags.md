@@ -16,6 +16,7 @@ FOLDERS:
   -t               Path to template.
 PARAMS:
   -x {nn,linear,spline}  interpolation method.
+  -vert int:int    vertebral level. 
   -thr             threshold
   -log <bin>       generate log file
   -contrast {t1,t2} contrast type
