@@ -16,7 +16,8 @@ FOLDERS:
   -t               Path to template.
 PARAMS:
   -p <str>         process for something (e.g., csa, centerline, etc.)
-  -smooth <float> or [list: ','] sigma of smoothing function.
+  -pad <int,int,int>   padding
+  -smooth <float> or <float,float,float> sigma of smoothing function.
   -x {nn,linear,spline}  interpolation method.
   -vert int:int    vertebral level. 
   -z int:int       slice number
