@@ -15,6 +15,7 @@ FOLDERS:
   -ofolder         output folder
   -t               Path to template.
 PARAMS:
+  -p <str>         process for something (e.g., csa, centerline, etc.)
   -x {nn,linear,spline}  interpolation method.
   -vert int:int    vertebral level. 
   -z int:int       slice number
