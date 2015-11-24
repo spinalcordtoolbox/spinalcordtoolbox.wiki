@@ -7,6 +7,7 @@ FILES:
   -l               labels
   -w               file for warping field
   -m               mask file
+  -point           file containing a point
   -bvec            bvecs file
   -bval            bvals file
   -o               output file
@@ -15,6 +16,9 @@ FOLDERS:
   -t               Path to template.
 PARAMS:
   -x {nn,linear,spline}  interpolation method.
+  -thr             threshold
+  -log <bin>       generate log file
+  -contrast {t1,t2} contrast type
   -p [list: ',']   parameters for something. E.g.: param1=x,param2=y
   -r {0,1}         remove temporary files.
   -v {0,1,2}       Verbose. 0: nothing. 1: basic. 2: extended (or used for debug).
