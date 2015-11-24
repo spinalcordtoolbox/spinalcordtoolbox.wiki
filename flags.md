@@ -17,6 +17,7 @@ FOLDERS:
 PARAMS:
   -x {nn,linear,spline}  interpolation method.
   -vert int:int    vertebral level. 
+  -z int:int       slice number
   -thr             threshold
   -log <bin>       generate log file
   -contrast {t1,t2} contrast type
