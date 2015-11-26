@@ -9,10 +9,10 @@ Version is indicated in file **version.txt**:
 ![github_branches](https://cloud.githubusercontent.com/assets/2482071/10404982/17eae938-6ea4-11e5-85f9-f2d942b2a73f.png)
 
 ### Checklist for creating a new release:
-- edit CHANGES.md
+- update CHANGES.md if necessary
 - checkout branch: release
-- pull request master --> release
-- edit version.txt, then push
+- merge master --> release
+- edit version.txt, commit, then push
 - on GitHub: create new release (new tag will be created automatically)
   - choose Target: release
 - In Terminal: create packages for osx and linux
