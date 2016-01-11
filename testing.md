@@ -22,6 +22,7 @@ data_shared/sct_testing/large/ --> everything you can find
 ~~~~
 
 Data management:
+~~~~
 sct_testing/large/
               |---- t2/
                      |---- t2.nii.gz --> image
@@ -37,6 +38,7 @@ sct_testing/large/
                      |---- mt0.nii.gz --> image
                      |---- mt1.nii.gz --> image
                      |---- mt0_seg_manual.nii.gz --> gold-standard segmentation
+~~~~
 
 #### status for testing
 
