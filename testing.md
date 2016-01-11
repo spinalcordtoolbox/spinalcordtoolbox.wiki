@@ -17,8 +17,26 @@ Environment variable: **SCT_TESTING_DATA_DIR**
 #### Large dataset
 
 ~~~~
-data_shared/sct_testing
+data_shared/sct_testing/small/ --> small heterogeneous data for quick testing
+data_shared/sct_testing/large/ --> everything you can find
 ~~~~
+
+Data management:
+sct_testing/large/
+              |---- t2/
+                     |---- t2.nii.gz --> image
+                     |---- t2_seg_manual.nii.gz --> gold-standard segmentation
+                     |---- t2_labeled_center_manual.nii.gz --> labeled point in the middle of vert. body
+                     |---- init_label_vertebrae.txt --> text file to initiate sct_label_vertebrae
+              |---- t1/
+                     |---- t1.nii.gz --> image
+                     |---- t1_seg_manual.nii.gz --> gold-standard segmentation
+                     |---- t1_labeled_center_manual.nii.gz --> labeled point in the middle of vert. body
+                     |---- init_label_vertebrae.txt --> text file to initiate sct_label_vertebrae
+              |---- mt/
+                     |---- mt0.nii.gz --> image
+                     |---- mt1.nii.gz --> image
+                     |---- mt0_seg_manual.nii.gz --> gold-standard segmentation
 
 #### status for testing
 
