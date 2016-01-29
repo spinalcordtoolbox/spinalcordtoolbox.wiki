@@ -8,6 +8,18 @@ Version is indicated in file **version.txt**:
 ### Versioning pipeline:
 ![github_branches](https://cloud.githubusercontent.com/assets/2482071/10404982/17eae938-6ea4-11e5-85f9-f2d942b2a73f.png)
 
+### Checklist for creating a new patch:
+- update CHANGES.md if necessary
+- copy the specific files on a local station
+- checkout branch: release
+- edit version.txt
+- copy the specific files to the appropriate folders (e.g., /scripts)
+- commit + push
+- on GitHub: create new release (new tag will be created automatically)
+  - choose Target: release
+- In Terminal: create patch folder
+- Upload patch on sourceforge
+
 ### Checklist for creating a new release:
 - update CHANGES.md if necessary
 - checkout branch: release
