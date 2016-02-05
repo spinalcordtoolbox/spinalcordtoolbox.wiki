@@ -4,12 +4,13 @@
 FILES:
   -i               input data
   -s               segmentation file
-  -l               labels
+  -l               labels file
   -w               file for warping field
   -m               mask file
   -point           file containing a point
   -bvec            bvecs file
   -bval            bvals file
+  -filevert        vertebral labeling file. Default: label/template/MNI-Poly-AMU_level.nii.gz 
   -o               output file
 FOLDERS:
   -ofolder         output folder
