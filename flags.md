@@ -1,5 +1,6 @@
 ## common flags 
 
+N.B. Rule: use "-" instead of "_" for separating words. E.g.: -init-mask
 ~~~
 FILES:
   -i               input data
