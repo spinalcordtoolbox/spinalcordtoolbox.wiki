@@ -13,7 +13,7 @@ type: `` install/compile_ants.py -s XX``
 
 N.B. if it does not work the 1st time, run it a 2nd time.
 
-#### CentOS:
+#### Requirements for CentOS
 
 ~~~
 sudo yum install unzip
