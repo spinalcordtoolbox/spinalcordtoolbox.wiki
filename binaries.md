@@ -18,7 +18,10 @@ N.B. if it does not work the 1st time, run it a 2nd time.
 ~~~
 sudo yum install unzip
 sudo yum install cmake
+sudo yum install gcc
+sudo yum install gcc-c++
 sudo yum install zlib
+sudo yum install zlib-devel
 ~~~
 
 
