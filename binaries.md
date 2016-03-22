@@ -22,8 +22,6 @@ sudo yum install git freeglut -y
 sudo yum install freeglut-devel clang -y
 sudo yum groupinstall "Development Tools" 
 # install SCT-specifics
-sudo yum install zlib
-sudo yum install zlib-devel
 sudo yum install unzip
 # Install cmake
 sudo git clone https://cmake.org/cmake.git 
@@ -41,4 +39,11 @@ cd antsbin
 ccmake ../ANTs
 # (type "c", “c” and then “g” )
 sudo make -j 4
+~~~
+
+Maybe needed:
+~~~
+sudo yum install zlib
+sudo yum install zlib-devel
+sudo yum install gcc c++
 ~~~
