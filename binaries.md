@@ -15,7 +15,7 @@ N.B. if it does not work the 1st time, run it a 2nd time.
 
 #### Requirements for CentOS
 
-To avoid memory issue, install clang. Whole procedure here:
+To avoid memory issue, install clang. Whole procedure here (also see https://sourceforge.net/p/advants/discussion/840261/thread/03703f94/?limit=25#b021/ad65):
 ~~~
 # install git and compiler
 sudo yum install git freeglut -y
