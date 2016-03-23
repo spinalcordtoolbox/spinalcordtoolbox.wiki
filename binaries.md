@@ -15,24 +15,24 @@ N.B. if it does not work the 1st time, run it a 2nd time.
 
 #### Requirements for CentOS
 
-To minimize memory issue, install clang. Whole procedure here:
-(also see https://sourceforge.net/p/advants/discussion/840261/thread/03703f94/?limit=25#b021/ad65):
+Important! To avoid memory issue, make sure enough memory is allocated to the VM (>8GB).
 ~~~
 # install git and compiler
-sudo yum install git freeglut -y
-sudo yum install freeglut-devel clang -y
-sudo yum groupinstall "Development Tools" 
+sudo yum install zlib
+sudo yum install zlib-devel
+sudo yum install gcc c++
+sudo yum install cmake
 # install SCT-specifics
 sudo yum install unzip
 # Install cmake
-sudo git clone https://cmake.org/cmake.git 
-cd cmake
-sudo ./bootstrap
-sudo make
-sudo make install
-cd ..
-mkdir bin
-cd bin
+#sudo git clone https://cmake.org/cmake.git 
+#cd cmake
+#sudo ./bootstrap
+#sudo make
+#sudo make install
+#cd ..
+#mkdir bin
+#cd bin
 # Install ANTs
 git clone git://github.com/stnava/ANTs.git
 mkdir antsbin
@@ -42,10 +42,3 @@ ccmake ../ANTs
 sudo make -j 4
 ~~~
 N.B. It does crash sometimes. Just re-launch make and it will start from the latest build.
-
-Maybe needed:
-~~~
-sudo yum install zlib
-sudo yum install zlib-devel
-sudo yum install gcc c++
-~~~
