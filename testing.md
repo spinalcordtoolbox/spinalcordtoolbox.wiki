@@ -1,3 +1,12 @@
+# Testing
+
+## Using isct_test_function
+
+Below are example commands:
+~~~
+isct_test_function -f sct_register_to_template -d data/sct_testing_small/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -l t2/labels.nii.gz\" -v 1
+~~~
+
 ### Testing computers at NeuroPoly
 
 List of stations where SCT is installed:
