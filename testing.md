@@ -1,21 +1,15 @@
 # Testing
 
-## Using isct_test_function
+## isct_test_function
 
 Below are example commands:
 ~~~
 isct_test_function -f sct_register_to_template -d data/sct_testing_small/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -l t2/labels.nii.gz\" -v 1
 ~~~
 
-### Testing computers at NeuroPoly
+## Data 
 
-List of stations where SCT is installed:
-  - **pass**: OSX Mountain Lion, user installation: sct/sct33
-  - **monk**: OSX Mountain Lion, user installation: sct/sct33
-  - **ferguson**: Debian, user installation: sct/sct333; dev installation: neuropoly/___
-### Testing datasets
-
-#### Light data
+### Light data
 
 Light testing data to use for Travis, users and developers.
 ~~~~
@@ -23,7 +17,7 @@ git clone https://github.com/neuropoly/sct_testing_data.git
 ~~~~
 Environment variable: **SCT_TESTING_DATA_DIR**
 
-#### Large dataset
+### Large dataset
 
 ~~~~
 data_shared/sct_testing/small/ --> small heterogeneous data for quick testing
@@ -67,3 +61,14 @@ sct_register_to_template
 sct_straighten_spinalcord
   - data with various FOV (e.g. Falk)
   - data with different curvature
+
+
+
+
+### Testing computers at NeuroPoly
+
+List of stations where SCT is installed:
+  - **pass**: OSX Mountain Lion, user installation: sct/sct33
+  - **monk**: OSX Mountain Lion, user installation: sct/sct33
+  - **ferguson**: Debian, user installation: sct/sct333; dev installation: neuropoly/___
+### Testing datasets
