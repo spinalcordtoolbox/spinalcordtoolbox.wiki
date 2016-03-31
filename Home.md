@@ -23,3 +23,6 @@ Welcome to the spinalcordtoolbox wiki!
 * [PEP8 rules](http://legacy.python.org/dev/peps/pep-0008/)
 * [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
 * [Example file](https://github.com/neuropoly/spinalcordtoolbox/blob/master/scripts/sct_otsu.py)
+
+### Misc
+ * [Compute Canada](https://github.com/neuropoly/spinalcordtoolbox/wiki/compute_canada)
