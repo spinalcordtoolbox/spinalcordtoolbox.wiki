@@ -3,11 +3,11 @@
 ## isct_test_function
 
 Below are example commands:
-### sct_register_to_template
+**sct_register_to_template**
 ~~~
 isct_test_function -f sct_register_to_template -d data/sct_testing_small/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -l t2/labels.nii.gz\" -v 1
 ~~~
-### sct_label_vertebrae
+**sct_label_vertebrae**
 ~~~
 isct_test_function -f sct_label_vertebrae -d /Users/julien/data/sct_test_function/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -o t2_seg_labeled.nii.gz -r 0\"
 ~~~
