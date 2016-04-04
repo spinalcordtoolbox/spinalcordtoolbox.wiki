@@ -12,7 +12,7 @@ FILES:
   -bvec            bvecs file
   -bval            bvals file
   -vertfile        vertebral labeling file. Default: label/template/MNI-Poly-AMU_level.nii.gz 
-  -o               output file
+  -o               output file (to specify output folder, use -ofolder)
 FOLDERS:
   -ofolder         output folder
   -t               Path to template.
