@@ -56,7 +56,7 @@ used in sct_testing:
 ~~~
 status=0 --> pass
 status=200 --> file or folder does not exist in testing data
-status=256,512,... --> crash
+status=1,256,512,... --> crash
 status=99 --> integrity
 ~~~
 
