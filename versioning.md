@@ -13,8 +13,9 @@ Version is indicated in file **version.txt**:
 - checkout branch: release
 - merge master --> release
 - edit version.txt, commit, then push
-  - example: v3.0
+  - example: 3.0
 - on GitHub: create new release (new tag will be created automatically)
+  - **IMPORTANT**: add "v" before tag version. Example: v3.0 
   - **IMPORTANT**: choose Target: release
   - In the description, copy/paste this: https://github.com/neuropoly/spinalcordtoolbox/blob/master/CHANGES.md
 - In Terminal: create packages for osx and linux
