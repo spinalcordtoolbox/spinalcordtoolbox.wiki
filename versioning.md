@@ -9,7 +9,7 @@ Version is indicated in file **version.txt**:
 ![github_branches](https://cloud.githubusercontent.com/assets/2482071/10404982/17eae938-6ea4-11e5-85f9-f2d942b2a73f.png)
 
 ### Checklist for creating a new patch:
-- update CHANGES.md if necessary
+- update CHANGES.md, then commit+push
 - copy the specific files on a local station
 - checkout branch: release
 - edit version.txt
@@ -21,7 +21,7 @@ Version is indicated in file **version.txt**:
 - Upload patch on sourceforge
 
 ### Checklist for creating a new release:
-- update CHANGES.md if necessary
+- update CHANGES.md, then commit+push
 - checkout branch: release
 - merge master --> release
 - edit version.txt, commit, then push
