@@ -112,6 +112,7 @@ bash submit_nl.sh
 cd /gs/project/rrp-355-aa/template_generation_t2/
 bash submit_nl.sh
 ```
+Now wait several days. Check the results in ```model_nl_all/``` directory.
 
 Connect to Magma 
 ----------------
