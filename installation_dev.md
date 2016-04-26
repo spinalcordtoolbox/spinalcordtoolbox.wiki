@@ -10,7 +10,7 @@ cd spinalcordtoolbox
 ## Create a pre-commit hook (only do it once)
 Go to your git folder (e.g., /Users/julien/spinalcordtoolbox) and type:
 ~~~
-django:~/code/spinalcordtoolbox $ echo '#!/bin/sh' > .git/hooks/pre-commit
-django:~/code/spinalcordtoolbox $ echo 'git rev-parse HEAD > commit.txt' >> .git/hooks/pre-commit
-django:~/code/spinalcordtoolbox $ echo 'git add commit.txt' >> .git/hooks/pre-commit
+echo '#!/bin/sh' > .git/hooks/pre-commit
+echo 'git rev-parse HEAD > commit.txt' >> .git/hooks/pre-commit
+echo 'git add commit.txt' >> .git/hooks/pre-commit
 ~~~
