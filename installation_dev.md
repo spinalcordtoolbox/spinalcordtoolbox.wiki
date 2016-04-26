@@ -8,7 +8,7 @@ cd spinalcordtoolbox
 ~~~
 
 ## Create a pre-commit hook (only do it once)
-- go to your git folder (e.g., /Users/julien/spinalcordtoolbox) and type:
+Go to your git folder (e.g., /Users/julien/spinalcordtoolbox) and type:
 ~~~
 django:~/code/spinalcordtoolbox $ echo '#!/bin/sh' > .git/hooks/pre-commit
 django:~/code/spinalcordtoolbox $ echo 'git rev-parse HEAD > commit.txt' >> .git/hooks/pre-commit
