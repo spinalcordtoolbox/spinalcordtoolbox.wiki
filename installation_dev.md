@@ -14,3 +14,4 @@ echo '#!/bin/sh' > .git/hooks/pre-commit
 echo 'git rev-parse HEAD > commit.txt' >> .git/hooks/pre-commit
 echo 'git add commit.txt' >> .git/hooks/pre-commit
 ~~~
+Every time you will commit, the file commit.txt will be updated with the commit number.
