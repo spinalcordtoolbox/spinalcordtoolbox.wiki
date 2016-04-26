@@ -7,7 +7,7 @@ cd spinalcordtoolbox
 ./install_sct
 ~~~
 
-## Create a hooks to keep track of commit version:
+## Create a pre-commit hook (only do it once)
 - go to your git folder (e.g., /Users/julien/spinalcordtoolbox) and type:
 ~~~
 django:~/code/spinalcordtoolbox $ echo '#!/bin/sh' > .git/hooks/pre-commit
