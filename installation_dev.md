@@ -1,4 +1,4 @@
-# If you are a developer, please do the following:
+# Developer installation
 
 ## Install the toolbox (only do it once)
 ~~~
