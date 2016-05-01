@@ -1,5 +1,9 @@
 # SourceForge
 
+## How to generate documentation automatically?
+
+  sct_label_utils -sf
+ 
 ## How to upload files using rsync
 
 Example:
