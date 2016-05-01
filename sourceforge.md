@@ -6,6 +6,7 @@ add `-sf` after a function name. Example:
 ~~~
 sct_label_utils -sf
 ~~~
+Then copy/paste the Terminal output into sourceforge "list of tools" documentation.
  
 ## How to upload files using rsync
 
