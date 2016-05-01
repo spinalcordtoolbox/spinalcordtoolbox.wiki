@@ -1,8 +1,11 @@
 # SourceForge
 
-## How to generate documentation automatically?
+## Generate documentation
 
-  sct_label_utils -sf
+add `-sf` after a function name. Example:
+~~~
+sct_label_utils -sf
+~~~
  
 ## How to upload files using rsync
 
