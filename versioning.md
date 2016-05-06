@@ -14,12 +14,11 @@ Version is indicated in file **version.txt**:
 - merge master --> release
 - edit version.txt, commit, then push
   - example: 3.0
+- In Terminal: create a package then upload it on Sourceforge
 - on GitHub: create new release (new tag will be created automatically)
   - **IMPORTANT**: add "v" before tag version. Example: v3.0 
   - **IMPORTANT**: choose Target: release
   - In the description, copy/paste this: https://github.com/neuropoly/spinalcordtoolbox/blob/master/CHANGES.md
-- In Terminal: create packages for osx and linux
-- Upload packages on GitHub (beta+releases) and sourceforge (release only)
 
 ### Checklist for creating a new patch:
 - update CHANGES.md, then commit+push
