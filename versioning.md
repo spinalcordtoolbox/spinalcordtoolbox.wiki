@@ -14,7 +14,6 @@ Version is indicated in file **version.txt**:
 - merge master --> release
 - edit version.txt, commit, then push
   - example: 3.0
-- In Terminal: create a package then upload it on Sourceforge
 - on GitHub: create new release (new tag will be created automatically)
   - **IMPORTANT**: add "v" before tag version. Example: v3.0 
   - **IMPORTANT**: choose Target: release
