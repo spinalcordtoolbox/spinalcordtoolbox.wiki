@@ -16,6 +16,11 @@ isct_test_function -f sct_label_vertebrae -d /Volumes/data_shared/sct_testing/sm
 
 ## Data 
 
+### Dataset
+- In charge of the database: Ben
+- Students can create a new sheet if needed (e.g., subject list for template, for article, etc.)
+
+
 ### Light data
 
 Light testing data to use for Travis, users and developers.
@@ -31,23 +36,18 @@ data_shared/sct_testing/small/ --> small heterogeneous data for quick testing
 data_shared/sct_testing/large/ --> everything you can find
 ~~~~
 
-Data management:
+File naming convention:
 ~~~~
 sct_testing/large/
-              |---- t2/
-                     |---- t2.nii.gz --> image
-                     |---- t2_seg_manual.nii.gz --> gold-standard segmentation
-                     |---- t2_labeled_center_manual.nii.gz --> labeled point in the middle of vert. body
+
+     |--- subject_id/
+              |---- contrast/
+                     |---- filename.nii.gz --> (note: the "filename" usually the same as contrast, e.g., t2. However, in case of mtr folder that includes mt0 and mt1, it might be different)
+                     |---- filename_seg_manual.nii.gz --> manual cord segmentation
+                     |---- filename_gmseg_manual.nii.gz --> manual GM segmentation
+                     |---- filename_lesion_manual.nii.gz --> manual lesion segmentation
+                     |---- filename_labeled_center_manual.nii.gz --> labeled point in the middle of vert. body
                      |---- init_label_vertebrae.txt --> text file to initiate sct_label_vertebrae
-              |---- t1/
-                     |---- t1.nii.gz --> image
-                     |---- t1_seg_manual.nii.gz --> gold-standard segmentation
-                     |---- t1_labeled_center_manual.nii.gz --> labeled point in the middle of vert. body
-                     |---- init_label_vertebrae.txt --> text file to initiate sct_label_vertebrae
-              |---- mt/
-                     |---- mt0.nii.gz --> image
-                     |---- mt1.nii.gz --> image
-                     |---- mt0_seg_manual.nii.gz --> gold-standard segmentation
 ~~~~
 
 #### status for testing
