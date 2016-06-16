@@ -40,8 +40,8 @@ File naming convention:
 ~~~~
 sct_testing/large/
 
-     |--- subject_id/
-              |---- contrast/
+     |--- center_subject_id/
+              |---- contrast/ (Note: if several orientations and sequence, use e.g: contrast_sag/ax_stir. For a list of sequences, see: https://docs.google.com/spreadsheets/d/1XpvfM5vn5K6pzlvHYh9TcERSigz2fmsm_uzN7WoSdKA
                      |---- filename.nii.gz --> (note: the "filename" usually the same as contrast, e.g., t2. However, in case of mtr folder that includes mt0 and mt1, it might be different)
                      |---- filename_seg_manual.nii.gz --> manual cord segmentation
                      |---- filename_gmseg_manual.nii.gz --> manual GM segmentation
