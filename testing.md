@@ -75,4 +75,8 @@ List of stations where SCT is installed:
   - **pass**: OSX Mountain Lion, user installation: sct/sct33
   - **monk**: OSX Mountain Lion, user installation: sct/sct33
   - **ferguson**: Debian, user installation: sct/sct333; dev installation: neuropoly/___
+
+To test SCT tools, run the testing script on data_processing. Remove the files afterwards.
+
+
 ### Testing datasets
