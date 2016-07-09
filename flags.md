@@ -15,7 +15,7 @@ FILES:
   -o               output file (to specify output folder, use -ofolder)
 FOLDERS:
   -ofolder         output folder
-  -t               Path to template (default: sct/data/PAM50)
+  -t               Path to template (default: $SCT_DIR/data/PAM50)
 PARAMS:
   -p <str>         process for something (e.g., csa, centerline, etc.)
   -pad <int,int,int>   padding
