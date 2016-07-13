@@ -5,7 +5,7 @@ Linux
 - use the neurodebian VM in folder_shared/vm
 
 OSX
-- go to Evans (username: neuropoly), use script ``install/make_binaries.sh``
+- go to Monk (username: neuropoly), update SCT under code/spinalcordtoolbox/ and use script ``install/make_binaries.sh`` to create new binaries (modify script for only one binary).
 
 
 ### ANTs
