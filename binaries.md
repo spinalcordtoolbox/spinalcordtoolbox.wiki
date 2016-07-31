@@ -1,17 +1,26 @@
-### Compile in specific OS
+## Compile in specific OS
 
-Linux
+###Linux
 - in Ferguson (username: neuropoly), use script ``install/make_binaries.sh``
 - use the neurodebian VM in folder_shared/vm
 
-OSX
+####Static compilation of isct_propseg
+- Downoload [itk]()
+- Donwnload [VTK]()
+- Get cmake (>= 2.8.12)
+- Make sure that VTK and itk produce static lib in the cmake setup.
+- Write step by step procedure here!
+
+###OSX
 - go to Monk (username: neuropoly), update SCT under code/spinalcordtoolbox/ and use script ``install/make_binaries.sh`` to create new binaries (modify script for only one binary).
 
 
-### ANTs
+## ANTs
 type: `` install/compile_ants.py -s XX``
 
 N.B. if it does not work the 1st time, run it a 2nd time.
+
+
 
 #### Requirements for CentOS
 
