@@ -44,9 +44,18 @@ sct_testing/large/
                      |---- filename_lesion_manual.nii.gz --> manual lesion segmentation
                      |---- filename_labeled_center_manual.nii.gz --> labeled point in the middle of vert. body
                      |---- init_label_vertebrae.txt --> text file to initiate sct_label_vertebrae
-                     |---- notes.txt --> notes (e.g., original file name, who did the segmentation, etc.)
+                     |---- dataset_description.json --> description of dataset. See below for example
 ~~~~
 
+dataset_description.json 
+~~~
+{
+"Center":"unf",
+"Study":"errsm",
+"Subject":"errsm_03",
+"Pathology":"HC"
+}
+~~~
 #### status for testing
 
 used in sct_testing:
