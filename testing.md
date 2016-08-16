@@ -16,25 +16,22 @@ isct_test_function -f sct_label_vertebrae -d /Volumes/data_shared/sct_testing/sm
 
 ## Data 
 
-### Dataset
+### data_shared
 - In charge of the database: Ben
 - Students can create a new sheet if needed (e.g., subject list for template, for article, etc.)
 
-
-### Light data
-
+### sct_testing_data
 Light testing data to use for Travis, users and developers.
+Location:
 ~~~~
-git clone https://github.com/neuropoly/sct_testing_data.git
+https://github.com/neuropoly/spinalcordtoolbox/releases/download/v3.0_beta17/sct_testing_data.zip
 ~~~~
-Environment variable: **SCT_TESTING_DATA_DIR**
 
-### Large dataset
+### data_shared/sct_testing/large
+Large dataset for exhaustive testing.
 
-~~~~
-data_shared/sct_testing/small/ --> small heterogeneous data for quick testing
-data_shared/sct_testing/large/ --> everything you can find
-~~~~
+### data_shared/sct_testing/brain
+Brain data that includes small portion of the cervical cord. Example: HCP data.
 
 File naming convention:
 ~~~~
