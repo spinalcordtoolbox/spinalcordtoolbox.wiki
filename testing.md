@@ -1,5 +1,5 @@
 # isct_test_function
-[[_TOC_]]
+
 Below are example commands:
 
 **sct_register_to_template**
