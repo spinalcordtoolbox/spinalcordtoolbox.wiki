@@ -1,4 +1,11 @@
-# isct_test_function
+# Computers
+
+  - **pass**: OSX Mountain Lion, user installation: sct/sct33
+  - **monk**: OSX Mountain Lion, user installation: sct/sct33
+  - **ferguson**: Debian, user installation: sct/sct333; dev installation: neuropoly/___
+  - **bireli**: Ubuntu, dev installation: neuropoly/___
+
+# Syntax
 
 Below are example commands:
 
@@ -68,18 +75,5 @@ status=99 --> integrity fail
 
 sct_register_to_template
   - data with labels 2-9, 2-10, 3-11, 2-5-9, 2-5-10, 2-20
-
-
-
-
-### Testing computers at NeuroPoly
-
-List of stations where SCT is installed:
-  - **pass**: OSX Mountain Lion, user installation: sct/sct33
-  - **monk**: OSX Mountain Lion, user installation: sct/sct33
-  - **ferguson**: Debian, user installation: sct/sct333; dev installation: neuropoly/___
-
-To test SCT tools, run the testing script on data_processing. Remove the files afterwards.
-
 
 ### Testing datasets
