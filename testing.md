@@ -21,7 +21,7 @@ isct_test_function -f sct_register_to_template -d data/sct_testing_small/ -p \"-
 
 **sct_label_vertebrae**
 ~~~
-isct_test_function -f sct_label_vertebrae -d /Volumes/data_shared/sct_testing/small/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -o t2_seg_labeled.nii.gz -r 0\"
+isct_test_function -f sct_label_vertebrae -d /Volumes/data_raid/data_shared/sct_testing/small/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -o t2_seg_labeled.nii.gz -r 0\"
 ~~~
 
 # Data 
