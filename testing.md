@@ -66,7 +66,9 @@ dataset_description.json
 used in sct_testing:
 ~~~
 status=0 --> pass
-status=200 --> file or folder does not exist in testing data
+status=200 --> input file not found
+status=201 --> contrast folder not found
+status=202 --> file for integrity testing (ground truth) not found
 status=1,256,512,... --> crash
 status=99 --> integrity fail
 ~~~
