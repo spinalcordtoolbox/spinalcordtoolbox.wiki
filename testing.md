@@ -66,6 +66,11 @@ dataset_description.json
 "Pathology":"HC"
 }
 ~~~
+
+## Generate ground-truth data
+
+Use this script to go faster: `data_shared/sct_testing/batch_generate_ground_truth_data.sh`
+
 ### status for testing
 
 used in sct_testing:
