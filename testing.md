@@ -63,7 +63,9 @@ dataset_description.json
 "Center":"unf",
 "Study":"errsm",
 "Subject":"errsm_03",
-"Pathology":"HC"
+"Pathology":"HC",
+"PAM50":"1",
+"gm_model":"0"
 }
 ~~~
 
