@@ -8,9 +8,11 @@
 # Docker
 
 Example for Ubuntu 14.04
+
   docker run -it ubuntu:trusty /bin/bash
 
 Inside docker:
+
   sudo apt-get update
   apt-get install git-all
   sudo apt-get install curl
