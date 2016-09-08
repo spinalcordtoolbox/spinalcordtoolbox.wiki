@@ -16,6 +16,12 @@ To import other modules from SCT, use:
 from sct_convert import convert
 ```
 
+### Calling another SCT function
+
+Please DO NOT use sct.run('sct_xxx'). Instead, use:
+~~~
+PO EXAMPLE
+~~~
 
 ### script organization
 
