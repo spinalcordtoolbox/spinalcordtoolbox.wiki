@@ -24,8 +24,8 @@ Please DO NOT use sct.run('sct_xxx'). Instead, use:
 - cmd_register_template = 'sct_register_to_template -i ' + t2_fname + ' -s ' + t2_seg_fname + ' -l ' + landmarks_fname
 - sct.run(cmd_register_template)
 + sct_register_to_template.main(['-i', t2_fname,
-                                   '-s', t2_seg_fname,
-                                   '-l', landmarks_fname])
+                                  '-s', t2_seg_fname,
+                                  '-l', landmarks_fname])
 ~~~
 
 ### script organization
