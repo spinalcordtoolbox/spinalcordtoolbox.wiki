@@ -19,8 +19,13 @@ from sct_convert import convert
 ### Calling another SCT function
 
 Please DO NOT use sct.run('sct_xxx'). Instead, use:
+
 ~~~
-PO EXAMPLE
+- cmd_register_template = 'sct_register_to_template -i ' + t2_fname + ' -s ' + t2_seg_fname + ' -l ' + landmarks_fname
+- sct.run(cmd_register_template)
++ sct_register_to_template.main(['-i', t2_fname,
+                                   '-s', t2_seg_fname,
+                                   '-l', landmarks_fname])
 ~~~
 
 ### script organization
