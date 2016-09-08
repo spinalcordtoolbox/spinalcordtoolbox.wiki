@@ -74,7 +74,7 @@ sct_testing/large/
                      |---- dataset_description.json --> description of dataset. See below for example
 ~~~~
 
-dataset_description.json 
+subject directory: dataset_description.json 
 ~~~
 {
 "Center":"unf",
@@ -83,8 +83,15 @@ dataset_description.json
 "Pathology":"HC",
 "PAM50":"1",
 "gm_model":"0"
-"AuthorSeg": "Julien Cohen-Adad, Charley Gros"
-"AuthorSegLesion": "Charley Gros" --> ONLY ADD THIS FIELD IF LESIONS (e.g., MS, ALS, etc.)
+}
+~~~
+
+contrast directory: segmentation_description.json 
+~~~
+{
+"cord": "Julien Cohen-Adad",
+"gm": "Charley Gros",
+"lesion": "Josefina"
 }
 ~~~
 
