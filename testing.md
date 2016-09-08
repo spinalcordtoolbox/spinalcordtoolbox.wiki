@@ -83,7 +83,8 @@ dataset_description.json
 "Pathology":"HC",
 "PAM50":"1",
 "gm_model":"0"
-"AuthorSeg": "Julien Cohen-Adad"
+"AuthorSeg": "Julien Cohen-Adad, Charley Gros"
+"AuthorSegLesion": "Charley Gros"
 }
 ~~~
 
