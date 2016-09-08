@@ -80,9 +80,9 @@ subject directory: **dataset_description.json**
 "Center":"unf",
 "Study":"errsm",
 "Subject":"03",
-"Pathology":"HC",
-"PAM50":"1",
-"gm_model":"0"
+"Pathology":"HC", --> See: https://docs.google.com/spreadsheets/d/1XpvfM5vn5K6pzlvHYh9TcERSigz2fmsm_uzN7WoSdKA/edit#gid=2144487719
+"PAM50":"x", --> 0 or 1 depending if it was used for PAM50. See: https://docs.google.com/spreadsheets/d/1XpvfM5vn5K6pzlvHYh9TcERSigz2fmsm_uzN7WoSdKA/edit#gid=1715881374
+"gm_model":"x" --> 0 or 1 depending if it was used for gm_model. See: https://docs.google.com/spreadsheets/d/1XpvfM5vn5K6pzlvHYh9TcERSigz2fmsm_uzN7WoSdKA/edit#gid=157797095
 }
 ~~~
 
