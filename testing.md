@@ -83,6 +83,7 @@ dataset_description.json
 "Pathology":"HC",
 "PAM50":"1",
 "gm_model":"0"
+"AuthorSeg": "julien"
 }
 ~~~
 
