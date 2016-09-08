@@ -22,13 +22,13 @@ Please DO NOT use sct.run('sct_xxx'). Instead, use:
 
 ~~~
 sct_register_multimodal.main(args=['-i', 'template2anat.nii.gz',
-                                       '-d', t2star_fname ,
-                                       '-iseg', './label/template/PAM50_levels.nii.gz'
-                                       '-dseg', t2star_sc_seg_fname,
-                                       '-param', ('step=1,type=seg,'
-                                                  'algo=syn,metric=MeanSquares,'
-                                                  'iter=5:step=2,type=im,algo=slicereg,'
-                                                  'metric=MeanSquares,iter=5')])
+                                   '-d', t2star_fname ,
+                                   '-iseg', './label/template/PAM50_levels.nii.gz'
+                                   '-dseg', t2star_sc_seg_fname,
+                                   '-param', ('step=1,type=seg,'
+                                              'algo=syn,metric=MeanSquares,'
+                                              'iter=5:step=2,type=im,algo=slicereg,'
+                                              'metric=MeanSquares,iter=5')])
 ~~~
 N.B. Each element of the above list MUST be a string.
 
