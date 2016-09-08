@@ -84,7 +84,7 @@ dataset_description.json
 "PAM50":"1",
 "gm_model":"0"
 "AuthorSeg": "Julien Cohen-Adad, Charley Gros"
-"AuthorSegLesion": "Charley Gros"
+"AuthorSegLesion": "Charley Gros" --> ONLY ADD THIS FIELD IF LESIONS (e.g., MS, ALS, etc.)
 }
 ~~~
 
