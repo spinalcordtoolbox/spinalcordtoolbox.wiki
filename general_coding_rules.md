@@ -25,7 +25,7 @@ sct_register_to_template.main(['-i', t2_fname,
                                '-s', t2_seg_fname,
                                '-l', landmarks_fname])
 ~~~
-P.S. Each element of the above list is treated as a string.
+N.B. Each element of the above list MUST be a string.
 
 ### script organization
 
