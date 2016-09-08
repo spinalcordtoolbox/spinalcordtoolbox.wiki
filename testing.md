@@ -74,7 +74,7 @@ sct_testing/large/
                      |---- dataset_description.json --> description of dataset. See below for example
 ~~~~
 
-subject directory: dataset_description.json 
+subject directory: **dataset_description.json**
 ~~~
 {
 "Center":"unf",
@@ -86,7 +86,7 @@ subject directory: dataset_description.json
 }
 ~~~
 
-contrast directory: segmentation_description.json 
+contrast directory: **segmentation_description.json**
 ~~~
 {
 "cord": "Julien Cohen-Adad",
