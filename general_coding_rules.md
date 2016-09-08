@@ -26,6 +26,11 @@ sct_register_multimodal.main(args=['-i', 'template2anat.nii.gz',
                                    '-iseg', './label/template/PAM50_levels.nii.gz'
                                    '-dseg', t2star_sc_seg_fname,
                                    '-param', 'step=1,type=seg,algo=syn,metric=MeanSquares,iter=5:step=2,type=im,algo=slicereg,metric=MeanSquares,iter=5'])
+
+sct_concat_transfo.main(args=['-w', 'warp_template2anat.nii.gz,{0}'.format(multimodal_warp_name),
+                              '-d', t2star_fname,
+                              '-o', total_warp_name])
+
 ~~~
 N.B. Each element of the above list MUST be a string.
 
