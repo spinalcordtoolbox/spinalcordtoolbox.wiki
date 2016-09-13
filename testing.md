@@ -64,6 +64,7 @@ Brain data that includes small portion of the cervical cord. Example: HCP data.
 ~~~~
 sct_testing/large/
      |--- center_subject_id/
+              |---- dataset_description.json --> description of dataset. See below for example
               |---- contrast/ (Note: if several orientations and sequence, use e.g: contrast_sag/ax_stir. For a list of sequences, see: https://docs.google.com/spreadsheets/d/1XpvfM5vn5K6pzlvHYh9TcERSigz2fmsm_uzN7WoSdKA
                      |---- filename.nii.gz --> (note: the "filename" usually the same as contrast, e.g., t2. However, in case of mtr folder that includes mt0 and mt1, it might be different)
                      |---- filename_seg_manual.nii.gz --> manual cord segmentation
@@ -71,7 +72,7 @@ sct_testing/large/
                      |---- filename_lesion_manual.nii.gz --> manual lesion segmentation
                      |---- filename_labeled_center_manual.nii.gz --> labeled point in the middle of vert. body
                      |---- init_label_vertebrae.txt --> text file to initiate sct_label_vertebrae
-                     |---- dataset_description.json --> description of dataset. See below for example
+                     |---- segmentation_description.json --> description of segmentations (authors). See below for example
 ~~~~
 
 subject directory: **dataset_description.json**
