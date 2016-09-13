@@ -71,6 +71,7 @@ sct_testing/large/
                      |---- filename_gmseg_manual.nii.gz --> manual GM segmentation
                      |---- filename_lesion_manual.nii.gz --> manual lesion segmentation
                      |---- filename_labeled_center_manual.nii.gz --> labeled point in the middle of vert. body
+                     |---- labels.nii.gz --> labeled points (2) for testing sct_register_to_template
                      |---- init_label_vertebrae.txt --> text file to initiate sct_label_vertebrae
                      |---- segmentation_description.json --> description of segmentations (authors). See below for example
 ~~~~
