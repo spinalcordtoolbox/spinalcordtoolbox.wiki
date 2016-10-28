@@ -71,6 +71,11 @@ However, all modules required for template generation must be installed in the h
 ### What is required?
 minc-toolkit-v2 and all its dependencies (https://github.com/BIC-MNI/minc-toolkit-v2)
 To generate minc-toolkit-v2, you will need to compile curl with openssl enabled and CMake >=3.1 (https://cmake.org/) with your new curl binary. You may also have an issue with the patch morphology package (https://github.com/vfonov/patch_morphology). Disabling it for now is sufficient for the installation of minc-toolkit-v2. To do so, go into `patch_morphology_build` folder, type `ccmake .` and switch off the package installation (last option).
+Sometimes, you may end-up with an error on EZMINC. One solution is to switch to develop branch and redo all the build.
+```
+git checkout develop
+git submodule update
+```
 
 Note: As you don't have access to ```/usr``` directory, you must install everything into your ```/home/username```
 
