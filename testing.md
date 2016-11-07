@@ -5,23 +5,6 @@
   - **ferguson**: Debian, user installation: sct/sct333; dev installation: neuropoly/___
   - **bireli**: Ubuntu, dev installation: neuropoly/___
 
-# Docker
-
-Example for Ubuntu 14.04
-~~~
-docker run -it ubuntu:trusty /bin/bash
-~~~
-Inside docker:
-~~~
-sudo apt-get update
-apt-get install git-all
-sudo apt-get install curl
-cd home
-git clone --depth=1 -b <branch> https://github.com/neuropoly/spinalcordtoolbox.git
-cd spinalcordtoolbox
-./install_sct
-~~~
-
 # Syntax
 
 Below are example commands:
