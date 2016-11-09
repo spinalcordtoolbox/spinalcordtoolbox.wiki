@@ -5,8 +5,8 @@
 - use the neurodebian VM in folder_shared/vm
 
 ####Static compilation of isct_propseg
-- Downoload [itk]()
-- Donwnload [VTK]()
+- Downoload [itk](https://itk.org/ITK/resources/software.html)
+- Donwnload [VTK](http://www.vtk.org/download/)
 - Get cmake (>= 2.8.12)
 - Make sure that VTK and itk produce static lib in the cmake setup.
 - Write step by step procedure here!
