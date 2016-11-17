@@ -4,9 +4,9 @@ You can contribute to Spinal Cord Toolbox by opening a Pull Request.
 
 If your are new to git or github, the following articles may help you:
 
-See [Using Pull Requests](https://help.github.com/articles/using-pull-requests) for more information about Pull Requests.
-See [Fork A Repo](http://help.github.com/forking/) for an introduction to forking a repository and creating branches.
-See [Refining patches using git](https://github.com/erlang/otp/wiki/Refining-patches-using-git) for an introduction to cleaning up git branches.
+* See [Using Pull Requests](https://help.github.com/articles/using-pull-requests) for more information about Pull Requests.
+* See [Fork A Repo](http://help.github.com/forking/) for an introduction to forking a repository and creating branches.
+* See [Refining patches using git](https://github.com/erlang/otp/wiki/Refining-patches-using-git) for an introduction to cleaning up git branches.
 
 # Fixing a bug
 
