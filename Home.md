@@ -13,6 +13,8 @@ Welcome to the spinalcordtoolbox wiki!
 
 ### Programming rules
 
+* [[Contribution Guidelines|Contribution Guidelines]]
+
 * [modules, usage, errors](https://github.com/neuropoly/spinalcordtoolbox/wiki/general_coding_rules)
 * [file names](https://github.com/neuropoly/spinalcordtoolbox/wiki/file_name)
 * [variable names & classes](https://github.com/neuropoly/spinalcordtoolbox/wiki/variables)
