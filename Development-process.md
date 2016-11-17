@@ -31,6 +31,22 @@ Member :
 Here are some tips to help the review go smoothly and quickly.
 
 1. Keep it short. Keep the changes less then 50 lines.
-2. Focus on what the change should be. Example: Submit a separate pull request for a bug fix, creating a function, creating a command line.
-3. Write a verbose commit message. Explain the motivation/problem and design decision. Don't write how you solved the problem, the code should do that. Also include the issue number you are resolving. Example: `Solves #1012`
+2. Focus on committing 1 logical change at a time.
+3. Write a verbose commit message. [Detailed explanation of a good commit message](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
 4. Run a code style analyser on your changes. A code analyser is integrated into [PyCharm](https://www.jetbrains.com/help/pycharm/2016.1/code-inspection.html) or you can use [pyflakes](https://github.com/PyCQA/pyflakes)
+
+
+An example commit message might be:
+
+'''
+Redirect user to the requested page after login
+
+Users were being redirected to the home page after login, which is less
+useful than redirecting to the page they had originally requested before
+being redirected to the login form.
+
+* Store requested path in a session variable
+* Redirect to the stored location after successfully logging in the user
+
+Solves #1020
+'''
