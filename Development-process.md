@@ -38,15 +38,23 @@ Here are some tips to help the review go smoothly and quickly.
 
 An example commit message might be:
 
-'''
-Redirect user to the requested page after login
+```
+Short (50 chars or less) summary of changes
 
-Users were being redirected to the home page after login, which is less
-useful than redirecting to the page they had originally requested before
-being redirected to the login form.
+More detailed explanatory text, if necessary.  Wrap it to about 72
+characters or so.  In some contexts, the first line is treated as the
+subject of an email and the rest of the text as the body.  The blank
+line separating the summary from the body is critical (unless you omit
+the body entirely); tools like rebase can get confused if you run the
+two together.
 
-* Store requested path in a session variable
-* Redirect to the stored location after successfully logging in the user
+Further paragraphs come after blank lines.
+
+  - Bullet points are okay, too
+
+  - Typically a hyphen or asterisk is used for the bullet, preceded by a
+    single space, with blank lines in between, but conventions vary here
 
 Solves #1020
-'''
+```
+
