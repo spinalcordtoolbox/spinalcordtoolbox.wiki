@@ -1,0 +1,72 @@
+# Introduction
+
+You can contribute to Spinal Cord Toolbox by opening a Pull Request.
+
+If your are new to git or github, the following articles may help you:
+
+See [Using Pull Requests](https://help.github.com/articles/using-pull-requests) for more information about Pull Requests.
+See [Fork A Repo](http://help.github.com/forking/) for an introduction to forking a repository and creating branches.
+See [Refining patches using git](https://github.com/erlang/otp/wiki/Refining-patches-using-git) for an introduction to cleaning up git branches.
+
+# Fixing a bug
+
+* In most cases, pull requests for bug fixes should be based on the `master` branch.
+* Write a test case before fixing the bug (so that you will know that the test case catches the bug). For applications without a test suite in the git repository, it would be appreciated if you provide a small code sample in the commit message or email a module that will provoke the failure.
+
+# Adding a new feature
+
+* In most cases, pull requests for new features should be based on the master branch.
+* It is important to write a good commit message explaining why the feature is needed. We prefer that the information is in the commit message, so that anyone that want to know two years later why a particular feature can easily find out. It does no harm to provide the same information in the pull request (if the pull request consists of a single commit, the commit message will be added to the pull request automatically).
+* With few exceptions, it is mandatory to write a new test case that tests the feature. The test case is needed to ensure that the features does not stop working in the future.
+* If you are implementing a new feature, also update the documentation to describe the feature.
+* Make sure to cite any papers, algorithms or articles that can help understand the implementation of the feature.
+
+# Code Review 
+
+[What is code review?](https://help.github.com/articles/about-pull-request-reviews/)
+
+Any changes submitted to the master branch will go through code review. For a pull request to be accepted it must have:
+
+* At least 2 members approve the changes.
+* TravisCI must pass successfully
+
+Reviewing members are :
+* @jcohenadad
+* @charleygros
+* @SaraDupont
+* @benjamindeleener
+* @poquirion
+* @slevyrosetti
+* @peristeri
+
+# Before submitting a pull request
+
+Here are some tips to help the review go smoothly and quickly.
+
+1. Keep it short. Keep the changes less then 50 lines.
+2. Focus on committing 1 logical change at a time.
+3. Write a verbose commit message. [Detailed explanation of a good commit message](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
+4. Run a code style analyser on your changes. A code analyser is integrated into [PyCharm](https://www.jetbrains.com/help/pycharm/2016.1/code-inspection.html) or you can use [pyflakes](https://github.com/PyCQA/pyflakes)
+
+An example commit message might be:
+
+```
+Short (50 chars or less) summary of changes
+
+More detailed explanatory text, if necessary.  Wrap it to about 72
+characters or so.  In some contexts, the first line is treated as the
+subject of an email and the rest of the text as the body.  The blank
+line separating the summary from the body is critical (unless you omit
+the body entirely); tools like rebase can get confused if you run the
+two together.
+
+Further paragraphs come after blank lines.
+
+  - Bullet points are okay, too
+
+  - Typically a hyphen or asterisk is used for the bullet, preceded by a
+    single space, with blank lines in between, but conventions vary here
+
+Solves #1020
+```
+
