@@ -14,14 +14,12 @@ Welcome to the spinalcordtoolbox wiki!
 ### Programming rules
 
 * [[Contribution Guidelines|Contribution Guidelines]]
-
 * [modules, usage, errors](https://github.com/neuropoly/spinalcordtoolbox/wiki/general_coding_rules)
 * [file names](https://github.com/neuropoly/spinalcordtoolbox/wiki/file_name)
 * [variable names & classes](https://github.com/neuropoly/spinalcordtoolbox/wiki/variables)
 * [flags](https://github.com/neuropoly/spinalcordtoolbox/wiki/flags)
 * [Commenting code](https://github.com/neuropoly/spinalcordtoolbox/wiki/commenting)
 * [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
-* [Example file](https://github.com/neuropoly/spinalcordtoolbox/blob/master/scripts/sct_otsu.py)
 
 ### Misc
  * [Compute Canada](https://github.com/neuropoly/spinalcordtoolbox/wiki/compute_canada)
