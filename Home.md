@@ -20,7 +20,6 @@ Welcome to the spinalcordtoolbox wiki!
 * [variable names & classes](https://github.com/neuropoly/spinalcordtoolbox/wiki/variables)
 * [flags](https://github.com/neuropoly/spinalcordtoolbox/wiki/flags)
 * [Commenting code](https://github.com/neuropoly/spinalcordtoolbox/wiki/commenting)
-* [editing](https://github.com/neuropoly/spinalcordtoolbox/wiki/editing)
 * [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
 * [Example file](https://github.com/neuropoly/spinalcordtoolbox/blob/master/scripts/sct_otsu.py)
 
