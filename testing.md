@@ -16,7 +16,7 @@ isct_test_function -f sct_propseg -d /Volumes/data_raid/data_shared/sct_testing/
 
 **sct_register_to_template**
 ~~~
-isct_test_function -f sct_register_to_template -d /Volumes/data_raid/data_shared/sct_testing/large/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -l t2/labels.nii.gz\" -v 1
+isct_test_function -f sct_register_to_template -d /Volumes/data_raid/data_shared/sct_testing/large/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -l t2/labels.nii.gz\"
 ~~~
 
 **sct_label_vertebrae**
