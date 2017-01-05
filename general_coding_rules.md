@@ -13,7 +13,7 @@ import sct_utils as sct
 
 To import other modules from SCT, use:
 ```Python
-from sct_convert import convert
+import sct_convert.convert
 ```
 
 ### Calling another SCT function
