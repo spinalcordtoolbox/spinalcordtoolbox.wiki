@@ -6,6 +6,11 @@ import os
 import numpy as np
 ````
 
+Please **DO NOT** use this (because of redondant cyclic import in python call):
+```Python
+from os import path
+````
+
 To import sct_utils, use:
 ```Python
 import sct_utils as sct
