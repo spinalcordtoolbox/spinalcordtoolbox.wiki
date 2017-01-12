@@ -20,7 +20,7 @@ Welcome to the spinalcordtoolbox wiki!
 * [flags](https://github.com/neuropoly/spinalcordtoolbox/wiki/flags)
 * [Commenting code](https://github.com/neuropoly/spinalcordtoolbox/wiki/commenting)
 * [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
-* [Common tools in Python](https://github.com/neuropoly/spinalcordtoolbox/wiki/Common-tools-in-Python)
+* [Moving away from sct.run](https://github.com/neuropoly/spinalcordtoolbox/wiki/Moving-away-from-sct.run)
 
 ### Misc
  * [Compute Canada](https://github.com/neuropoly/spinalcordtoolbox/wiki/compute_canada)
