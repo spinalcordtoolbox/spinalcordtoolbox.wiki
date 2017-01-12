@@ -82,6 +82,7 @@ contrast directory: **segmentation_description.json**
 "cord": "Julien Cohen-Adad",
 "gm": "Charley Gros",
 "lesion": "Josefina"
+"label_disks": "Benjamin De Leener
 }
 ~~~
 
