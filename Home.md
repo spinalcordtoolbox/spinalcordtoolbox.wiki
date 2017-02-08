@@ -2,7 +2,7 @@ Welcome to the spinalcordtoolbox wiki!
 
 ### General organization
 
-* [Installation for the developer](https://github.com/neuropoly/spinalcordtoolbox/wiki/installation_dev)
+* [Install a development environment](https://github.com/neuropoly/spinalcordtoolbox/wiki/installation_dev)
 * [Data organization](https://github.com/neuropoly/spinalcordtoolbox/wiki/data_organization)
 * [Binaries](https://github.com/neuropoly/spinalcordtoolbox/wiki/binaries)
 * [GIT rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
