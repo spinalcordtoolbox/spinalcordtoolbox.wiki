@@ -4,7 +4,7 @@ Welcome to the spinalcordtoolbox wiki!
 
 * [Install a development environment](https://github.com/neuropoly/spinalcordtoolbox/wiki/installation_dev)
 * [Data organization](https://github.com/neuropoly/spinalcordtoolbox/wiki/data_organization)
-* [Binaries](https://github.com/neuropoly/spinalcordtoolbox/wiki/binaries)
+* [Build SCT binaries](https://github.com/neuropoly/spinalcordtoolbox/wiki/binaries)
 * [GIT rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
 * [Testing](https://github.com/neuropoly/spinalcordtoolbox/wiki/testing)
 * [Versioning](https://github.com/neuropoly/spinalcordtoolbox/wiki/versioning)
