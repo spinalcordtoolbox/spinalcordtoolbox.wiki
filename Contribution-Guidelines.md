@@ -71,3 +71,20 @@ Further paragraphs come after blank lines.
 Solves #1020
 ```
 
+# After submitting a pull request.
+
+To help prioritize the request, add labels that describe the type and impact of the change. A change can have multiple types if it is appropriate but would have only 1 impact label. Such as `bug documentation fix:patch`.
+
+## Change type
+* `bug` if the change fixes a error in the code.
+* `feature` if the change introduces a new functionality to SCT.
+* `enhancement` if the change expands an existing functionality.
+* `documentation` if the change is documentation related to SCT.
+* `testing` if the change is test related to SCT.
+* `installation` if the change alters the installation of SCT.
+
+## Change impact
+* `fix:patch` the change does not alter the behaviour of SCT. In most cases, `bug`, `documentation` and `testing` fall in this category
+* `fix:minor` the change either changes the API or the output of SCT. `feature` and `enhancement` are most probable.
+* `fix:major`  the change is large enough that is no longer possible to guarantee backwards compatibility.
+
