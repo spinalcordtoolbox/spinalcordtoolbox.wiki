@@ -6,7 +6,6 @@ Welcome to the spinalcordtoolbox wiki!
 * [Data organization](https://github.com/neuropoly/spinalcordtoolbox/wiki/data_organization)
 * [Build SCT binaries](https://github.com/neuropoly/spinalcordtoolbox/wiki/binaries)
 * [GIT rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
-* [Pull requests](https://github.com/neuropoly/spinalcordtoolbox/wiki/pull_requests)
 * [Testing](https://github.com/neuropoly/spinalcordtoolbox/wiki/testing)
 * [Versioning](https://github.com/neuropoly/spinalcordtoolbox/wiki/versioning)
 * [Notes](https://github.com/neuropoly/spinalcordtoolbox/wiki/notes)
