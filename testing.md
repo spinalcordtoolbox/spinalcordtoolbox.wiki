@@ -11,12 +11,12 @@ Below are example commands:
 
 **sct_propseg**
 ~~~
-isct_test_function -f sct_propseg -d /Volumes/data_raid/data_shared/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1\"
+isct_test_function -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1\"
 ~~~
 
 **sct_register_to_template**
 ~~~
-isct_test_function -f sct_register_to_template -d /Volumes/data_raid/data_shared/sct_testing/large/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -l t2/labels.nii.gz\"
+isct_test_function -f sct_register_to_template -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -l t2/labels.nii.gz\"
 ~~~
 
 **sct_label_vertebrae**
@@ -26,7 +26,7 @@ isct_test_function -f sct_label_vertebrae -d /Volumes/data_raid/data_shared/sct_
 
 **sct_segment_graymatter**
 ~~~
-isct_test_function -f sct_segment_graymatter -d /Volumes/data_raid/data_shared/sct_testing/large/ -p \"-i t2s/t2s.nii.gz -s t2s/t2s_seg_manual.nii.gz -vertfile None -ref t2s/t2s_gmseg_manual.nii.gz\"
+isct_test_function -f sct_segment_graymatter -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t2s/t2s.nii.gz -s t2s/t2s_seg_manual.nii.gz -vertfile None -ref t2s/t2s_gmseg_manual.nii.gz\"
 ~~~
 
 # Data 
@@ -42,11 +42,8 @@ Location:
 https://github.com/neuropoly/spinalcordtoolbox/releases/download/v3.0_beta17/sct_testing_data.zip
 ~~~~
 
-## data_shared/sct_testing/large
+## 132.207.65.40/Public_JCA/sct_testing/large
 Large dataset for exhaustive testing.
-
-## data_shared/sct_testing/brain
-Brain data that includes small portion of the cervical cord. Example: HCP data.
 
 ## File naming convention:
 ~~~~
@@ -95,7 +92,8 @@ Use this script to go faster: `data_shared/sct_testing/batch_generate_ground_tru
 used in sct_testing:
 ~~~
 status=0 --> pass
-status=200 --> input or ground-truth file not found
+status=200 --> input file not found
+status=201 --> ground truth file not found
 status=1,256,512,... --> crash
 status=99 --> integrity fail
 ~~~
