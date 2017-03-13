@@ -85,7 +85,7 @@ contrast directory: **segmentation_description.json**
 
 ## Generate ground-truth data
 
-Use this script to go faster: `data_shared/sct_testing/batch_generate_ground_truth_data.sh`
+Use this script to go faster: `132.207.65.40/Public_JCA/sct_testing/sct_testing/batch_generate_ground_truth_data.sh`
 
 ### status for testing
 
