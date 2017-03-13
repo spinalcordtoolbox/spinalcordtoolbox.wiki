@@ -43,6 +43,7 @@ https://github.com/neuropoly/spinalcordtoolbox/releases/download/v3.0_beta17/sct
 ~~~~
 
 ## 132.207.65.40/Public_JCA/sct_testing/large
+Connect with your polygrames account.
 Large dataset for exhaustive testing.
 
 ## File naming convention:
