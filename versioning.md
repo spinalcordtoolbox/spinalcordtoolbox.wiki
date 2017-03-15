@@ -9,15 +9,17 @@ Version is indicated in file **version.txt**:
 ![github_branches](https://cloud.githubusercontent.com/assets/2482071/10404982/17eae938-6ea4-11e5-85f9-f2d942b2a73f.png)
 
 ### Checklist for creating a new release:
-- update CHANGES.md, then commit+push
-- checkout branch: release
-- merge master --> release
-- edit version.txt, commit, then push
-  - example: 3.0
+- from branch `master`, create new temporary branch (example: `jca-release`)
+- update CHANGES.md by running `python $SCT_DIR/install/changelog.py`
+- commit, push to `jca-release`
+- checkout branch `release`
+- merge `jca-release` into `release`
+- edit version.txt (example: 3.0.1), commit, then push
+- create a PR to merge `jca-release` into `master`
 - on GitHub: create new release (new tag will be created automatically)
   - **IMPORTANT**: add "v" before tag version. Example: v3.0 
   - **IMPORTANT**: choose Target: release
-  - In the description, copy/paste this: https://github.com/neuropoly/spinalcordtoolbox/blob/master/CHANGES.md
+  - In the description, copy/paste this: https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md
 
 ### Checklist for creating a new patch:
 - update CHANGES.md, then commit+push
