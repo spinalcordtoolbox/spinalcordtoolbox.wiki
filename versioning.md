@@ -10,7 +10,7 @@ Version is indicated in file **version.txt**:
 
 ### Checklist for creating a new release:
 - from branch `master`, create new temporary branch (example: `jca-release`)
-- update CHANGES.md by running `python $SCT_DIR/install/changelog.py`
+- update CHANGES.md by running `python $SCT_DIR/install/sct_changelog.py`
 - commit, push to `jca-release`
 - checkout branch `release`
 - merge `jca-release` into `release`
