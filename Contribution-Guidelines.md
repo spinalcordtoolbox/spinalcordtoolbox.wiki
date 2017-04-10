@@ -14,6 +14,18 @@ If your are new to git or github, the following articles may help you:
 * In most cases, pull requests for bug fixes should be based on the `master` branch.
 * Write a test case before fixing the bug (so that you will know that the test case catches the bug). For applications without a test suite in the git repository, it would be appreciated if you provide a small code sample in the commit message or email a module that will provoke the failure.
 
+## Bug reporting template
+
+For issues that are not straight forward, please use the template to structure the bug report:
+
+    Title: [BUG] Summary of the issue. ex:"[BUG] sct_image command crashes when cropping image."
+
+    Environment: Specify what OS and SCT version you are using.
+    Step to reproduce: List all the steps that caused the issue.
+    Expected results:
+    Actual results:
+    Data that caused the issue:
+
 # Adding a new feature
 
 * In most cases, pull requests for new features should be based on the master branch.
@@ -21,6 +33,19 @@ If your are new to git or github, the following articles may help you:
 * With few exceptions, it is mandatory to write a new test case that tests the feature. The test case is needed to ensure that the features does not stop working in the future.
 * If you are implementing a new feature, also update the documentation to describe the feature.
 * Make sure to cite any papers, algorithms or articles that can help understand the implementation of the feature.
+
+## Feature request template
+
+When proposing a new feature, a discussion will be conducted around the feature. Here a good way to present the new feature in the github issues.
+
+    Title: [FEATURE] Summary of the feature.
+
+    Motivation: Explain why the feature is needed.
+    Use Case: Explain how the feature will be used, provide all the necessary steps.
+    Expected Outcome: What will the outcome be.
+    Citation: Provide references to any theoretical work to help the reader better understand the feature.
+
+  
 
 # Code Review 
 
