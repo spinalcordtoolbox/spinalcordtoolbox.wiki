@@ -18,6 +18,14 @@ Version is indicated in file **version.txt**:
 - merge `jca-release` into `release`
 - edit version.txt (example: 3.0.1), commit, then push
 - create a PR to merge `jca-release` into `master`
+- Test the release
+  - download the release from the release branch
+  - install it
+  - test it:
+    - sct_download_data -d course_hawaii17
+    - cd sct_course-hawaii17/multi_subject
+    - `./run_all.sh`
+    - when the first segmentation is created, open a new Terminal and start the QC: sct_qc -folder XXX
 - on GitHub: create new release (new tag will be created automatically)
   - **IMPORTANT**: add "v" before tag version. Example: v3.0 
   - **IMPORTANT**: choose Target: release
