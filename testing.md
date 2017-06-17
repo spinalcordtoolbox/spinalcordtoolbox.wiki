@@ -11,17 +11,17 @@ Below are example commands:
 
 **sct_propseg**
 ~~~
-isct_test_function -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1\"
+sct_pipeline -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1\"
 ~~~
 
 **sct_register_to_template**
 ~~~
-isct_test_function -f sct_register_to_template -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -l t2/labels.nii.gz\"
+sct_pipeline -f sct_register_to_template -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -l t2/labels.nii.gz\"
 ~~~
 
 **sct_label_vertebrae**
 ~~~
-isct_test_function -f sct_label_vertebrae -d /Volumes/data_raid/data_shared/sct_testing/large/ -p \"-i t1/t1.nii.gz -s t1/t1_seg_manual.nii.gz -c t1 -v 2\"
+sct_pipeline -f sct_label_vertebrae -d /Volumes/data_raid/data_shared/sct_testing/large/ -p \"-i t1/t1.nii.gz -s t1/t1_seg_manual.nii.gz -c t1 -v 2\"
 ~~~
 
 **sct_segment_graymatter**
