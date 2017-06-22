@@ -14,6 +14,7 @@ FILES:
   -vertfile        vertebral labeling file. Default: label/template/MNI-Poly-AMU_level.nii.gz 
   -o               output file (to specify output folder, use -ofolder)
 FOLDERS:
+  -f               Folder used as input for processing, e.g. registered template.
   -ofolder         output folder
   -t               Path to template (default: $SCT_DIR/data/PAM50)
 PARAMS:
