@@ -12,7 +12,7 @@ Below are example commands:
 
 **sct_propseg**
 ~~~
-sct_pipeline -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1\" -email addr_to=YOUR_EMAIL,passwd_from=PASSWD_FOR_SCTADDR.
+sct_pipeline -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1\"
 ~~~
 
 **sct_register_to_template**
@@ -28,6 +28,13 @@ sct_pipeline -f sct_label_vertebrae -d /Volumes/data_raid/data_shared/sct_testin
 **sct_segment_graymatter**
 ~~~
 sct_pipeline -f sct_segment_graymatter -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t2s/t2s.nii.gz -s t2s/t2s_seg_manual.nii.gz -vertfile None -ref t2s/t2s_gmseg_manual.nii.gz\"
+~~~
+
+## Email alert
+
+Add this to the command:
+~~~
+-email addr_to=YOUR_EMAIL,passwd_from=PASSWD_FOR_SCTADDR.
 ~~~
 
 # Data 
