@@ -4,6 +4,7 @@
   - **monk**: OSX Mountain Lion, user installation: sct/sct33
   - **ferguson**: Debian, user installation: sct/sct333; dev installation: neuropoly/___
   - **bireli**: Ubuntu, dev installation: neuropoly/___
+  - **stark**: Supercomputer at UNF (64 cores). Note: sct_testing/large is installed on STARK computer. To update it using rsync, use the script: ''@django/Users/jcohen/maintenance/update_testing_large_on_stark.sh''
 
 # Syntax
 
@@ -11,7 +12,7 @@ Below are example commands:
 
 **sct_propseg**
 ~~~
-sct_pipeline -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1\"
+sct_pipeline -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1\" -email addr_to=YOUR_EMAIL,passwd_from=PASSWD_FOR_SCTADDR.
 ~~~
 
 **sct_register_to_template**
