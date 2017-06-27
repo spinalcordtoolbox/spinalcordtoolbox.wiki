@@ -27,4 +27,8 @@ In the spirit of the [Kanban board](https://en.wikipedia.org/wiki/Kanban_board) 
 4. `card:WORK_IN_PROGRESS`: The issue is currently worked on.
 5. `card:TO_REVIEW`: A pull request is assigned to the issue and the pull request is currently under review.
 
-Once the pull request is merged and the issue is closed, the card labels can be removed. For open issues with no card labels, they are placed under `card:BACKLOG` by default. 
+Once the pull request is merged and the issue is closed, the card labels can be removed. For open issues with no card labels, they are placed under `card:BACKLOG` by default.
+
+# Impact
+
+The command name label are to point out which commands are impacted by the issue and pull request. You can add multiple commands if the change impacts a common dependency. 
