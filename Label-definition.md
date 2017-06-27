@@ -1,0 +1,30 @@
+# Issue category
+
+Most issues and pull requests fall into the following categories. 
+
+* `bug` if the change fixes a error in the code.
+* `feature` if the change introduces a new functionality to SCT.
+* `enhancement` if the change expands an existing functionality.
+* `documentation` if the change is documentation related to SCT.
+* `testing` if the change is test related to SCT.
+* `installation` if the change alters the installation of SCT.
+
+# Change impact
+
+The label points out the level of change the user will encounter after the change is integrated into the release. In most cases, the label is assigned on the pull request. 
+
+* `fix:patch` the change does not alter the behaviour of SCT. In most cases, `bug`, `documentation` and `testing` fall in this category
+* `fix:minor` the change either changes the API or the output of SCT. `feature` and `enhancement` are most probable.
+* `fix:major`  the change is large enough that is no longer possible to guarantee backwards compatibility.
+
+# The workflow phase
+
+In the spirit of the [Kanban board](https://en.wikipedia.org/wiki/Kanban_board) the label represent what state the issue is in.
+
+1. `card:BACKLOG`: The issue is in the conception phase. It is a collection of ideas and not assigned to anyone yet.
+2. `card:DESIGN_DISCUSSION`: The issue is up for discussion at the next meeting. At the meeting, the outcome and implementation is clarified and documented. For straight forward issues, the issue can bypass this state.
+3. `card:TODO`: The issue is well defined and is assigned to someone.
+4. `card:WORK_IN_PROGRESS`: The issue is currently worked on.
+5. `card:TO_REVIEW`: A pull request is assigned to the issue and the pull request is currently under review.
+
+Once the pull request is merged and the issue is closed, the card labels can be removed. For open issues with no card labels, they are placed under `card:BACKLOG` by default. 
