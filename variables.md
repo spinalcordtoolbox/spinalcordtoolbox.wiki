@@ -24,6 +24,10 @@ im_seg
 im_label
 ~~~
 
+## Anatomical vocabulary
+
+Intervertebral disc (not disk).
+
 ## Classes
 
 ```python
