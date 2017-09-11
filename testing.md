@@ -12,6 +12,11 @@
 
 Below are example commands:
 
+**sct_get_centerline**
+~~~
+sct_pipeline -f sct_get_centerline -d ${PATH_TESTING} -p \"-i t2/t2.nii.gz -c t2\"
+~~~
+
 **sct_propseg**
 ~~~
 sct_pipeline -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1\"
