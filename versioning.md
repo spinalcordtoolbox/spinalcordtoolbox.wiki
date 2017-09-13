@@ -33,7 +33,9 @@ python $SCT_DIR/install/sct_changelog.py
 - on GitHub: create new release (new tag will be created automatically)
   - **IMPORTANT**: add "v" before tag version. Example: v3.0 
   - **IMPORTANT**: choose Target: release
-  - In the description, copy/paste this: https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md
+  - Description:
+    - Copy/paste this: https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md
+    - Copy/paste results of batch_processing
 
 ### Checklist for creating a new patch:
 - update CHANGES.md, then commit+push
