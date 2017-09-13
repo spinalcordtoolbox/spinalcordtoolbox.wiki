@@ -12,7 +12,7 @@ Version is indicated in file **version.txt**:
 - test the batch_processing.sh and make sure the numerical outputs as well as the fslview outputs are good.
 - make sure to create a milestone for the new release that includes all PRs that should be displayed in the CHANGES.
 - from branch `master`, create new temporary branch (example: `jca-release`)
-- update CHANGES.md by running `python $SCT_DIR/install/sct_changelog.py`
+- update CHANGES.md by running `source $SCT_DIR/python/bin/activate; python $SCT_DIR/install/sct_changelog.py`
 - commit, push to `jca-release`
 - checkout branch `release`
 - merge `jca-release` into `release`
