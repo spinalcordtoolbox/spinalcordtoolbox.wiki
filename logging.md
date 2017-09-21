@@ -21,3 +21,6 @@ class MyClass(object):
 def my_method():
     sct.log.warning("my_method is being deprecate, please use my_better_method instead")
 ```
+### log levels and print good practice
+https://docs.python.org/2/howto/logging.html
+
