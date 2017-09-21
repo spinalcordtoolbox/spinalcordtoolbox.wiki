@@ -24,3 +24,23 @@ def my_method():
 ### log levels and print good practice
 https://docs.python.org/2/howto/logging.html
 
+## Activating the logger in a command line script
+First thing in you program, set the log to stdout 
+
+```python
+if __name__ == "__main__":
+    sct.start_stream_logger()
+    # call main function
+    main()
+```
+
+Adding log to a file
+```python
+def method_that_print_to_stdout_and_a_file():
+    ## if /tmp/a_log_file.log exist, log is append, this is the default behavior
+    file_handler = sct.add_file_handler_to_logger(filename="/tmp/a_log_file.log", mode='a')
+    sct.log.info("I log to stdout and to a file")
+    sct.remove_handler(file_handler)
+    sct.log.info("I log to stdout only")
+
+```
