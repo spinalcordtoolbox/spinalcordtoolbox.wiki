@@ -21,6 +21,7 @@ Welcome to the spinalcordtoolbox wiki!
 * [Commenting code](https://github.com/neuropoly/spinalcordtoolbox/wiki/commenting)
 * [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
 * [Moving away from sct.run](https://github.com/neuropoly/spinalcordtoolbox/wiki/Moving-away-from-sct.run)
+* [Logging](https://github.com/neuropoly/spinalcordtoolbox/wiki/logging)
 
 ### Misc
  * [Compute Canada](https://github.com/neuropoly/spinalcordtoolbox/wiki/compute_canada)
