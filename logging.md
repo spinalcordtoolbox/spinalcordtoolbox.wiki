@@ -44,3 +44,14 @@ def method_that_print_to_stdout_and_a_file():
     sct.log.info("I log to stdout only")
 
 ```
+## Configuring log LEVEL and FORMAT
+The default level=INFO
+it can be set in your ~/.sctrc
+
+```bash
+export SCT_LOG_FORMAT='%(filename)-20s:%(lineno)05d %(asctime)s - %(levelname)s - %(message)s'
+export SCT_LOG_LEVEL='INFO'
+#export SCT_LOG_LEVEL='DEBUG'
+```
+
+
