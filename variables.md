@@ -8,6 +8,8 @@ For iteration, use ```i``` followed by meaningful character. Example, if you loo
 path_data      string     /users/john/data/  (use function: sct.slash_at_the_end(poufpouf, 1)
 file_data      string     my_file
 ext_data       string     nii.gz
+path_tmp       string     temp path
+path_cwd       string     path to current working directory
 fname_data     string     /users/john/data/my_file.nii.gz
 ftmp_data      string     temporary file name with extension that is updated within the code. E.g.: data.nii --> data_crop.nii --> data_crop_sub.nii
 im             object     msct_image object
