@@ -1,3 +1,35 @@
+## Short logging introduction
+
+Python logging comprise two _moving parts_: the _logger_, and the _handlers_ which can be numerous. 
+
+The _logger_ for sct scripts is available under `sct_util.log`. It is used to record information and its level while the _handler_ decides where this information will be printed, it can be to stdout and sdterr with a `StreamHandler`, to a file with a `FileHandler`, to a web server with a `SocketHandler`, etc. If you have no handler activated, you will not gat any logs. If many handlers are activated, you will get simultaneous logs to many devices. For more information on handler, see https://docs.python.org/2/library/logging.handlers.html.
+
+In the code, you will see different places where the logs are sent to files. However, there is only one place where the logs are sent to stdout, and that is just under the `if __name__ == "__main__":` call. This is the only place where they should be. If you are developing a new tool and need to see the logs in, for example the python prompt, just call 
+```python
+>>> sct.start_stream_logger()
+>>> sct_propseg.main(my_options)
+>>> sct_image.main(my_options)
+```
+once. 
+
+If you test the tool from a python script, just initiate the logger at the root of that script
+```python
+#!/usr/bin/env python
+import sct_utils as sct
+
+
+def my_new_sct_method()
+    ret = sct_fun_stuff_to_your_spine()
+    sct_moco.moco(ret)
+
+
+sct.start_stream_logger()
+my_new_sct_method()
+sct_other_things()
+
+```
+
+
 ## Using the logger:
 
 You can get the SCT logger from the `sct_util` module:
