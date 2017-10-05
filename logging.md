@@ -1,4 +1,4 @@
-## Short logging introduction
+## Quick and dirty introduction to logging 
 
 Python logging comprise two _moving parts_: the _logger_, and the _handlers_ which can be numerous. 
 
