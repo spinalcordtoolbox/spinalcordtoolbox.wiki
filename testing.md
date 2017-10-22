@@ -1,3 +1,14 @@
+# Make your SCT function testing-compatible
+The function that runs the test is called `sct_testing`. It calls a test script called `test_myfunction`. For example, the test for `sct_propseg` is called `test_sct_propseg.py`. All test functions are located under `$SCT_DIR/testing`.
+A test function has at least:
+- `init()` --> defines default arguments
+- `test_integrity()` --> for integrity testing.
+If integrity testing requires an external ground-truth file, this file needs to be specified as an input argument of the function, with the flag `-igt`. Example: `sct_propseg -i t2.nii.gz -c t2 -igt t2_seg_manual.nii.gz`.
+Also see examples of testing functions with and without integrity testing:
+- TODO
+- TODO
+- TODO
+ 
 # Computers
 
   - **pass**: OSX Mountain Lion, user installation: sct/sct33
