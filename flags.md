@@ -3,7 +3,7 @@
 N.B. Rule: use "-" instead of "_" for separating words. E.g.: -init-mask
 ~~~
 FILES:
-  -i               input data
+  -i               input image data
   -s               segmentation file
   -l               labels file
   -w               file for warping field
