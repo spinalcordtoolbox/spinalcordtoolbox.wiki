@@ -1,5 +1,4 @@
 # Development Acknowledgement
-## Quality Control
 
 The initial design and development of the quality control component was submitted by
 * [@kengupolymtl](https://github.com/kengupolymtl)
