@@ -15,7 +15,9 @@ Welcome to the spinalcordtoolbox wiki!
 
 * [[Contribution Guidelines|Contribution Guidelines]]
 * [modules, usage, errors](https://github.com/neuropoly/spinalcordtoolbox/wiki/general_coding_rules)
-* [file names](https://github.com/neuropoly/spinalcordtoolbox/wiki/file_name)
+* Folders/Files in SCT
+  * [The dev/ folder](https://github.com/neuropoly/spinalcordtoolbox/wiki/dev_folder)
+  * [File names](https://github.com/neuropoly/spinalcordtoolbox/wiki/file_name)
 * [variable names & classes](https://github.com/neuropoly/spinalcordtoolbox/wiki/variables)
 * [flags](https://github.com/neuropoly/spinalcordtoolbox/wiki/flags)
 * [Commenting code](https://github.com/neuropoly/spinalcordtoolbox/wiki/commenting)
