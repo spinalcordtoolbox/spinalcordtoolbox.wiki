@@ -2,6 +2,7 @@ The dev/ folder contains a lot of junk and a lot of still-in-use functions. The 
 
 **Still in use**
 - atlas --> WM atlas creation
+- spinal_level
 
 **Code to be compile (so we should probably move somewhere else)**
 - isct_bsplineapproximator --> @ben?
@@ -33,6 +34,11 @@ The dev/ folder contains a lot of junk and a lot of still-in-use functions. The 
 - sct_resample
 - sct_scad.py
 - sct_schedule_TxTy.txt
+- sct_segment_gray_matter_asman
+- sct_smooth_spinal_cord__ISABELLE.py
+- sct_smooth_spinal_cord_shifting_centerline.py
+- tamag
+- wt_scripts
 
 **Dunno**
 - control_points --> @ben?
@@ -47,8 +53,14 @@ The dev/ folder contains a lot of junk and a lot of still-in-use functions. The 
 - sct_nurbs.py --> @ben?
 - sct_register_spine_straightened_to_template.py --> @ben?
 - sct_register_straight_spinalcord_to_template.py --> @ben?
-- sct_sdika_3.py
-- sct_sdika.py
-- sct_seg_utility.py
+- sct_sdika_3.py --> @ben?
+- sct_sdika.py --> @ben?
+- sct_seg_utility.py --> @ben?
+- sct_transform_VTK_mesh --> @ben?
+- straightening --> @ben?
+- template --> @ben?
+- template_creation
+- template_preprocessing --> @ben?
+- viewer_slider --> @ben?
 
 UNFINISHED-- WILL FINISHED LATER
