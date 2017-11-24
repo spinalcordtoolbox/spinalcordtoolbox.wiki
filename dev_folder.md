@@ -62,5 +62,3 @@ The dev/ folder contains a lot of junk and a lot of still-in-use functions. The 
 - template_creation
 - template_preprocessing --> @ben?
 - viewer_slider --> @ben?
-
-UNFINISHED-- WILL FINISHED LATER
