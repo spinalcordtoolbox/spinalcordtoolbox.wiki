@@ -3,7 +3,7 @@ The dev/ folder contains a lot of junk and a lot of still-in-use functions. The 
 **Still in use**
 - atlas --> WM atlas creation
 
-** Code to be compile (so we should probably move somewhere else)**
+**Code to be compile (so we should probably move somewhere else)**
 - isct_bsplineapproximator --> @ben?
 - isct_crop_image --> @ben?
 - isct_dice_coefficient --> @ben?
@@ -11,7 +11,7 @@ The dev/ folder contains a lot of junk and a lot of still-in-use functions. The 
 - isct_propseg --> @ben?
 - isct_vesselness --> @ben?
 
-** Could be used in the future **
+**Could be used in the future**
 - githook
 - GM_atlas
 - itk_transfo
