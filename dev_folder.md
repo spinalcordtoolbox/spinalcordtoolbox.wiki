@@ -49,5 +49,6 @@ The dev/ folder contains a lot of junk and a lot of still-in-use functions. The 
 - sct_register_straight_spinalcord_to_template.py --> @ben?
 - sct_sdika_3.py
 - sct_sdika.py
+- sct_seg_utility.py
 
 UNFINISHED-- WILL FINISHED LATER
