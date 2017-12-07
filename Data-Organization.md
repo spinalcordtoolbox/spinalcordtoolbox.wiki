@@ -1,7 +1,5 @@
-# Data organization
-
 Please respect the following path/file naming:
-
+```
 - subject_x/
     - t1/
         - t1.nii.gz
