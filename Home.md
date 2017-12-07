@@ -21,6 +21,7 @@ Welcome to the spinalcordtoolbox wiki!
 * [variable names & classes](https://github.com/neuropoly/spinalcordtoolbox/wiki/variables)
 * [flags](https://github.com/neuropoly/spinalcordtoolbox/wiki/flags)
 * [Commenting code](https://github.com/neuropoly/spinalcordtoolbox/wiki/commenting)
+* [SCT development hints](./development-hints)
 * [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
 * [Moving away from sct.run](https://github.com/neuropoly/spinalcordtoolbox/wiki/Moving-away-from-sct.run)
 * [Logging](https://github.com/neuropoly/spinalcordtoolbox/wiki/logging)
