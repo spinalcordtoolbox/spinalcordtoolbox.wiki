@@ -1,26 +1,66 @@
 Most file OS commands can be found [here (shutils)](https://docs.python.org/2/library/shutil.html) and [here (os)](https://docs.python.org/2/library/os.html)
 
 # Basic sytem call replacement:
-* Copy a file: `cp filename path` --> `shutil.copy(filename, path)`
-* Delete a file: `rm path_to_file` --> `os.remove(path_to_file, ignore_errors=True)`
-* Delete a folder (only) recursively: `rm -rf path` --> `shutil.rmtree(path, ignore_errors=True)`
-* Get environment variable: `status, path_sct = commands.getstatusoutput('echo $SCT_DIR')` --> `path_sct = os.environ.get('SCT_DIR')`
-* Rename a file: `mv filename1 filename2`--> `os.rename(filename1, filename2)`
+
+* When copying a file:  
+  ```patch
+  -sct.run('cp src dst')
+  +sct.copy(src, dst)
+  ```
+
+  Rationale:
+
+  * Avoids to run a subprocess
+  * ... which may not exist on Windows
+  * `shutil.copy()` pops an exception if `src` is actually the same file as `dst` (which can happen)
+
+* To delete a file:  
+  ```patch
+  -sct.run('rm path_to_file')
+  +os.remove(path_to_file, ignore_errors=True)
+  ```
+
+  Rationale: same as above
+
+* Delete a folder (only) recursively:  
+  ```patch
+  -sct.run('rm -rf path_to_folder')
+  +shutil.rmtree(path, ignore_errors=True)
+  ```
+
+  Rationale: same as above
+
+* Get environment variable:  
+  ```patch
+  -status, path_sct = commands.getstatusoutput('echo $THE_VARIABLE')
+  +default_value = "something_that_makes_sense"
+  +the_variable = os.environ.get('THE_VARIABLE', default_value)
+  ```
+
+  Rationale: same as above
+
+  Note: for `${SCT_DIR}`, try to get the default value from the path of `__file__`. See how scripts do (`git grep SCT_DIR`).
+
+* Rename a file:  
+  ```patch
+  -sct.run('mv src dst')
+  +shutil.move(src, dst)
+  ```
 
 # Calling another SCT function
 
-Please DO NOT use sct.run('sct_xxx'). Instead, use:
+Instead of running the script as a subprocess, import it and run its `main()`.
 
-~~~
-sct_register_multimodal.main(args=['-i', 'template2anat.nii.gz',
-                                   '-d', t2star_fname ,
-                                   '-iseg', './label/template/PAM50_levels.nii.gz'
-                                   '-dseg', t2star_sc_seg_fname,
-                                   '-param', 'step=1,type=seg,algo=syn,metric=MeanSquares,iter=5:step=2,type=im,algo=slicereg,metric=MeanSquares,iter=5'])
+```patch
+-sct.run('sct_xxx')
++sct_register_multimodal.main(args=['-i', 'template2anat.nii.gz',
++                                   '-d', t2star_fname ,
++                                   '-iseg', './label/template/PAM50_levels.nii.gz'
++                                   '-dseg', t2star_sc_seg_fname,
++                                   '-param', 'step=1,type=seg,algo=syn,metric=MeanSquares,iter=5:step=2,type=im,algo=slicereg,metric=MeanSquares,iter=5'])
++sct_concat_transfo.main(args=['-w', 'warp_template2anat.nii.gz,{0}'.format(multimodal_warp_name),
++                              '-d', t2star_fname,
++                              '-o', total_warp_name])
+```
 
-sct_concat_transfo.main(args=['-w', 'warp_template2anat.nii.gz,{0}'.format(multimodal_warp_name),
-                              '-d', t2star_fname,
-                              '-o', total_warp_name])
-
-~~~
 N.B. Each element of the above list MUST be a string.
