@@ -45,7 +45,25 @@ When proposing a new feature, a discussion will be conducted around the feature.
     Expected Outcome: What will the outcome be.
     Citation: Provide references to any theoretical work to help the reader better understand the feature.
 
-  
+# Solving an Issue
+
+  - NEVER solve an issue directly on Master (except for minor issues). Instead, open a Branch (see below)
+  - Fix the issue on your branch, and indicate issue number in the commit.
+  - DO NOT close issue by yourself. Send an email to the project manager first (Benjamin or Julien). The issue will then be closed when changes are pushed to master.
+
+## Commit Messages
+
+```
+BUG:   - a change made to fix a runtime issue (crash, segmentation fault, exception, incorrect result)
+OPT:   - a performance improvement, optimization, enhancement
+BIN:   - binaries
+NEW:   - new functionality added to the project (e.g., new function)
+REF:   - refactoring (edits that don't impact the execution)
+DOC:   - changes not related to the code (comments, documentation, removing/renaming file, ...).
+TEST:  - for adding or changing tests
+DEV:   - related to development (under /dev folder)
+INST:  - a modification in the installation/package creation of the toolbox
+```  
 
 # Code Review 
 
