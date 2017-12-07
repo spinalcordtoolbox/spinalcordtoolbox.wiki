@@ -1,4 +1,5 @@
-When testing:
+Since SCT can be installed in 2 ways (from git and from a package), and bugs may arise in untested configurations, to do more exhaustive testing:
+
 * Test in-place installation (default way to install within a git checkout)  
   Eg.  
  ```bash
