@@ -1,21 +1,28 @@
+SCT uses some non-python code whose compiled executables are downloaded and installed when SCT has been installed with the installer.
+This page documents how these binaries are prepared for distribution.
+
+# Preparation of released binaries
+
 ## Compile in specific OS
 
-###Linux
+### Linux
 - in Ferguson (username: neuropoly), use script ``install/make_binaries.sh``
 - use the neurodebian VM in folder_shared/vm
 
-####Static compilation of isct_propseg
+#### Static compilation of isct_propseg
+
 - Downoload [itk](https://itk.org/ITK/resources/software.html)
 - Donwnload [VTK](http://www.vtk.org/download/)
 - Get cmake (>= 2.8.12)
 - Make sure that VTK and itk produce static lib in the cmake setup.
 - Write step by step procedure here!
 
-###OSX
+### OSX
 - go to Monk (username: neuropoly), update SCT under code/spinalcordtoolbox/ and use script ``install/make_binaries.sh`` to create new binaries (modify script for only one binary).
 
 
 ## ANTs
+
 type: `` install/compile_ants.py -s XX``
 
 N.B. if it does not work the 1st time, run it a 2nd time.
@@ -51,3 +58,7 @@ ccmake ../ANTs
 sudo make -j 4
 ~~~
 N.B. It does crash sometimes. Just re-launch make and it will start from the latest build.
+
+# DIY
+
+If you want to build your binaries, as of 2017-12-05, you're on your own, but we are working (#1526) on handling bundled vs. system dependencies and building the binaries as part of the installation process (using distribution packages and ultimately setuptools). Feel free to contribute!
