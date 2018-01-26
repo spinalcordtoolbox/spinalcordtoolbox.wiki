@@ -21,6 +21,9 @@ Also see examples of testing functions with and without integrity testing:
   - **cedar**: Supercomputer from Compute Canada. Note: sct_testing/large is installed under `/home/jcohen/data`. In order to sync it with NeuroPoly's sct_testing, use the following maintenance script:
 ```@django/Users/jcohen/maintenance/cedar_sync_testing_large.sh ```
 
+# Docker
+To test SCT on a specific OS, Docker container can be used. Here are more information for setting up a container for [Ubuntu](https://www.neuro.polymtl.ca/tips_and_tricks/docker#modify_a_docker_image). 
+
 # Syntax
 
 Below are example commands:
