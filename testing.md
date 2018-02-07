@@ -76,8 +76,7 @@ https://github.com/neuropoly/spinalcordtoolbox/releases/download/v3.0_beta17/sct
 ~~~~
 
 ## 132.207.65.40/Public_JCA/sct_testing/large
-Connect with your polygrames account.
-Large dataset for exhaustive testing.
+Connect with your polygrames account to connect to the large dataset for exhaustive testing. To manage the testing file metadata, visit [tristano web site](tristano.neuro.polymtl.ca). Instructions on how to add manually segmented files and generate a custom json dataset for testing is available on the site. Please contact either Julien or George to provide you with an account if you don't have one.
 
 ## File naming convention:
 ~~~~
