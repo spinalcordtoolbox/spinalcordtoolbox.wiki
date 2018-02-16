@@ -5,12 +5,12 @@ The dev/ folder contains a lot of junk and a lot of still-in-use functions. The 
 - spinal_level
 
 **Code to be compile (so we should probably move somewhere else)**
-- isct_bsplineapproximator --> @ben?
-- isct_crop_image --> @ben?
-- isct_dice_coefficient --> @ben?
-- isct_orientation3d --> @ben?
-- isct_propseg --> @ben?
-- isct_vesselness --> @ben?
+- isct_bsplineapproximator --> Not used
+- isct_crop_image --> Ben: I think this has been replaced by Python code
+- isct_dice_coefficient --> Ben: still used to compile the binary, but I implemented the Python code
+- isct_orientation3d --> Still used
+- isct_propseg --> Still used
+- isct_vesselness --> Not used
 
 **Could be used in the future**
 - githook
@@ -41,24 +41,24 @@ The dev/ folder contains a lot of junk and a lot of still-in-use functions. The 
 - wt_scripts
 
 **Dunno**
-- control_points --> @ben?
-- denoise --> @ben?
+- control_points --> Old code that was used to create the NURBS. Not used anymore.
+- denoise --> Two denoising methods (non local means). Not sure if they are used.
 - generate_ml_data.py --> @charley?
-- optVesselNessFilter.py --> @ben?
-- sct_change_nifti_pixel_type --> @ben?
-- sct_detect_spinalcord --> @ben?
-- sct_hausdorff_distance --> @ben?
-- sct_machine_learning.py --> @ben?
-- sct_modif_header --> @ben?
-- sct_nurbs.py --> @ben?
-- sct_register_spine_straightened_to_template.py --> @ben?
-- sct_register_straight_spinalcord_to_template.py --> @ben?
-- sct_sdika_3.py --> @ben?
-- sct_sdika.py --> @ben?
-- sct_seg_utility.py --> @ben?
-- sct_transform_VTK_mesh --> @ben?
-- straightening --> @ben?
-- template --> @ben?
-- template_creation
-- template_preprocessing --> @ben?
-- viewer_slider --> @ben?
+- optVesselNessFilter.py --> Not used
+- sct_change_nifti_pixel_type --> Not used, as integrated in sct_image
+- sct_detect_spinalcord --> Old code that was part of PropSeg. Not used.
+- sct_hausdorff_distance --> Replaced by sct_compute_hausdorff_distance. Not used.
+- sct_machine_learning.py --> Not used
+- sct_modif_header --> Not used
+- sct_nurbs.py --> Not used
+- sct_register_spine_straightened_to_template.py --> Not used
+- sct_register_straight_spinalcord_to_template.py --> Not used
+- sct_sdika_3.py --> @charley?
+- sct_sdika.py --> @charley?
+- sct_seg_utility.py --> Not used, but do we have this tool? It crops the image around the centerline, slice by slice.
+- sct_transform_VTK_mesh --> Not used
+- straightening --> Not used
+- template --> Not used
+- template_creation --> Replaced by https://github.com/neuropoly/template/
+- template_preprocessing --> Replaced by https://github.com/neuropoly/template/
+- viewer_slider --> Not used
