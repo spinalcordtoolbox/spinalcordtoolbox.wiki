@@ -54,7 +54,7 @@ data             array      numpy array containing data
 remove_tmp_file  int        defined by flag -r
 ~~~
 
-Add suffix (not prefix) to these keywords. Examples:
+In general, add suffix (not prefix) to standard variable names. For example:
 ~~~
 path_input
 path_seg
