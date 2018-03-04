@@ -43,7 +43,7 @@ The dev/ folder contains a lot of junk and a lot of still-in-use functions. The 
 **Dunno**
 - control_points --> Old code that was used to create the NURBS. Not used anymore.
 - denoise --> Two denoising methods (non local means). Not sure if they are used.
-- generate_ml_data.py --> @charley?
+- generate_ml_data.py --> Charley: Not longer used
 - optVesselNessFilter.py --> Not used
 - sct_change_nifti_pixel_type --> Not used, as integrated in sct_image
 - sct_detect_spinalcord --> Old code that was part of PropSeg. Not used.
@@ -53,8 +53,8 @@ The dev/ folder contains a lot of junk and a lot of still-in-use functions. The 
 - sct_nurbs.py --> Not used
 - sct_register_spine_straightened_to_template.py --> Not used
 - sct_register_straight_spinalcord_to_template.py --> Not used
-- sct_sdika_3.py --> @charley?
-- sct_sdika.py --> @charley?
+- sct_sdika_3.py --> Charley: Not longer used
+- sct_sdika.py --> Charley: Not longer used
 - sct_seg_utility.py --> Not used, but do we have this tool? It crops the image around the centerline, slice by slice.
 - sct_transform_VTK_mesh --> Not used
 - straightening --> Not used
