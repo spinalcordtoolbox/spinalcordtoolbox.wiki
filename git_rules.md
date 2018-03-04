@@ -1,5 +1,5 @@
 
-## git pull vs. git pull --rebase
+## git pull --rebase vs. git pull
 
 To update your local repository, please use:
 ~~~
