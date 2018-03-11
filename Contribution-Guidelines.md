@@ -1,6 +1,6 @@
 # Introduction
 
-You can contribute to Spinal Cord Toolbox by opening a Pull Request.
+You can contribute to Spinal Cord Toolbox by opening a Pull Request. Direct push to the `master` branch is forbidden.
 
 If your are new to git or github, the following articles may help you:
 
@@ -13,6 +13,8 @@ If your are new to git or github, the following articles may help you:
 
 * In most cases, pull requests for bug fixes should be based on the `master` branch.
 * Write a test case before fixing the bug (so that you will know that the test case catches the bug). For applications without a test suite in the git repository, it would be appreciated if you provide a small code sample in the commit message or email a module that will provoke the failure.
+* Indicate issue number in the commit (see commit section below)
+* Do not close the issue yourself. The issue will be automatically closed when changes are pushed to master.
 
 ## Bug reporting template
 
@@ -45,25 +47,52 @@ When proposing a new feature, a discussion will be conducted around the feature.
     Expected Outcome: What will the outcome be.
     Citation: Provide references to any theoretical work to help the reader better understand the feature.
 
-# Solving an Issue
+# Commit changes to your branch
 
-  - NEVER solve an issue directly on Master (except for minor issues). Instead, open a Branch (see below)
-  - Fix the issue on your branch, and indicate issue number in the commit.
-  - DO NOT close issue by yourself. Send an email to the project manager first (Benjamin or Julien). The issue will then be closed when changes are pushed to master.
+Here are some tips to help the review go smoothly and quickly.
 
-## Commit Messages
+1. Keep it short. Keep the changes less then 50 lines.
+2. Focus on committing 1 logical change at a time.
+3. Write a verbose commit message. [Detailed explanation of a good commit message](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
+4. Correct any code style suggested by an analyser on your changes. [PyCharm](https://www.jetbrains.com/help/pycharm/2016.1/code-inspection.html) has a code analyser integrated or you can use [pyflakes](https://github.com/PyCQA/pyflakes). The only suggestion we are ignoring is the line length.
+
+## Commit message
+
+**Title:** The title should be short (50 chars or less), and should explicitly summarize the changes. If it solves an issue, add at the end: "fixes #ISSUE_NUMBER". The message should be preceded by one of the following flags:
 
 ```
 BUG:   - a change made to fix a runtime issue (crash, segmentation fault, exception, incorrect result)
+REF:   - refactoring (edits that don't impact the execution, renaming files, etc.)
 OPT:   - a performance improvement, optimization, enhancement
-BIN:   - binaries
+BIN:   - any change related to binary files (should rarely be used)
 NEW:   - new functionality added to the project (e.g., new function)
-REF:   - refactoring (edits that don't impact the execution)
-DOC:   - changes not related to the code (comments, documentation, removing/renaming file, ...).
-TEST:  - for adding or changing tests
+DOC:   - changes not related to the code (comments, documentation, etc.).
+TEST:  - any change related to the testing (e.g., sct_test_propseg, .travis, etc.)
 DEV:   - related to development (under /dev folder)
-INST:  - a modification in the installation/package creation of the toolbox
+INST:  - a modification in the installation/package creation of SCT
 ```  
+
+An example commit title might be:
+```
+BUG: Re-ordering of 4th dimension when apply transformation on 4D scans (fixes #1635)
+````
+
+**Description:** Add more detailed explanatory text, if necessary.  Wrap it to about 72
+characters or so.  In some contexts, the first line is treated as the
+subject of an email and the rest of the text as the body.  The blank
+line separating the summary from the body is critical (unless you omit
+the body entirely); tools like rebase can get confused if you run the
+two together.
+
+Further paragraphs come after blank lines.
+
+  - Bullet points are okay, too
+
+  - Typically a hyphen or asterisk is used for the bullet, preceded by a
+    single space, with blank lines in between, but conventions vary here
+
+Solves #1020
+```
 
 # Code Review 
 
@@ -84,35 +113,6 @@ Reviewing members are :
 * @peristeri
 
 # Submit a pull request
-
-Here are some tips to help the review go smoothly and quickly.
-
-1. Keep it short. Keep the changes less then 50 lines.
-2. Focus on committing 1 logical change at a time.
-3. Write a verbose commit message. [Detailed explanation of a good commit message](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
-4. Correct any code style suggested by an analyser on your changes. [PyCharm](https://www.jetbrains.com/help/pycharm/2016.1/code-inspection.html) has a code analyser integrated or you can use [pyflakes](https://github.com/PyCQA/pyflakes). The only suggestion we are ignoring is the line length.
-
-An example commit message might be:
-
-```
-Short (50 chars or less) summary of changes
-
-More detailed explanatory text, if necessary.  Wrap it to about 72
-characters or so.  In some contexts, the first line is treated as the
-subject of an email and the rest of the text as the body.  The blank
-line separating the summary from the body is critical (unless you omit
-the body entirely); tools like rebase can get confused if you run the
-two together.
-
-Further paragraphs come after blank lines.
-
-  - Bullet points are okay, too
-
-  - Typically a hyphen or asterisk is used for the bullet, preceded by a
-    single space, with blank lines in between, but conventions vary here
-
-Solves #1020
-```
 
 # After submitting a pull request.
 
