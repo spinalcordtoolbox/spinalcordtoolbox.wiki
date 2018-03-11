@@ -1,3 +1,9 @@
+* [Introduction](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contribution-Guidelines#introduction)
+* [Fixing a bug](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contribution-Guidelines#fixing-a-bug)
+* 
+* 
+* 
+
 # Introduction
 
 You can contribute to Spinal Cord Toolbox by opening a Pull Request. Direct push to the `master` branch is forbidden.
