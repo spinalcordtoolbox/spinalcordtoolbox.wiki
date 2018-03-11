@@ -58,7 +58,7 @@ Here are some tips to help the review go smoothly and quickly.
 
 ## Commit message
 
-#### Title
+### Title
 
 The title should be short (50 chars or less), and should explicitly summarize the changes. If it solves an issue, add at the end: "fixes #ISSUE_NUMBER". The message should be preceded by one of the following flags:
 
@@ -79,7 +79,7 @@ An example commit title might be:
 BUG: Re-ordering of 4th dimension when apply transformation on 4D scans (fixes #1635)
 ````
 
-**Description**
+### Description
 
 ```
 Add more detailed explanatory text, if necessary.  Wrap it to about 72
