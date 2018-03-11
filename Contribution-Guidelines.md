@@ -98,6 +98,18 @@ Further paragraphs come after blank lines.
 Solves #1020
 ```
 
+# Submit a pull request
+
+### Title
+The title should be short (50 chars or less), and should explicitly summarize the purpose of the PR. Please note that the PR title is used to automatically generate the [Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CHANGES.md) for each new release.
+
+### Labels
+To help prioritize the request, add labels that describe the type and impact of the change. A change can have multiple types if it is appropriate but would have only 1 impact label. Such as `bug documentation fix:patch`.
+Note that labels are used for organizing the Changelog into BUG, ENHANCEMENT, FEATURE, etc.
+See [label definitions](https://github.com/neuropoly/spinalcordtoolbox/wiki/Label-definition) on how to categorize the issue and pull request.
+
+[Here](https://github.com/neuropoly/spinalcordtoolbox/pull/1637) is an example of PR with proper labels and description.
+
 # Code Review 
 
 [What is code review?](https://help.github.com/articles/about-pull-request-reviews/)
@@ -109,17 +121,10 @@ Any changes submitted to the master branch will go through code review. For a pu
 
 Reviewing members are :
 * @jcohenadad
-* @charleygros
-* @SaraDupont
-* @benjamindeleener
-* @poquirion
-* @slevyrosetti
 * @peristeri
-
-# Submit a pull request
-
-# After submitting a pull request.
-
-To help prioritize the request, add labels that describe the type and impact of the change. A change can have multiple types if it is appropriate but would have only 1 impact label. Such as `bug documentation fix:patch`.
-
-See [label definitions](https://github.com/neuropoly/spinalcordtoolbox/wiki/Label-definition) on how to categorize the issue and pull request.
+* @zougloub
+* @benjamindeleener
+* @charleygros
+* @fperdigon
+* @perone
+* @stephaniealley
