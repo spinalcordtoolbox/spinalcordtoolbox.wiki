@@ -83,7 +83,7 @@ Reviewing members are :
 * @slevyrosetti
 * @peristeri
 
-# Before submitting a pull request
+# Submit a pull request
 
 Here are some tips to help the review go smoothly and quickly.
 
