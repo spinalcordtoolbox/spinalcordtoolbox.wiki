@@ -18,7 +18,9 @@ Also see examples of testing functions with and without integrity testing:
   - **bireli**: Ubuntu, dev installation: neuropoly/___
   - **rosenberg**: 40-core, CentOS, dev installation: neuropoly/___
   - **stark**: Supercomputer at UNF (64 cores). Note: sct_testing/large is installed on STARK computer under julien/data/sct_testing/large. To update it using rsync, use the script: ```@django/Users/jcohen/maintenance/update_testing_large_on_stark.sh```
-  - **cedar**: Supercomputer from Compute Canada. Note: sct_testing/large is installed under `/home/jcohen/data`. In order to sync it with NeuroPoly's sct_testing, use the following maintenance script:
+  - **cedar**: Supercomputer from Compute Canada. 
+    - for details on how to launch a job, see (internal): https://www.neuro.polymtl.ca/internal_resources/list_of_computers/clusters#cedar_cc
+    - sct_testing/large is installed under `/home/jcohen/data`. In order to sync it with NeuroPoly's sct_testing, use the following maintenance script:
 ```@django/Users/jcohen/maintenance/cedar_sync_testing_large.sh ```
 
 # Docker
