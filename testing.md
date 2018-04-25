@@ -16,6 +16,7 @@ Also see examples of testing functions with and without integrity testing:
   - **monk**: OSX Mountain Lion, user installation: sct/sct33
   - **ferguson**: Debian, user installation: sct/sct333; dev installation: neuropoly/___
   - **bireli**: Ubuntu, dev installation: neuropoly/___
+  - **joplin**: 64-core
   - **rosenberg**: 40-core, CentOS, dev installation: neuropoly/___
   - **stark**: Supercomputer at UNF (64 cores). Note: sct_testing/large is installed on STARK computer under julien/data/sct_testing/large. To update it using rsync, use the script: ```@django/Users/jcohen/maintenance/update_testing_large_on_stark.sh```
   - **cedar**: Supercomputer from Compute Canada. 
