@@ -140,10 +140,3 @@ status=201 --> ground truth file not found
 status=1,256,512,... --> crash
 status=99 --> integrity fail
 ~~~
-
-#### TODO
-
-sct_register_to_template
-  - data with labels 2-9, 2-10, 3-11, 2-5-9, 2-5-10, 2-20
-
-### Testing datasets
