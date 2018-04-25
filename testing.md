@@ -40,7 +40,7 @@ sct_pipeline -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t
 
 **sct_propseg** (with two contrasts tested)
 ~~~
-sct_pipeline -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1","-i t2/t2.nii.gz -c t2\"
+sct_pipeline -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1\" -p \"-i t2/t2.nii.gz -c t2\"
 ~~~
 
 **sct_register_to_template**
