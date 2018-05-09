@@ -20,15 +20,16 @@ If your are new to git or github, the following articles may help you:
 
 ## Reporting a bug
 
-Please use the template to structure the bug report:
+Please use the following template to structure the bug report:
 
     Title: Summary of the issue. ex:"Crashes during image cropping."
-    Label: [BUG] & [function] (see list of labels [here](https://github.com/neuropoly/spinalcordtoolbox/labels))
     Environment: Specify what OS and SCT version you are using.
     Step to reproduce: List all the steps that caused the issue, including the syntax
     Data that caused the issue: when possible/relevant, copy the data there: `duke:sct_testing/issues`
     Expected results:
     Actual results:
+
+Please use label: [BUG] & [function] (see list of labels [here](https://github.com/neuropoly/spinalcordtoolbox/labels))
 
 Example of bug report here: Example here: https://github.com/neuropoly/spinalcordtoolbox/issues/444
 
