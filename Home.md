@@ -7,6 +7,7 @@ This knowledge base contains information, for use by users and developers alike,
 ## General organization
 
 * [[Contribution Guidelines|Contribution Guidelines]]
+* [Documentation](./documentation)
 * [Testing](./testing)
 * [Versioning](./versioning)
 * [SourceForge](./sourceforge)
