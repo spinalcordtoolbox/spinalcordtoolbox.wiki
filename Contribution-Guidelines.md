@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contribution-Guidelines#introduction)
-* [Reporting/Fixing a bug](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contribution-Guidelines#fixing-a-bug)
+* [Reporting/Fixing a bug](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contribution-Guidelines#reporting/fixing-a-bug)
 * [Adding a new feature](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contribution-Guidelines#adding-a-new-feature)
 * [Commit changes to your branch](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contribution-Guidelines#commit-changes-to-your-branch)
 * [Submit a pull request](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contribution-Guidelines#submit-a-pull-request)
