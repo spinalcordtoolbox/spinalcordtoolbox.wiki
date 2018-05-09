@@ -54,6 +54,16 @@ When proposing a new feature, a discussion will be conducted around the feature.
     Expected Outcome: What will the outcome be.
     Citation: Provide references to any theoretical work to help the reader better understand the feature.
 
+# Update your branch with master
+
+## git pull --rebase vs. git pull
+
+In general, to update your local repository please use:
+~~~
+git pull --rebase
+~~~
+Instead of `git pull`, which is equivalent to `git fetch` + `git merge` commands, which will result with an extra commit and ugly merge bubbles in your commit log. More details [here](https://coderwall.com/p/7aymfa/please-oh-please-use-git-pull-rebase).
+
 # Commit changes to your branch
 
 Here are some tips to help the review go smoothly and quickly.
