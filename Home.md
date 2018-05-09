@@ -24,7 +24,6 @@ This knowledge base contains information, for use by users and developers alike,
 
 ## Github rules
 
-* [GIT rules](https://github.com/neuropoly/spinalcordtoolbox/wiki/git_rules)
 * [Reporting Issues](./reporting-issues)
 
 ## Misc
