@@ -129,10 +129,7 @@ Any changes submitted to the master branch will go through code review. For a pu
 
 Reviewing members are :
 * @jcohenadad
-* @peristeri
 * @zougloub
-* @benjamindeleener
 * @charleygros
 * @fperdigon
 * @perone
-* @stephaniealley
