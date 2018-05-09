@@ -6,7 +6,7 @@ This knowledge base contains information, for use by users and developers alike,
 
 ## General organization
 
-* [Testing](https://github.com/neuropoly/spinalcordtoolbox/wiki/testing)
+* [Testing](./testing)
 * [Versioning](https://github.com/neuropoly/spinalcordtoolbox/wiki/versioning)
 * [SourceForge](https://github.com/neuropoly/spinalcordtoolbox/wiki/sourceforge)
 
