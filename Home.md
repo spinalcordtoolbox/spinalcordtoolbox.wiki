@@ -22,10 +22,6 @@ This knowledge base contains information, for use by users and developers alike,
 * [Moving away from sct.run](https://github.com/neuropoly/spinalcordtoolbox/wiki/Moving-away-from-sct.run)
 * [Logging](https://github.com/neuropoly/spinalcordtoolbox/wiki/logging)
 
-## Github rules
-
-* [Reporting Issues](./reporting-issues)
-
 ## Misc
 
 * [Installing a development environment](https://github.com/neuropoly/spinalcordtoolbox/wiki/installation_dev)
