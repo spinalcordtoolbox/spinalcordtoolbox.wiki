@@ -6,21 +6,21 @@ This knowledge base contains information, for use by users and developers alike,
 
 ## General organization
 
+* [[Contribution Guidelines|Contribution Guidelines]]
 * [Testing](./testing)
-* [Versioning](https://github.com/neuropoly/spinalcordtoolbox/wiki/versioning)
-* [SourceForge](https://github.com/neuropoly/spinalcordtoolbox/wiki/sourceforge)
+* [Versioning](./versioning)
+* [SourceForge](./sourceforge)
 
 ## Programming rules
 
-* [[Contribution Guidelines|Contribution Guidelines]]
-* [modules, usage, errors](https://github.com/neuropoly/spinalcordtoolbox/wiki/general_coding_rules)
-* [File names](https://github.com/neuropoly/spinalcordtoolbox/wiki/file_name)
-* [variable names & classes](https://github.com/neuropoly/spinalcordtoolbox/wiki/variables)
-* [flags](https://github.com/neuropoly/spinalcordtoolbox/wiki/flags)
-* [Commenting code](https://github.com/neuropoly/spinalcordtoolbox/wiki/commenting)
+* [modules, usage, errors](./general_coding_rules)
+* [File names](./file_name)
+* [variable names & classes](./variables)
+* [flags](./flags)
+* [Commenting code](./commenting)
 * [SCT development hints](./development-hints)
-* [Moving away from sct.run](https://github.com/neuropoly/spinalcordtoolbox/wiki/Moving-away-from-sct.run)
-* [Logging](https://github.com/neuropoly/spinalcordtoolbox/wiki/logging)
+* [Moving away from sct.run](./Moving-away-from-sct.run)
+* [Logging](./logging)
 
 ## Misc
 
