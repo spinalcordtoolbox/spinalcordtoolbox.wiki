@@ -1,3 +1,4 @@
+![](https://github.com/neuropoly/spinalcordtoolbox/blob/master/documentation/imgs/logo_sct.png)
 Welcome to the spinalcordtoolbox wiki!
 
 This knowledge base contains information, for use by users and developers alike, that goes beyond the usage information (README, courses), code documentation (TODO, for now read the code).
