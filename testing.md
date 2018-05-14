@@ -74,9 +74,9 @@ sct_pipeline -f sct_label_utils -d ${PATH_NEUROPOLY}/sct_testing/large/
 
 ## Email alert
 
-Add this to the command:
+Add this to the command (example below with polymtl smtp):
 ~~~
--email addr_to=YOUR_EMAIL,passwd_from=PASSWD_FOR_SCTADDR.
+-email email_to="XXX",email_from="XXX@polymtl.ca",login="XXX",passwd="XXX",smtp_host="smtp.polymtl.ca"
 ~~~
 
 # Data 
