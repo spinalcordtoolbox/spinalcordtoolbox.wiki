@@ -16,5 +16,5 @@ find . -name '.DS_Store' -type f -delete
 zip -r DATE_sct_example_data.zip sct_example_data
 ````
 
-- Upload on [OSF (mirror 1](https://osf.io/6zbyf/) and [neuropoly wiki (mirror 2)](https://www.neuro.polymtl.ca/lib/exe/mediamanager.php?ns=&edid=wiki__text)
+- Upload on [OSF (mirror 1](https://osf.io/6zbyf/) and [neuropoly wiki [downloads>sct] (mirror 2)](https://www.neuro.polymtl.ca/lib/exe/mediamanager.php?ns=&edid=wiki__text)
 - Update links on sct_download_data
