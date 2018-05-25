@@ -1,0 +1,17 @@
+
+# MRI data
+
+Example: sct_example_data, sct_testing_data
+
+The procedure is:
+- Put files in folder (e.g., `sct_example_data`)
+- If you are on a mac, remove ugly OSX files
+````
+find . -name '._*' -type f -delete
+find . -name '.DS_Store' -type f -delete
+````
+- Go in parent directory (`cd ..`) and type: 
+````
+zip -r DATE_sct_example_data.zip sct_example_data````
+- Upload on [OSF (mirror 1](https://osf.io/6zbyf/) and [neuropoly wiki (mirror 2)](https://www.neuro.polymtl.ca/lib/exe/mediamanager.php?ns=&edid=wiki__text)
+- Update links on sct_download_data
