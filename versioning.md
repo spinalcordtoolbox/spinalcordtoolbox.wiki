@@ -24,17 +24,17 @@ $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
 - Test the release
   - download the release from the release branch
   - install it
-  - test it:
+  - run `batch_processing.sh`
+  - OPTIONAL: test course material:
     - sct_download_data -d course_hawaii17
     - cd sct_course-hawaii17/multi_subject
     - `./run_all.sh`
-    - when the first segmentation is created, open a new Terminal and start the QC: sct_qc -folder XXX
 - on GitHub: create new release (new tag will be created automatically)
   - **IMPORTANT**: add "v" before tag version. Example: v3.0 
   - **IMPORTANT**: choose Target: release
   - Description:
     - Copy/paste this: https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md
-    - Copy/paste results of batch_processing
+    - Copy/paste results of `batch_processing.sh`
 
 ### Checklist for creating a new patch:
 - update CHANGES.md, then commit+push
