@@ -14,8 +14,7 @@ Version is indicated in file **version.txt**:
 - from branch `master`, create new temporary branch (example: `jca-release`)
 - update CHANGES.md by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
 ~~~
-source $SCT_DIR/python/bin/activate
-python $SCT_DIR/install/sct_changelog.py
+$SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
 ~~~
 - commit+push to `jca-release`
 - create a PR to merge `jca-release` into `master`
