@@ -123,6 +123,8 @@ Solves #1020
 
 # Submit a pull request
 
+We usually prefer specialized PRs that address one issue (it could be more if all issues falling in the PR are inter-related). The title of the PR should be specific to the issue.
+
 ### Title
 The title should be short (50 chars or less), and should explicitly summarize the purpose of the PR. Please note that the PR title is used to automatically generate the [Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CHANGES.md) for each new release.
 
