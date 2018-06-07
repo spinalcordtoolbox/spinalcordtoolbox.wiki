@@ -126,7 +126,10 @@ Solves #1020
 We usually prefer specialized PRs that address one issue (it could be more if all issues falling in the PR are inter-related). The title of the PR should be specific to the issue.
 
 ### Title
-The title should be short (50 chars or less), and should explicitly summarize the purpose of the PR. Please note that the PR title is used to automatically generate the [Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CHANGES.md) for each new release.
+The title should be short (50 chars or less), and should explicitly summarize the purpose of the PR. The PR title is used to automatically generate the [Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CHANGES.md) for each new release. Do not include the issue number in the title (do it in the PR description). 
+
+### Description
+If the PR fixes some issues, please write it as follows: "Fixes #XXXX, Fixes #YYYY, Fixes ZZZZ". That syntax will automatically close the related issues upon merging.
 
 ### Labels
 To help assigning reviewers and organizing the Changelog, add labels that describe the [category](https://github.com/neuropoly/spinalcordtoolbox/wiki/Label-definition#issue-category) and type of the change. A change can have multiple types if it is appropriate but it can only have one category. [Here](https://github.com/neuropoly/spinalcordtoolbox/pull/1637) is an example of PR with proper labels and description.
