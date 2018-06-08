@@ -132,7 +132,7 @@ The title should be short (50 chars or less), and should explicitly summarize th
 If the PR fixes some issues, please write it as follows: "Fixes #XXXX, Fixes #YYYY, Fixes ZZZZ". That syntax will automatically close the related issues upon merging.
 
 ### Labels
-To help assigning reviewers and organizing the Changelog, add labels that describe the [category](https://github.com/neuropoly/spinalcordtoolbox/wiki/Label-definition#issue-category) and type of the change. A change can have multiple types if it is appropriate but it can only have one category. [Here](https://github.com/neuropoly/spinalcordtoolbox/pull/1637) is an example of PR with proper labels and description.
+To help assigning reviewers and organizing the Changelog, add labels that describe the [category](https://github.com/neuropoly/spinalcordtoolbox/wiki/Label-definition#issue-category) and type of the change. A change can have multiple types if it is appropriate but **it can only have one category**. [Here](https://github.com/neuropoly/spinalcordtoolbox/pull/1637) is an example of PR with proper labels and description.
 
 # Code Review 
 
