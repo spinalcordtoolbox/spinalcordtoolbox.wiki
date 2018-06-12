@@ -34,7 +34,7 @@ $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
   - Description:
     - Copy/paste this: https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md
     - Copy/paste results of `batch_processing.sh`
-- Merge `jca-release` into `master`:
+- Update `master`:
   - checkout `jca-release`
   - create a PR to merge `jca-release` into `master`
 
