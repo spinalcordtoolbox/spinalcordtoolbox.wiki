@@ -29,7 +29,7 @@ $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
     - sct_download_data -d course_hawaii17
     - cd sct_course-hawaii17/multi_subject
     - `./run_all.sh`
-- on GitHub: create new release (new tag will be created automatically)
+- on [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
   - **IMPORTANT**: add "v" before tag version. Example: v3.0 
   - **IMPORTANT**: choose Target: release
   - Description:
