@@ -17,7 +17,6 @@ Version is indicated in file **version.txt**:
 $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
 ~~~
 - commit+push to `jca-release`
-- create a PR to merge `jca-release` into `master`
 - checkout branch `release`
 - merge `jca-release` into `release`
 - edit version.txt (example: 3.0.1), commit, then push
@@ -35,6 +34,9 @@ $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
   - Description:
     - Copy/paste this: https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md
     - Copy/paste results of `batch_processing.sh`
+- Merge `jca-release` into `master`:
+  - checkout `jca-release`
+  - create a PR to merge `jca-release` into `master`
 
 ### Checklist for creating a new patch:
 - update CHANGES.md, then commit+push
