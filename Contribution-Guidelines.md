@@ -1,6 +1,7 @@
 * [Introduction](#introduction)
 * [Reporting/Fixing a bug](#reportingfixing-a-bug)
 * [Adding a new feature](#adding-a-new-feature)
+* [Naming your branch](#naming-your-branch)
 * [Commit changes to your branch](#commit-changes-to-your-branch)
 * [Submit a pull request](#submit-a-pull-request)
 * [Code Review](#code-review)
@@ -58,6 +59,22 @@ When proposing a new feature, a discussion will be conducted around the feature.
     Use Case: Explain how the feature will be used, provide all the necessary steps.
     Expected Outcome: What will the outcome be.
     Citation: Provide references to any theoretical work to help the reader better understand the feature.
+
+# Naming your branch
+
+Please remember to follow our conventions when creating branches:
+
+| FORMAT  | Example  |  Delete after commit | 
+|---|---|---|
+| bug/[Issue#]  | bug/1889  | Yes  |
+| feature/[Issue#] | feature/1851 | Yes |
+| enhancement/[Issue#] | enhancement/1721 | Yes |
+| documentation/[Issue#] | documentation/1819 | Yes |
+| release/[Version#] | release/3.2.1 | No |
+| testing/dev_[any name] | testing/dev_JC | No |
+| installation/[Issue#] | installation/1771 | No |
+
+---
 
 # Update your branch with master
 
