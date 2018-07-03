@@ -64,15 +64,15 @@ When proposing a new feature, a discussion will be conducted around the feature.
 
 Please remember to follow our conventions when creating branches:
 
-| FORMAT  | Example  |  Delete after commit | 
-|---|---|---|
-| bug/[Issue#]  | bug/1889  | Yes  |
-| feature/[Issue#] | feature/1851 | Yes |
-| enhancement/[Issue#] | enhancement/1721 | Yes |
-| documentation/[Issue#] | documentation/1819 | Yes |
-| release/[Version#] | release/3.2.1 | No |
-| testing/dev_[any name] | testing/dev_JC | No |
-| installation/[Issue#] | installation/1771 | No |
+| FORMAT  | Example  |  Usage | Delete after commit | 
+|---|---|---|---|
+| bug/[Issue#]  | bug/1889  | Related to bug fix | Yes  |
+| feature/[Issue#] | feature/1851 | New features | Yes |
+| enh/[Issue#] | enh/1721 | Enhancement | Yes |
+| doc/[Issue#] | doc/1819 | Documentation | Yes |
+| release/[Version#] | release/3.2.1 | New release | No |
+| testing/dev_[any name] | testing/dev_JC | Related to testing | No |
+| inst/[Issue#] | inst/1771 | Related to SCT installation | No |
 
 ---
 
