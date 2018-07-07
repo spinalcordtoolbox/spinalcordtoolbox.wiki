@@ -7,7 +7,6 @@ This knowledge base contains information, for use by users and developers alike,
 ## General organization
 
 * [Contribution Guidelines](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.md)
-* [Contribution Guidelines](./CONTRIBUTING.md)
 * [Documentation](./documentation)
 * [Testing](./testing)
 * [Versioning](./versioning)
