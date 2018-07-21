@@ -31,9 +31,14 @@ $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
 - on [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
   - **IMPORTANT**: add "v" before tag version. Example: v3.0 
   - **IMPORTANT**: choose Target: release
-  - Description:
-    - Copy/paste this: https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md
-    - Copy/paste results of `batch_processing.sh`
+  - Description: Copy/paste the following:
+
+~~~
+[Release notes and Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md)
+
+Results of `batch_processing.sh`:
+COPY/PASTE RESULTS HERE
+~~~
 - Update `master`:
   - checkout `jca-release`
   - create a PR to merge `jca-release` into `master`
