@@ -48,7 +48,7 @@ sct_pipeline -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t
 
 **sct_register_to_template**
 ~~~
-sct_pipeline -f sct_register_to_template -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -l t2/labels.nii.gz\"
+sct_pipeline -f sct_register_to_template -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -l t2/labels.nii.gz -igt ${SCT_DIR}/data/PAM50/template/PAM50_cord.nii.gz\" --integrity-test 1
 ~~~
 
 **sct_label_vertebrae**
