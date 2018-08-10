@@ -1,6 +1,6 @@
 ## Video tutorial
 
-Here's a how-to using QuickTime Player:
+Here's a how-to using QuickTime Player to create video tutorial for SCT:
 
 - Open QuickTime Player
 - Start screen recording, select "show mouse click"
