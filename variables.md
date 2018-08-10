@@ -42,23 +42,24 @@ PARAMS:
 For iteration, use ```i``` followed by meaningful character. Example, if you loop across z, then call your iterative variable ```iz```.
 
 ~~~
-path_data        string     /users/john/data/  (use function: sct.slash_at_the_end(poufpouf, 1)
+dir_data         string     absolute directory, e.g.: /users/john/data/ (tips: use function: sct.slash_at_the_end(poufpouf, 1)
 file_data        string     my_file
 ext_data         string     nii.gz
-path_tmp         string     temp path
-path_cwd         string     path to current working directory
-fname_data       string     /users/john/data/my_file.nii.gz
+dir_tmp          string     temp directory (also absolute)
+dir_cwd          string     current working directory (absolute)
+fname_data       string     absolute dir+file+ext. E.g.: /users/john/data/my_file.nii.gz
 ftmp_data        string     temporary file name with extension that is updated within the code. E.g.: data.nii --> data_crop.nii --> data_crop_sub.nii
-im               object     msct_image object
+im               object     msct_image.Image() object
+nii              object     nibabel image object
 data             array      numpy array containing data
 remove_tmp_file  int        defined by flag -r
 ~~~
 
 In general, add suffix (not prefix) to standard variable names. For example:
 ~~~
-path_input
-path_seg
-path_output
+dir_input
+dir_seg
+dir_output
 im_input
 im_seg
 im_label
