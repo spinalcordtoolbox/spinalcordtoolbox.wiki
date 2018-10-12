@@ -6,7 +6,7 @@ This knowledge base contains information, for use by users and developers alike,
 
 ## General organization
 
-* [Contribution Guidelines](./CONTRIBUTING.rst)
+* [Contribution Guidelines](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst)
 * [Documentation](./documentation)
 * [Testing](./testing)
 * [Versioning](./versioning)
