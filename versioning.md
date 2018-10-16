@@ -8,8 +8,8 @@
 $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
 ~~~
 - Commit+push to `jca/vX.Y.Z`
-- Checkout branch `release`
-- Merge `jca/vX.Y.Z` into `release`
+- ```git checkout release```
+- ```git merge jca/vX.Y.Z```
 - Edit version.txt (example: 3.0.1), commit, then push
 - Test the release
   - download the release from the release branch
