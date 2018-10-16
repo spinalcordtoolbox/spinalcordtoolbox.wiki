@@ -1,6 +1,7 @@
 ### Checklist for creating a new release:
-- test the batch_processing.sh and make sure the numerical outputs as well as the fsleyes outputs are good.
-- make sure to create a milestone for the new release that includes all PRs that should be displayed in the CHANGES.
+- Test the `batch_processing.sh` and make sure the numerical outputs as well as the fsleyes outputs are good.
+- Make sure to create a **milestone** for the new release and to include it in all relevant PRs.
+- Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct.
 - from branch `master`, create new temporary branch (example: `jca/v3.2.5`)
 - update CHANGES.md by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
 ~~~
