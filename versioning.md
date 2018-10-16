@@ -2,15 +2,15 @@
 - Test the `batch_processing.sh` and make sure the numerical outputs as well as the fsleyes outputs are good.
 - Make sure to create a **milestone** for the new release and to include it in all relevant PRs.
 - Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct.
-- from branch `master`, create new temporary branch (example: `jca/v3.2.5`)
-- update CHANGES.md by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
+- From branch `master`, create new temporary branch (example: `jca/vX.Y.Z`)
+- Update CHANGES.md by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
 ~~~
 $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
 ~~~
-- commit+push to `jca-release`
-- checkout branch `release`
-- merge `jca-release` into `release`
-- edit version.txt (example: 3.0.1), commit, then push
+- Commit+push to `jca/vX.Y.Z`
+- Checkout branch `release`
+- Merge `jca/vX.Y.Z` into `release`
+- Edit version.txt (example: 3.0.1), commit, then push
 - Test the release
   - download the release from the release branch
   - install it
@@ -19,7 +19,7 @@ $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
     - sct_download_data -d course_hawaii17
     - cd sct_course-hawaii17/multi_subject
     - `./run_all.sh`
-- on [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
+- On [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
   - **IMPORTANT**: add "v" before tag version. Example: v3.0 
   - **IMPORTANT**: choose Target: release
   - Description: Copy/paste the following:
