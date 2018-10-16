@@ -9,9 +9,9 @@ Version is indicated in file **version.txt**:
 ![github_branches](https://cloud.githubusercontent.com/assets/2482071/10404982/17eae938-6ea4-11e5-85f9-f2d942b2a73f.png)
 
 ### Checklist for creating a new release:
-- test the batch_processing.sh and make sure the numerical outputs as well as the fslview outputs are good.
+- test the batch_processing.sh and make sure the numerical outputs as well as the fsleyes outputs are good.
 - make sure to create a milestone for the new release that includes all PRs that should be displayed in the CHANGES.
-- from branch `master`, create new temporary branch (example: `jca-release`)
+- from branch `master`, create new temporary branch (example: `jca/v3.2.5`)
 - update CHANGES.md by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
 ~~~
 $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
