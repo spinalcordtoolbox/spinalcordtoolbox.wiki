@@ -17,9 +17,9 @@ $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
   - run `batch_processing.sh`
   - OPTIONAL: test course material:
 ~~~
-sct_download_data -d course_hawaii17
-cd sct_course-hawaii17/multi_subject
-./run_all.sh
+sct_download_data -d course_paris
+cd sct_course-paris18/multi_subject
+./1_manual_labeling.sh; 2_process_data.sh; 3_compute_metrics.sh
 ~~~
 - On [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
   - **IMPORTANT**: add "v" before tag version. Example: v3.0 
