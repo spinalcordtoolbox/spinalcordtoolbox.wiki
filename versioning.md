@@ -19,6 +19,7 @@ $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
 ~~~
 sct_download_data -d course_paris
 cd sct_course-paris18/multi_subject
+chmod 775 *
 ./run_process.sh 1_manual_labeling.sh
 ./run_process.sh 2_process_data.sh
 ./run_process.sh 3_compute_metrics.sh
