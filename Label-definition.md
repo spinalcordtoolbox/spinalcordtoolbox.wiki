@@ -1,4 +1,4 @@
-# Issue category
+# category
 
 Most issues and pull requests fall into the following categories. 
 
