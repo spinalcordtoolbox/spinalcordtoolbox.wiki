@@ -1,3 +1,4 @@
+This page explains how to gather data and binaries used by SCT, and how to upload them on the servers.
 
 # Binaries
 
