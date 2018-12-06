@@ -1,7 +1,7 @@
 
 # Binaries
 
-Example: 
+All binaries that SCT uses, e.g.: isct_antsApplyTransforms, isct_antsRegistration, isct_propseg.
 
 ~~~
 # Put all binaries in a folder, e.g. "sct_binaries/", then go in it:
