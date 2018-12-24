@@ -1,7 +1,9 @@
 SCT versioning uses the following convention: vMAJOR.MINOR.PATCH, where:
-- MAJOR version when there is incompatible API changes,
-- MINOR version when you add functionality in a backwards-compatible manner, and
-- PATCH version when you make backwards-compatible bug fixes.
+- MAJOR version when there are major incompatible API changes,
+- MINOR version when there are minor API changes or new functionality in a backwards-compatible manner, and
+- PATCH version when there are backwards-compatible bug fixes or enhancements.
+
+SCT stable version is indicated in the file **version.txt**. For development version (on master), the version is "dev".
 
 ### Checklist for creating a new release
 - Test the `batch_processing.sh` and make sure the numerical outputs as well as the fsleyes outputs are good.
@@ -43,16 +45,3 @@ COPY/PASTE RESULTS HERE
 - Update `master`:
   - checkout `jca-release`
   - create a PR to merge `jca-release` into `master`
-
-### Versioning pipeline:
-Version is indicated in file **version.txt**:
-
-    X.Y_dev       development
-    X.Y_betaZ     beta
-    X.Y           stable version
-    X.Y.Z.        patch for version X.Y
-
-![github_branches](https://cloud.githubusercontent.com/assets/2482071/10404982/17eae938-6ea4-11e5-85f9-f2d942b2a73f.png)
-
-Useful links:
-http://semver.org/
