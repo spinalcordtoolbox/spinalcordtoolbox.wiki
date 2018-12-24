@@ -1,4 +1,9 @@
-### Checklist for creating a new release:
+SCT versioning uses the following convention: vMAJOR.MINOR.PATCH, where:
+- MAJOR version when there is incompatible API changes,
+- MINOR version when you add functionality in a backwards-compatible manner, and
+- PATCH version when you make backwards-compatible bug fixes.
+
+### Checklist for creating a new release
 - Test the `batch_processing.sh` and make sure the numerical outputs as well as the fsleyes outputs are good.
 - Make sure to create a **milestone** for the new release and to include it in all relevant PRs.
 - Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct.
