@@ -1,10 +1,10 @@
-SCT versioning uses the following convention: vMAJOR.MINOR.PATCH, where:
+SCT versioning uses the following convention: MAJOR.MINOR.PATCH, where:
 - MAJOR version when there are major incompatible API changes,
 - MINOR version when there are minor API changes or new functionality in a backwards-compatible manner, and
 - PATCH version when there are backwards-compatible bug fixes or enhancements.
 
 Beta releases follow the following convention:
-- vMAJOR.MINOR.PATCH-beta.x (with x = 0, 1, 2, etc.)
+- MAJOR.MINOR.PATCH-beta.x (with x = 0, 1, 2, etc.)
 
 SCT stable version is indicated in the file **version.txt**. For development version (on master), the version is "dev".
 
