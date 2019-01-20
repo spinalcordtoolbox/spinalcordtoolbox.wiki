@@ -4,7 +4,7 @@ SCT versioning uses the following convention: vMAJOR.MINOR.PATCH, where:
 - PATCH version when there are backwards-compatible bug fixes or enhancements.
 
 Beta releases follow the following convention:
-- vMAJOR.MINOR.PATCH_beta.x (with x = 0, 1, 2, etc.)
+- vMAJOR.MINOR.PATCH-beta.x (with x = 0, 1, 2, etc.)
 
 SCT stable version is indicated in the file **version.txt**. For development version (on master), the version is "dev".
 
