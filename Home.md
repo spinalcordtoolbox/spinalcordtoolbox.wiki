@@ -27,7 +27,6 @@ This knowledge base contains information, for use by users and developers alike,
 
 * [Installing a development environment](https://github.com/neuropoly/spinalcordtoolbox/wiki/installation_dev)
 * [Adding data & binaries](./Adding-data-&-binaries)
-* [Building SCT binaries](https://github.com/neuropoly/spinalcordtoolbox/wiki/binaries)
 * [The dev/ folder](https://github.com/neuropoly/spinalcordtoolbox/wiki/dev_folder)
 * [Compute Canada](https://github.com/neuropoly/spinalcordtoolbox/wiki/compute_canada)
 * [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
