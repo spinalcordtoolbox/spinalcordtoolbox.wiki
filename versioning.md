@@ -46,5 +46,5 @@ Results of `batch_processing.sh`:
 COPY/PASTE RESULTS HERE
 ~~~
 - Update `master`:
-  - checkout `jca-release`
-  - create a PR to merge `jca-release` into `master`
+  - checkout `jca/vX.Y.Z`
+  - create a PR to merge `jca/vX.Y.Z` into `master`
