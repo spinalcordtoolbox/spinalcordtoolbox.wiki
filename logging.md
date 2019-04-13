@@ -1,6 +1,6 @@
 
 
-**Code in command-line scripts (e.g. sct_propseg)**
+##Code in command-line scripts (e.g. sct_propseg)
 Should use `sct.printv`, which is a modified version of Python's print to deal with color. Example:
 ```python
 import sct_utils as sct
@@ -9,7 +9,7 @@ sct.printv('Running segmentation, type='normal')
 sct.printv('Finished! To view results, type: XYZ, type='info')
 ```
 
-**Code in library's APIs (e.g. spinalcordtoolbox/resampling)**
+##Code in library's APIs (e.g. spinalcordtoolbox/resampling)
 Here we should **not** use printing, but logging instead. A logger is defined at the beginning of each library's file and later called in the code. Example:
 ```python
 import logging
@@ -26,7 +26,7 @@ if __name__ == "__main__":
 ```
 In the `main()`, logging level is updated by catching the verbose parameter `-v` and then running `sct.init_sct(log_level=verbose, update=True)`
 
-**Dealing with exceptions (both in scripts and library)**
+##Dealing with exceptions (both in scripts and library)
 ```python
 if something_right:
   # do something
