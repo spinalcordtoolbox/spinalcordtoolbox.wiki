@@ -35,18 +35,3 @@ if something_right:
 elif something_wrong:
   raise ValueError('Something is wrong: XYZ')  # Replace with appropriate exception depending on the scenario
 ```
-
-### Default configuration, and how to modify it
-It is set so a log.info call is like a plain print:
-* Default level=INFO
-* Default format=%(message)s 
-* Default handler=stdout
-
-Level and format can be set in your `~/.sctrc`. A developer will typically want a DEBUG level with a bit more information about the log, so he could write in the `~/.sctrc` file:
-
-```bash
-export SCT_LOG_FORMAT='%(filename)-20s:%(lineno)05d %(asctime)s - %(levelname)s - %(message)s'
-export SCT_LOG_LEVEL='DEBUG'
-```
-
-
