@@ -14,14 +14,14 @@ This knowledge base contains information, for use by users and developers alike,
 
 ## Programming rules
 
-* [modules, usage, errors](./general_coding_rules)
-* [File names](./file_name)
-* [variable names & classes](./variables)
-* [flags](./flags)
 * [Commenting code](./commenting)
-* [SCT development hints](./development-hints)
-* [Moving away from sct.run](./Moving-away-from-sct.run)
+* [Modules, usage, errors](./general_coding_rules)
+* [File names](./file_name)
+* [Flags](./flags)
 * [Logging](./logging)
+* [Moving away from sct.run](./Moving-away-from-sct.run)
+* [SCT development hints](./development-hints)
+* [variable names & classes](./variables)
 
 ## Misc
 
