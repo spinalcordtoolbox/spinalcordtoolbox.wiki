@@ -17,11 +17,10 @@ This knowledge base contains information, for use by users and developers alike,
 * [Commenting code](./commenting)
 * [Modules, usage, errors](./general_coding_rules)
 * [File names](./file_name)
-* [Flags](./flags)
+* [Flags, variable names & classes](./variables)
 * [Logging](./logging)
 * [Moving away from sct.run](./Moving-away-from-sct.run)
 * [SCT development hints](./development-hints)
-* [variable names & classes](./variables)
 
 ## Misc
 
