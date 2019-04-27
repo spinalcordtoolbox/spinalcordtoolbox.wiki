@@ -20,7 +20,7 @@ This knowledge base contains information, for use by users and developers alike,
 * [Flags, variable names & classes](./variables)
 * [Logging](./logging)
 * [Moving away from sct.run](./Moving-away-from-sct.run)
-* [Moving away from matplotlib.pyplot (use OO](./Moving-away-from-pyplot)
+* [Moving away from matplotlib.pyplot (use OO)](./Moving-away-from-pyplot)
 
 ## Misc
 
