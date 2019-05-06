@@ -42,7 +42,7 @@ chmod 775 *
 ~~~
 [Release notes and Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md)
 
-Results of `batch_processing.sh`:
+Results of `batch_processing.sh` (ran on NAME_OS):
 COPY/PASTE RESULTS HERE
 ~~~
 - Update `master`:
