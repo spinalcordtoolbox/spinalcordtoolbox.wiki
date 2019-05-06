@@ -17,7 +17,7 @@ SCT stable version is indicated in the file **version.txt**. For development ver
 ~~~
 $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
 ~~~
-- Commit+push to `jca/vX.Y.Z`
+- Commit+push to `jca/vX.Y.Z` (Commit message: CHANGES.md: Updated for vXXX)
 - ```git checkout release```
 - ```git merge jca/vX.Y.Z```
 - Edit version.txt (example: 3.0.1), commit, then push
