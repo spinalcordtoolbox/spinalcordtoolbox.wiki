@@ -30,7 +30,7 @@ To test SCT on a specific OS, Docker container can be used. Here are more inform
 
 ## Test on CENTOS7
 
-~~~
+```bash
 # in terminal
 docker pull centos:latest
 docker run -it centos:latest
@@ -42,7 +42,7 @@ yes | ./install_sct
 export PATH="/sct/bin:${PATH}"
 sct_check_dependencies
 sct_testing
-~~~
+```
 
 # Syntax
 
