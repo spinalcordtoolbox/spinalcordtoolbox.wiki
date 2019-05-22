@@ -39,6 +39,9 @@ yum -y install git bzip2 gcc
 git clone https://github.com/neuropoly/spinalcordtoolbox.git sct
 cd sct
 yes | ./install_sct
+export PATH="/sct/bin:${PATH}"
+sct_check_dependencies
+sct_testing
 ~~~
 
 # Syntax
