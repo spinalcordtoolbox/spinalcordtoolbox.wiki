@@ -24,6 +24,7 @@ This knowledge base contains information, for use by users and developers alike,
 
 ## Misc
 
+* [Activate SCT's Python environment](https://github.com/neuropoly/spinalcordtoolbox/wiki/sct-python)
 * [Installing a development environment](https://github.com/neuropoly/spinalcordtoolbox/wiki/installation_dev)
 * [Adding data & binaries](./Adding-data-&-binaries)
 * [The dev/ folder](https://github.com/neuropoly/spinalcordtoolbox/wiki/dev_folder)
