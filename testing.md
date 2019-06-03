@@ -1,3 +1,14 @@
+# Unit tests
+
+To run unit testing in local SCT installation:
+```bash
+cd ${SCT_DIR}
+source ${SCT_DIR}/python/etc/profile.d/conda.sh
+conda activate venv_sct
+pip install pytest pytest-cov
+pytest
+```
+
 # Make your SCT function testing-compatible
 The function that runs the test is called `sct_testing`. It calls a test script called `test_myfunction`. For example, the test for `sct_propseg` is called `test_sct_propseg.py`. All test functions are located under `$SCT_DIR/testing`.
 A test function has at least:
