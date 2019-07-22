@@ -65,6 +65,12 @@ im_seg
 im_label
 ~~~
 
+### Bash variables
+
+Bash variables are prefered to be written this way: `$foo` rather than this way: `${foo}`. 
+
+The second option is useful when appending some text after the variable is needed, for instance: `${foo}_test_1`
+
 ## Anatomical vocabulary
 
 Intervertebral disc (not disk).
