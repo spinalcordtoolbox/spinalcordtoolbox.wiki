@@ -84,3 +84,15 @@ class Param:
         self.remove_tmp_files = 1
         self.verbose = 1
 ```
+
+## If-Statements
+
+On bash there are different ways to write if statements, with single square brackets or with double square brackets. 
+
+The preferred way to do it is with double square brackets. See the example below.
+```
+ foo="yes"
+ if [[ $foo ]]; then
+ 
+ fi
+```
