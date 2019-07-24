@@ -1,4 +1,8 @@
-# Standard names for flags, variables and classes
+# Usage, flags, variables and classes
+
+## Usage
+
+Please use Python's argparse. If you need to reformat the usage text in order to display a list of items within certain flags, use `formatter_class=argparse.RawDescriptionHelpFormatter`. When you do so, please make sure to **add return carriage before reaching 100 characters**. This is the establish minimum Terminal width when using SCT. 
 
 ## Flags
 
