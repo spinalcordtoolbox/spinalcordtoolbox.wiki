@@ -19,7 +19,7 @@ docker pull ubuntu:16.04
 docker run -it ubuntu
 # in docker container
 apt-get update
-yes | apt install git curl bzip2
+yes | apt install git curl bzip2 gcc # gcc is used for compiling nipy-- hopefully this is temporary
 ```
 
 For Centos7:
