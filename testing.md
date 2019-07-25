@@ -8,6 +8,40 @@ conda activate venv_sct
 pip install pytest pytest-cov
 pytest
 ```
+# Docker
+
+To test SCT on a specific OS, Docker container can be used. First, [install Docker](https://docs.docker.com/install/). Then, follow instructions below for creating OS-specific SCT installation and testing. 
+
+For Ubuntu:
+```bash
+# in the Terminal
+docker pull ubuntu:16.04
+docker run -it ubuntu
+# in docker container
+apt-get update
+yes | apt install git curl bzip2
+```
+
+For Centos7:
+```bash
+# in Terminal
+docker pull centos:latest
+docker run -it centos:latest
+# in docker container
+yum -y install git bzip2 gcc
+```
+
+After having installed your favorite OS, run SCT installer:
+```bash
+git clone https://github.com/neuropoly/spinalcordtoolbox.git sct
+cd sct
+yes | ./install_sct
+export PATH="/sct/bin:${PATH}"
+sct_check_dependencies
+sct_testing
+```
+
+[Here](https://www.neuro.polymtl.ca/tips_and_tricks/docker#modify_a_docker_image) is a list of useful Docker commands.
 
 # Make your SCT function testing-compatible
 The function that runs the test is called `sct_testing`. It calls a test script called `test_myfunction`. For example, the test for `sct_propseg` is called `test_sct_propseg.py`. All test functions are located under `$SCT_DIR/testing`.
@@ -34,26 +68,6 @@ Also see examples of testing functions with and without integrity testing:
     - for details on how to launch a job, see (internal): https://www.neuro.polymtl.ca/internal_resources/list_of_computers/clusters#cedar_cc
     - sct_testing/large is installed under `/home/jcohen/data`. In order to sync it with NeuroPoly's sct_testing, use the following maintenance script:
 ```@django/Users/jcohen/maintenance/cedar_sync_testing_large.sh ```
-
-# Docker
-
-To test SCT on a specific OS, Docker container can be used. Here are more information for setting up a container for [Ubuntu](https://www.neuro.polymtl.ca/tips_and_tricks/docker#modify_a_docker_image). 
-
-## Test on CENTOS7
-
-```bash
-# in terminal
-docker pull centos:latest
-docker run -it centos:latest
-# in docker container
-yum -y install git bzip2 gcc
-git clone https://github.com/neuropoly/spinalcordtoolbox.git sct
-cd sct
-yes | ./install_sct
-export PATH="/sct/bin:${PATH}"
-sct_check_dependencies
-sct_testing
-```
 
 # Syntax
 
