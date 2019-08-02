@@ -1,4 +1,4 @@
-This page explains how to gather data and binaries used by SCT, and how to upload them on the servers.
+This page explains how to package data and binaries used by SCT, and how to upload them on the servers.
 
 # Binaries
 
@@ -23,9 +23,9 @@ mv sct_binaries.tar.gz 20181205_sct_binaries_osx.tar.gz
 - Upload on [OSF/bin (mirror 1](https://osf.io/6zbyf/) and [neuropoly wiki [downloads>sct] (mirror 2)](https://www.neuro.polymtl.ca/lib/exe/mediamanager.php?ns=&edid=wiki__text)
 - Update links on sct_download_data
 
-# MRI data
+# Data, models and course material
 
-Example: sct_example_data, sct_testing_data
+Example: sct_example_data, sct_testing_data, sct_course-beijing19
 
 The procedure is:
 - Put files in folder (e.g., `sct_example_data`)
