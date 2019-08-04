@@ -26,7 +26,7 @@ This knowledge base contains information, for use by users and developers alike,
 
 * [Activate SCT's Python environment](https://github.com/neuropoly/spinalcordtoolbox/wiki/sct-python)
 * [Installing a development environment](https://github.com/neuropoly/spinalcordtoolbox/wiki/installation_dev)
-* [Adding data & binaries](./Adding-data-&-binaries)
+* [Package data & binaries](./Package-data-&-binaries)
 * [The dev/ folder](https://github.com/neuropoly/spinalcordtoolbox/wiki/dev_folder)
 * [Compute Canada](https://github.com/neuropoly/spinalcordtoolbox/wiki/compute_canada)
 * [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
