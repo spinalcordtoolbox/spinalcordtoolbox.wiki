@@ -12,14 +12,14 @@ SCT stable version is indicated in the file **version.txt**. For development ver
 - Test the `batch_processing.sh` and make sure the numerical outputs as well as the fsleyes outputs are good.
 - Make sure to create a **milestone** for the new release and to include it in all relevant PRs.
 - Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct.
-- From branch `master`, create new temporary branch (example: `jca/vX.Y.Z`)
+- From branch `master`, create new temporary branch (example: `jca/X.Y.Z`)
 - Update CHANGES.md by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
 ~~~
 $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
 ~~~
-- Commit+push to `jca/vX.Y.Z` (Commit message: CHANGES.md: Updated for vXXX)
+- Commit+push to `jca/X.Y.Z` (Commit message: CHANGES.md: Updated for XXX)
 - ```git checkout release```
-- ```git merge jca/vX.Y.Z```
+- ```git merge jca/X.Y.Z```
 - Edit version.txt (example: 3.0.1), commit, then push
 - Test the release
   - download the release from the release branch
@@ -27,16 +27,14 @@ $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
   - run `batch_processing.sh`
   - OPTIONAL: test course material:
 ~~~
-sct_download_data -d course_paris
-cd sct_course-paris18/multi_subject
+sct_download_data -d sct_course-beijing19
+cd sct_course-beijing19/multi_subject
 chmod 775 *
-./run_process.sh 1_manual_labeling.sh
-./run_process.sh 2_process_data.sh
-./run_process.sh 3_compute_metrics.sh
+sct_run_batch parameters.sh process_data.sh
 ~~~
 - On [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
-  - **IMPORTANT**: add "v" before tag version. Example: v3.0 
-  - **IMPORTANT**: choose Target: release
+  - **IMPORTANT**: Tag follows the following convention: MAJOR.MINOR.PATCH. Example: 3.0.1
+  - **IMPORTANT**: choose Target: `release`
   - Description: Copy/paste the following:
 
 ~~~
@@ -46,5 +44,5 @@ Results of `batch_processing.sh` (ran on NAME_OS):
 COPY/PASTE RESULTS HERE
 ~~~
 - Update `master`:
-  - On Github, click "Compare and Pull request for jca/vX.Y.Z"
+  - On Github, click "Compare and Pull request for jca/X.Y.Z"
   - Submit PR
