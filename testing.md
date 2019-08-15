@@ -2,11 +2,10 @@
 
 To run unit testing in local SCT installation:
 ```bash
-cd ${SCT_DIR}
+cd XXX  # move to a temp directory where a bunch of crap will be created locally
 source ${SCT_DIR}/python/etc/profile.d/conda.sh
 conda activate venv_sct
 pip install pytest pytest-cov
-cd XXX  # move to a temp directory where a bunch of crap will be created locally
 pytest $SCT_DIR
 ```
 # Docker
