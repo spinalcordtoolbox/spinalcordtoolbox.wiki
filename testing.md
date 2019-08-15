@@ -6,7 +6,8 @@ cd ${SCT_DIR}
 source ${SCT_DIR}/python/etc/profile.d/conda.sh
 conda activate venv_sct
 pip install pytest pytest-cov
-pytest
+cd XXX  # move to a temp directory where a bunch of crap will be created locally
+pytest $SCT_DIR
 ```
 # Docker
 
