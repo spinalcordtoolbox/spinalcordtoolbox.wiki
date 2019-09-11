@@ -19,7 +19,7 @@ docker pull ubuntu:16.04
 docker run -it ubuntu
 # in docker container
 apt-get update
-yes | apt install git curl bzip2 gcc # gcc is used for compiling nipy-- hopefully this is temporary
+yes | apt install git curl bzip2 which gcc # gcc is used for compiling nipy-- hopefully this is temporary
 ```
 
 For Centos7:
@@ -28,7 +28,7 @@ For Centos7:
 docker pull centos:latest
 docker run -it centos:latest
 # in docker container
-yum -y install git bzip2 gcc wget
+yum -y install git bzip2 gcc wget which
 ```
 
 After having installed your favorite OS, run SCT installer:
