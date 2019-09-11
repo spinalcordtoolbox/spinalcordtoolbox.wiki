@@ -28,7 +28,7 @@ For Centos7:
 docker pull centos:latest
 docker run -it centos:latest
 # in docker container
-yum -y install git bzip2 gcc
+yum -y install git bzip2 gcc wget
 ```
 
 After having installed your favorite OS, run SCT installer:
