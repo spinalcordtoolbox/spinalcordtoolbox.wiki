@@ -69,51 +69,6 @@ Also see examples of testing functions with and without integrity testing:
     - sct_testing/large is installed under `/home/jcohen/data`. In order to sync it with NeuroPoly's sct_testing, use the following maintenance script:
 ```@django/Users/jcohen/maintenance/cedar_sync_testing_large.sh ```
 
-# Syntax
-
-Below are example commands:
-
-**sct_get_centerline**
-~~~
-sct_pipeline -f sct_get_centerline -d ${PATH_TESTING} -p \"-i t2/t2.nii.gz -c t2\"
-~~~
-
-**sct_propseg**
-~~~
-sct_pipeline -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1\"
-~~~
-
-**sct_propseg** (with two contrasts tested)
-~~~
-sct_pipeline -f sct_propseg -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t1/t1.nii.gz -c t1\" -p \"-i t2/t2.nii.gz -c t2\"
-~~~
-
-**sct_register_to_template**
-~~~
-sct_pipeline -f sct_register_to_template -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t2/t2.nii.gz -s t2/t2_seg_manual.nii.gz -l t2/labels.nii.gz -igt ${SCT_DIR}/data/PAM50/template/PAM50_cord.nii.gz\" -test-integrity 1
-~~~
-
-**sct_label_vertebrae**
-~~~
-sct_pipeline -f sct_label_vertebrae -d /Volumes/data_raid/data_shared/sct_testing/large/ -p \"-i t1/t1.nii.gz -s t1/t1_seg_manual.nii.gz -c t1 -v 2\"
-~~~
-
-**sct_segment_graymatter**
-~~~
-sct_pipeline -f sct_segment_graymatter -d ${PATH_NEUROPOLY}/sct_testing/large/ -p \"-i t2s/t2s.nii.gz -s t2s/t2s_seg_manual.nii.gz -vertfile None -ref t2s/t2s_gmseg_manual.nii.gz\"
-~~~
-
-**sct_maths** (Useful for debugging sct_pipeline)
-~~~
-sct_pipeline -f sct_maths -d /Users/julien/data/sct_test_function_small -p \"-i t2/t2.nii.gz -percent 95 -o t2_95.nii.gz\"
-~~~
-
-**sct_label_utils**
-~~~
-sct_pipeline -f sct_label_utils -d ${PATH_NEUROPOLY}/sct_testing/large/
-~~~
-
-
 ## Email alert
 
 Add this to the command (example below with polymtl smtp):
