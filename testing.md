@@ -53,7 +53,7 @@ RUN git clone https://github.com/neuropoly/spinalcordtoolbox.git sct; \
 # Add SCT executable to the system env 
 ENV PATH "/sct/bin:${PATH}"
 
-RUN chmod 1777 /tmp 
+RUN chmod 777 /tmp 
 
 ```
 3. Build docker image: `docker build -t <your_tag_here> .`
