@@ -12,7 +12,7 @@ pytest $SCT_DIR
 
 To test SCT on a specific OS, Docker container can be used. First, [install Docker](https://docs.docker.com/install/). Then, follow instructions below for creating OS-specific SCT installation and testing. 
 
-For Ubuntu:
+## For Ubuntu:
 ```bash
 # in the Terminal
 docker pull ubuntu:16.04
@@ -32,8 +32,8 @@ sct_check_dependencies
 sct_testing
 ```
 
-For Centos7:
-1. Create a Dockerfile
+## For Centos7:
+1. Create a Dockerfile by running `touch Dockerfile`
 2. Inside the Dockerfile write the following:
 ```docker
 FROM centos:latest
@@ -53,26 +53,29 @@ RUN git clone https://github.com/neuropoly/spinalcordtoolbox.git sct; \
 # Add SCT executable to the system env 
 ENV PATH "/sct/bin:${PATH}"
 
-RUN cd /tmp; \
-    wget https://www.neuro.polymtl.ca/_media/downloads/sct/20190121_sct_course-london19.zip; \
-    unzip 20190121_sct_course-london19.zip; \
-    rm 20190121_sct_course-london19.zip;\
-    chmod 1777 /tmp 
+RUN chmod 1777 /tmp 
 
 ```
 3. Build docker image: `docker build -t <your_tag_here> .`
-4. Install XQuartz X11 server.
-5. Check ‘Allow connections from network clientsoption inXQuartz` settings.
-6. Quit and restart XQuartz.
-7. In XQuartz window xhost + 127.0.0.1
-8. For OSX run: `docker run -e DISPLAY=host.docker.internal:0 -it <your_tag_here>`
-9. For Linux:
+4. For OSX run: `docker run -e DISPLAY=host.docker.internal:0 -it <your_tag_here>`
+5. For Linux:
 ```bash
 docker run -ti --rm \
        -e DISPLAY=$DISPLAY \
        -v /tmp/.X11-unix:/tmp/.X11-unix \
        sctdene
 ```
+
+## Run scripts with GUI 
+
+In order to run scripts with GUI you need to follow this additional steps: 
+
+1. Install XQuartz X11 server.
+2. Check ‘Allow connections from network clientsoption inXQuartz` settings.
+3. Quit and restart XQuartz.
+4. In XQuartz window xhost + 127.0.0.1
+
+## Docker commands
 
 [Here](https://www.neuro.polymtl.ca/tips_and_tricks/docker#modify_a_docker_image) is a list of useful Docker commands.
 
