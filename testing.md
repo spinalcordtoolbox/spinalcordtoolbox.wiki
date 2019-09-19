@@ -22,6 +22,16 @@ apt-get update
 yes | apt install git curl bzip2 which gcc # gcc is used for compiling nipy-- hopefully this is temporary
 ```
 
+After having installed Ubuntu, run SCT installer:
+```bash
+git clone https://github.com/neuropoly/spinalcordtoolbox.git sct
+cd sct
+yes | ./install_sct
+export PATH="/sct/bin:${PATH}"
+sct_check_dependencies
+sct_testing
+```
+
 For Centos7:
 1. Create a Dockerfile
 2. Inside the Dockerfile write the following:
@@ -62,25 +72,6 @@ docker run -ti --rm \
        -e DISPLAY=$DISPLAY \
        -v /tmp/.X11-unix:/tmp/.X11-unix \
        sctdene
-```
-
-
-```bash
-# in Terminal
-docker pull centos:latest
-docker run -it centos:latest
-# in docker container
-yum -y install git bzip2 gcc wget which mesa-libGL
-```
-
-After having installed your favorite OS, run SCT installer:
-```bash
-git clone https://github.com/neuropoly/spinalcordtoolbox.git sct
-cd sct
-yes | ./install_sct
-export PATH="/sct/bin:${PATH}"
-sct_check_dependencies
-sct_testing
 ```
 
 [Here](https://www.neuro.polymtl.ca/tips_and_tricks/docker#modify_a_docker_image) is a list of useful Docker commands.
