@@ -23,6 +23,48 @@ yes | apt install git curl bzip2 which gcc # gcc is used for compiling nipy-- ho
 ```
 
 For Centos7:
+1. Create a Dockerfile
+2. Inside the Dockerfile write the following:
+```docker
+FROM centos:latest
+
+RUN yum -y update \
+	&& yum -y install git bzip2 gcc wget which mesa-libGL unzip \
+	&& yum -y install fontconfig freetype freetype-devel fontconfig-devel libstdc++ \
+	&& yum -y install libXrender libxkbcommon-x11 \
+	&& yum clean all 
+
+# Fetch SCT from source and install (at root directory)
+# Download sct London course dataset in tmp folder and unzip 
+RUN git clone https://github.com/neuropoly/spinalcordtoolbox.git sct; \
+    cd sct; \
+    yes | ./install_sct
+
+# Add SCT executable to the system env 
+ENV PATH "/sct/bin:${PATH}"
+
+RUN cd /tmp; \
+    wget https://www.neuro.polymtl.ca/_media/downloads/sct/20190121_sct_course-london19.zip; \
+    unzip 20190121_sct_course-london19.zip; \
+    rm 20190121_sct_course-london19.zip;\
+    chmod 1777 /tmp 
+
+```
+3. Build docker image: `docker build -t <your_tag_here> .`
+4. Install XQuartz X11 server.
+5. Check ‘Allow connections from network clientsoption inXQuartz` settings.
+6. Quit and restart XQuartz.
+7. In XQuartz window xhost + 127.0.0.1
+8. For OSX run: `docker run -e DISPLAY=host.docker.internal:0 -it <your_tag_here>`
+9. For Linux:
+```bash
+docker run -ti --rm \
+       -e DISPLAY=$DISPLAY \
+       -v /tmp/.X11-unix:/tmp/.X11-unix \
+       sctdene
+```
+
+
 ```bash
 # in Terminal
 docker pull centos:latest
