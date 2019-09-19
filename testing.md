@@ -12,7 +12,9 @@ pytest $SCT_DIR
 
 To test SCT on a specific OS, Docker container can be used. First, [install Docker](https://docs.docker.com/install/). Then, follow instructions below for creating OS-specific SCT installation and testing. 
 
-## For Ubuntu:
+## Run Docker image
+
+**For Ubuntu:**
 ```bash
 # in the Terminal
 docker pull ubuntu:16.04
@@ -22,62 +24,54 @@ apt-get update
 yes | apt install git curl bzip2 which gcc # gcc is used for compiling nipy-- hopefully this is temporary
 ```
 
-After having installed Ubuntu, run SCT installer:
+**For CentOS7:**
+```bash
+# in the Terminal
+docker pull centos:latest
+docker run -it centos:latest
+# in docker container
+yum -y update
+yum -y install git bzip2 gcc wget which mesa-libGL unzip libXrender libxkbcommon-x11
+```
+
+## Install SCT
+After having installed your favorite OS, run SCT installer and test it:
 ```bash
 git clone https://github.com/neuropoly/spinalcordtoolbox.git sct
 cd sct
 yes | ./install_sct
 export PATH="/sct/bin:${PATH}"
-sct_check_dependencies
 sct_testing
 ```
 
-## For Centos7:
-1. Create a Dockerfile by running `touch Dockerfile`
-2. Inside the Dockerfile write the following:
-```docker
-FROM centos:latest
+## Run Docker with GUI
 
-RUN yum -y update \
-	&& yum -y install git bzip2 gcc wget which mesa-libGL unzip \
-	&& yum -y install fontconfig freetype freetype-devel fontconfig-devel libstdc++ \
-	&& yum -y install libXrender libxkbcommon-x11 \
-	&& yum clean all 
+In order to run scripts with GUI you need to allow X11 redirection. First, save your Docker image:
 
-# Fetch SCT from source and install (at root directory)
-# Download sct London course dataset in tmp folder and unzip 
-RUN git clone https://github.com/neuropoly/spinalcordtoolbox.git sct; \
-    cd sct; \
-    yes | ./install_sct
-
-# Add SCT executable to the system env 
-ENV PATH "/sct/bin:${PATH}"
-
-RUN chmod 777 /tmp 
-
-```
-3. Build docker image: `docker build -t <your_tag_here> .`
-4. For OSX run: `docker run -e DISPLAY=host.docker.internal:0 -it <your_tag_here>`
-5. For Linux:
+1. Open another Terminal
+2. List current docker images
 ```bash
-docker run -ti --rm \
-       -e DISPLAY=$DISPLAY \
-       -v /tmp/.X11-unix:/tmp/.X11-unix \
-       sctdene
+docker ps -a
+```
+3. Save container as new image
+```bash
+docker commit <CONTAINER_ID> <YOUR_NAME>/<DISTROS>:<VERSION>
 ```
 
-## Run scripts with GUI 
-
-In order to run scripts with GUI you need to follow this additional steps: 
+Then, create an X11 server for handling display:
 
 1. Install XQuartz X11 server.
 2. Check ‘Allow connections from network clientsoption inXQuartz` settings.
 3. Quit and restart XQuartz.
 4. In XQuartz window xhost + 127.0.0.1
+5. In your other Terminal window, run:
+    - On OSX: `docker run -e DISPLAY=host.docker.internal:0 -it <CONTAINER_ID>`
+    - On Linux: `docker run -ti --rm -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix <CONTAINER_ID>`
 
 ## Docker commands
 
 [Here](https://www.neuro.polymtl.ca/tips_and_tricks/docker#modify_a_docker_image) is a list of useful Docker commands.
+
 
 # Make your SCT function testing-compatible
 The function that runs the test is called `sct_testing`. It calls a test script called `test_myfunction`. For example, the test for `sct_propseg` is called `test_sct_propseg.py`. All test functions are located under `$SCT_DIR/testing`.
