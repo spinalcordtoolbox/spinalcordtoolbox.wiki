@@ -50,6 +50,7 @@ def get_parser():
         nargs=+,
         required=True,
         help='Input image. Example: t1.nii.gz',
+## We created custom Metavar class in spinalcordtoolbox.utils.Metavar. Please use it with (it gives a nice usage formatting):
         metavar=Metavar.file,
     )
     mandatory.add_argument(
