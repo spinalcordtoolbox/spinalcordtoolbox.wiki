@@ -46,47 +46,48 @@ def get_parser():
     mandatory = parser.add_argument_group("\nMANDATORY ARGUMENTS")
 ## Arguments should follow the order given at: https://docs.python.org/3.7/library/argparse.html?highlight=argparse#the-add-argument-method
     mandatory.add_argument(
-        "-i",
+## Single vs. Double quotes convention is described here: https://github.com/neuropoly/spinalcordtoolbox/wiki/Single-or-double-quotes
+        '-i',
         nargs=+,
         required=True,
-        help='Input image. Example: t1.nii.gz',
+        help="Input image. Example: t1.nii.gz",
 ## We created custom Metavar class in spinalcordtoolbox.utils.Metavar. Please use it with (it gives a nice usage formatting):
         metavar=Metavar.file,
     )
     mandatory.add_argument(
-        "-c",
-        help="Type of image contrast.",
+        '-c',
         choices=('t1', 't2', 't2s', 'dwi'),
         required=True
+        help="Type of image contrast.",
     )
     optional = parser.add_argument_group("\nOPTIONAL ARGUMENTS")
     optional.add_argument(
-        "-h",
-        "--help",
-        action="help",
-        help="show this help message and exit")
+        '-h',
+        '--help',
+        action='help',
+        help="show this help message and exit"
+    )
     optional.add_argument(
-        "-centerline",
+        '-centerline',
+        choices=('svm', 'cnn', 'viewer', 'file'),
+        default='svm'
+## Here we use the prefix "R|" to indicate a special formatting, defined in spinalcordtoolbox.utils.SmartFormatter
         help="R|Method used for extracting the centerline:\n"
              " svm: Automatic detection using Support Vector Machine algorithm.\n"
              " cnn: Automatic detection using Convolutional Neural Network.\n"
              " viewer: Semi-automatic detection using manual selection of a few points with an interactive viewer "
              "followed by regularization.\n"
              " file: Use an existing centerline (use with flag -file_centerline)",
-        choices=('svm', 'cnn', 'viewer', 'file'),
-        default="svm")
+    )
     optional.add_argument(
-        "-file_centerline",
+        '-file_centerline',
         metavar=Metavar.str,
-        help='Input centerline file (to use with flag -centerline file). Example: t2_centerline_manual.nii.gz')
+        help="Input centerline file (to use with flag -centerline file). Example: t2_centerline_manual.nii.gz",
+    )
     optional.add_argument(
-        "-brain",
+        '-brain',
         type=int,
-        help='Indicate if the input image contains brain sections (to speed up segmentation). This flag is only '
-             'effective with "-centerline cnn".',
-        choices=(0, 1))
-
-
-https://docs.python.org/3.7/library/argparse.html?highlight=argparse#the-add-argument-method
-
+        choices=(0, 1),
+        help="Indicate if the input image contains brain sections (to speed up segmentation). This flag is only effective with '-centerline cnn'.",
+    )
 ```
