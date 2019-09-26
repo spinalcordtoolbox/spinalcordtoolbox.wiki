@@ -3,6 +3,7 @@
 We follow the following convention, inspired by [this post](https://stackoverflow.com/a/56190):
 
 - Use **double quotes** for natural language messages
+
   ```python
 print("Hello! How's it going?")
 ```
