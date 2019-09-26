@@ -60,6 +60,8 @@ def get_parser():
         required=True
         help="Type of image contrast.",
     )
+
+## Skip a line when going to a new argument group (here, optional)
     optional = parser.add_argument_group("\nOPTIONAL ARGUMENTS")
     optional.add_argument(
         '-h',
