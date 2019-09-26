@@ -15,7 +15,7 @@ This knowledge base contains information, for use by users and developers alike,
 ## Programming rules
 
 * [Commenting code](./commenting)
-* [Modules, usage, errors](./general_coding_rules)
+* [Example of CLI script](./example_script)
 * [File names](./file_name)
 * [Flags, variable names & classes](./variables)
 * [Logging](./logging)
