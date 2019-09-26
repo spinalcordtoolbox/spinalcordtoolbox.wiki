@@ -1,13 +1,18 @@
 ## Quotes 
 
-### Single quotes
-When defining a string, single quotes must be used. Example:
-```
-example = 'hello world'
+We follow the following convention, inspired by [this post](https://stackoverflow.com/a/56190):
+
+- Use **double quotes** for natural language messages
+```python
+print("Hello! How's it going?")
 ```
 
-### Double quotes
-If using quotes within a string, double quotes must be used instead. Example:
+- Use **double quotes** on triple-quoted strings
+```python
+"""This function does XYZ"""
 ```
-example = 'Please display the message "hello world" to the user.'
+
+- Use **single quotes** on simple string variables
+```python
+interp_mode='nearest'
 ```
