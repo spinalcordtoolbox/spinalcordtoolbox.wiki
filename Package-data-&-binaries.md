@@ -12,7 +12,7 @@ rm ._*
 find . -name '.DS_Store' -type f -delete
 # make sure everything is executable
 chmod 755 *
-# compress data: IMPORTANT: To be run *within* the folder that contains all binaries
+# compress data: IMPORTANT: To run *within* the folder that contains all binaries
 tar -czf sct_binaries.tar.gz *
 # change permission
 chmod 775 sct_binaries.tar.gz
@@ -40,5 +40,5 @@ find . -name '.DS_Store' -type f -delete
 zip -r DATE_sct_example_data.zip sct_example_data
 ````
 
-- Upload on [OSF/data (mirror 1](https://osf.io/6zbyf/) and [neuropoly wiki [downloads>sct] (mirror 2)](https://www.neuro.polymtl.ca/lib/exe/mediamanager.php?ns=&edid=wiki__text)
+- Upload on [OSF/data (mirror 1)](https://osf.io/6zbyf/) and [neuropoly wiki (downloads>sct) (mirror 2)](https://www.neuro.polymtl.ca/lib/exe/mediamanager.php?ns=&edid=wiki__text)
 - Update links on sct_download_data
