@@ -71,6 +71,12 @@ Then, create an X11 server for handling display:
 
 [Here](https://www.neuro.polymtl.ca/tips_and_tricks/docker#modify_a_docker_image) is a list of useful Docker commands.
 
+# Change Shell
+
+To change the default shell for testing purpose, use the following command (example below to change for tcsh):
+~~~
+chsh -s /bin/tcsh
+~~~
 
 # Make your SCT function testing-compatible
 The function that runs the test is called `sct_testing`. It calls a test script called `test_myfunction`. For example, the test for `sct_propseg` is called `test_sct_propseg.py`. All test functions are located under `$SCT_DIR/testing`.
