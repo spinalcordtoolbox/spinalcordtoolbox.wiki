@@ -27,11 +27,3 @@ In the `main()`, logging level is updated by catching the verbose parameter `-v`
 verbose = int(arguments.get('-v'))
 sct.init_sct(log_level=verbose, update=True)  # Update log level
 ```
-
-### Dealing with exceptions (both in scripts and library)
-```python
-if something_right:
-  # do something
-elif something_wrong:
-  raise ValueError('Something is wrong: XYZ')  # Replace with appropriate exception depending on the scenario
-```
