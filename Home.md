@@ -16,6 +16,7 @@ This knowledge base contains information, for use by users and developers alike,
 
 * [Commenting code](./commenting)
 * [Example of CLI script](./example_script)
+* [Exceptions](./exceptions)
 * [File names](./file_name)
 * [Flags, variable names & classes](./variables)
 * [Logging](./logging)
