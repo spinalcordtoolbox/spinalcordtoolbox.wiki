@@ -124,20 +124,7 @@ https://github.com/neuropoly/spinalcordtoolbox/releases/download/v3.0_beta17/sct
 Connect with your polygrames account (using AFP) to connect to the large dataset for exhaustive testing. To manage the testing file metadata, visit [tristano web site](http://tristano.neuro.polymtl.ca). Instructions on how to add manually segmented files and generate a custom json dataset for testing is available on the site. Please contact either Julien or George to provide you with an account if you don't have one.
 
 ## File naming convention:
-~~~~
-sct_testing/large/
-     |--- center_subject_id/
-              |---- dataset_description.json --> description of dataset. See below for example
-              |---- contrast/ (Note: if several orientations and sequence, use e.g: contrast_sag/ax_stir. For a list of sequences, see: https://docs.google.com/spreadsheets/d/1XpvfM5vn5K6pzlvHYh9TcERSigz2fmsm_uzN7WoSdKA
-                     |---- filename.nii.gz --> (note: the "filename" usually the same as contrast, e.g., t2. However, in case of mtr folder that includes mt0 and mt1, it might be different)
-                     |---- filename_seg_manual.nii.gz --> manual cord segmentation
-                     |---- filename_gmseg_manual.nii.gz --> manual GM segmentation
-                     |---- filename_lesion_manual.nii.gz --> manual lesion segmentation
-                     |---- filename_labeled_center_manual.nii.gz --> labeled point in the middle of vert. body
-                     |---- labels.nii.gz --> labeled points (2) for testing sct_register_to_template
-                     |---- init_label_vertebrae.txt --> text file to initiate sct_label_vertebrae
-                     |---- segmentation_description.json --> description of segmentations (authors). See below for example
-~~~~
+see sct_testing/large/README.txt
 
 subject directory: **dataset_description.json**
 ~~~
