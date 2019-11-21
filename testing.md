@@ -126,28 +126,6 @@ Connect with your polygrames account (using AFP) to connect to the large dataset
 ## File naming convention:
 see sct_testing/large/README.txt
 
-subject directory: **dataset_description.json**
-~~~
-{
-"Center":"unf",
-"Study":"errsm",
-"Subject":"03",
-"Pathology":"HC", --> See: https://docs.google.com/spreadsheets/d/1XpvfM5vn5K6pzlvHYh9TcERSigz2fmsm_uzN7WoSdKA/edit#gid=2144487719
-"PAM50":"x", --> 0 or 1 depending if it was used for PAM50. See: https://docs.google.com/spreadsheets/d/1XpvfM5vn5K6pzlvHYh9TcERSigz2fmsm_uzN7WoSdKA/edit#gid=1715881374
-"gm_model":"x" --> 0 or 1 depending if it was used for gm_model. See: https://docs.google.com/spreadsheets/d/1XpvfM5vn5K6pzlvHYh9TcERSigz2fmsm_uzN7WoSdKA/edit#gid=157797095
-}
-~~~
-
-contrast directory: **segmentation_description.json**
-~~~
-{
-"cord": "Julien Cohen-Adad",
-"gm": "Charley Gros",
-"lesion": "Josefina"
-"label_disks": "Benjamin De Leener
-}
-~~~
-
 ## Generate ground-truth data
 
 Use this script to go faster: `132.207.65.40/Public_JCA/sct_testing/sct_testing/batch_generate_ground_truth_data.sh`
