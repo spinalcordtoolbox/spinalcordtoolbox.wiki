@@ -1,7 +1,9 @@
+### Convention for naming releases
+
 SCT versioning uses the following convention: MAJOR.MINOR.PATCH, where:
 - MAJOR version when there are major incompatible API changes,
-- MINOR version when there are minor API changes or new functionality in a backwards-compatible manner, and
-- PATCH version when there are backwards-compatible bug fixes or enhancements.
+- MINOR version when there are minor API changes or new functionality in a backwards-compatible manner, or when there are alteration to Python's modules or data/binaries (which requires to re-run SCT installer for people working on the dev version),
+- PATCH version when there are backwards-compatible bug fixes or enhancements, without alteration to Python's modules or data/binaries.
 
 Beta releases follow the following convention:
 - MAJOR.MINOR.PATCH-beta.x (with x = 0, 1, 2, etc.)
