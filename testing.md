@@ -20,7 +20,7 @@ docker pull ubuntu:16.04
 docker run -it ubuntu
 # in docker container
 apt-get update
-yes | apt install git curl bzip2 libglib2.0-0
+yes | apt install git curl bzip2 libglib2.0-0 gcc
 # Note: libglib2.0-0 is required by PyQt
 ```
 
