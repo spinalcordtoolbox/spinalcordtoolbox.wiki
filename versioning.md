@@ -11,6 +11,15 @@ Beta releases follow the following convention:
 SCT stable version is indicated in the file **version.txt**. For development version (on master), the version is "dev".
 
 ### Checklist for creating a new release
+- Re-install SCT: `./install_sct` to make sure we use the latest Python's module (for testing and for the pip freeze)
+- Freeze the requirements:
+~~~
+source ${SCT_DIR}/python/etc/profile.d/conda.sh
+conda activate venv_sct
+pip freeze > requirements-freeze.txt
+~~~
+TO BE CONTINUED...
+
 - Test the `batch_processing.sh` and make sure the numerical outputs as well as the fsleyes outputs are good.
 - Make sure to create a **milestone** for the new release and to include it in all relevant PRs.
 - Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct.
