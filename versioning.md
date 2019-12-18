@@ -7,9 +7,9 @@
 ~~~
 source ${SCT_DIR}/python/etc/profile.d/conda.sh
 conda activate venv_sct
-pip freeze > requirements.txt
+pip freeze > requirements-freeze.txt
 ~~~
-- commit the updated requirements
+- commit the updated requirements-freeze.txt
 - Test the `batch_processing.sh` and make sure the numerical outputs as well as the fsleyes outputs are good.
 - Update CHANGES.md by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
 ~~~
