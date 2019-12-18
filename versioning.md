@@ -9,7 +9,7 @@ source ${SCT_DIR}/python/etc/profile.d/conda.sh
 conda activate venv_sct
 pip freeze > requirements-freeze.txt
 ~~~
-- Edit the generated file and remove the line that says: `-e git+https://github.com/neuropoly/spinalcordtoolbox.git@6808bfa3c1bbf8e6497dc2fb8a6122d09eb94dd0#egg=spinalcordtoolbox`
+- Edit the generated file and remove the line that says: `-e git+https://github.com/neuropoly/spinalcordtoolbox.git@...`
 - Commit the updated requirements-freeze.txt
 - Test the `batch_processing.sh` and make sure the numerical outputs as well as the fsleyes outputs are good.
 - Update CHANGES.md by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
