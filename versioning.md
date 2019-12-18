@@ -1,29 +1,16 @@
-### Convention for naming releases
-
-SCT versioning uses the following convention: MAJOR.MINOR.PATCH, where:
-- PATCH version when there are backwards-compatible bug fixes or enhancements, without alteration to Python's modules or data/binaries.
-- MINOR version when there are minor API changes or new functionality in a backwards-compatible manner, or when there are alteration to Python's modules or data/binaries (which requires to re-run SCT installer for people working on the dev version),
-- MAJOR version when there are major incompatible API changes,
-
-Beta releases follow the following convention:
-- MAJOR.MINOR.PATCH-beta.x (with x = 0, 1, 2, etc.)
-
-SCT stable version is indicated in the file **version.txt**. For development version (on master), the version is "dev".
-
 ### Checklist for creating a new release
 - Re-install SCT: `./install_sct` to make sure we use the latest Python's module (for testing and for the pip freeze)
+- Make sure to create a **milestone** for the new release and to include it in all relevant PRs.
+- Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct.
+- From branch `master`, create new temporary branch (example: `jca/X.Y.Z`)
 - Freeze the requirements:
 ~~~
 source ${SCT_DIR}/python/etc/profile.d/conda.sh
 conda activate venv_sct
-pip freeze > requirements-freeze.txt
+pip freeze > requirements.txt
 ~~~
-TO BE CONTINUED...
-
+- commit the updated requirements
 - Test the `batch_processing.sh` and make sure the numerical outputs as well as the fsleyes outputs are good.
-- Make sure to create a **milestone** for the new release and to include it in all relevant PRs.
-- Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct.
-- From branch `master`, create new temporary branch (example: `jca/X.Y.Z`)
 - Update CHANGES.md by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
 ~~~
 $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
@@ -57,3 +44,15 @@ COPY/PASTE RESULTS HERE
 - Update `master`:
   - On Github, click "Compare and Pull request for jca/X.Y.Z"
   - Submit PR
+
+### Convention for naming releases
+
+SCT versioning uses the following convention: MAJOR.MINOR.PATCH, where:
+- PATCH version when there are backwards-compatible bug fixes or enhancements, without alteration to Python's modules or data/binaries.
+- MINOR version when there are minor API changes or new functionality in a backwards-compatible manner, or when there are alteration to Python's modules or data/binaries (which requires to re-run SCT installer for people working on the dev version),
+- MAJOR version when there are major incompatible API changes,
+
+Beta releases follow the following convention:
+- MAJOR.MINOR.PATCH-beta.x (with x = 0, 1, 2, etc.)
+
+SCT stable version is indicated in the file **version.txt**. For development version (on master), the version is "dev".
