@@ -48,7 +48,9 @@ COPY/PASTE RESULTS HERE
 - Update `master`:
   - On Github, click "Compare and Pull request for jca/X.Y.Z"
   - Submit PR
-
+- Advertise new release:
+  - http://forum.spinalcordmri.org/c/sct
+  - Link to Forum post on Slack Spinal Cord MRI + Mattermost BrainHack
 ### Convention for naming releases
 
 SCT versioning uses the following convention: MAJOR.MINOR.PATCH, where:
