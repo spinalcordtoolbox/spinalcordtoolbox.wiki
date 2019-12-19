@@ -18,6 +18,7 @@ conda deactivate
 $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
 ~~~
 - Commit+push to `jca/X.Y.Z` (Commit message: CHANGES.md: Updated for XXX)
+- Wait for Travis to pass on `jca/X.Y.Z`
 - ```git checkout release```
 - ```git merge jca/X.Y.Z```
 - Edit version.txt (example: 3.0.1), commit, then push
