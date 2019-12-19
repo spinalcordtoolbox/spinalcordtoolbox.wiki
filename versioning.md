@@ -8,6 +8,7 @@
 source ${SCT_DIR}/python/etc/profile.d/conda.sh
 conda activate venv_sct
 pip freeze > requirements-freeze.txt
+conda deactivate
 ~~~
 - Edit the generated file and remove the line that says: `-e git+https://github.com/neuropoly/spinalcordtoolbox.git@...`
 - Commit the updated requirements-freeze.txt
