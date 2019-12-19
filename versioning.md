@@ -36,6 +36,7 @@ sct_run_batch parameters.sh process_data.sh
 - On [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
   - **IMPORTANT**: Tag follows the following convention: MAJOR.MINOR.PATCH. Example: 3.0.1
   - **IMPORTANT**: choose Target: `release`
+  - Name of release: "SCT vX.Y.Z"
   - Description: Copy/paste the following:
 
 ~~~
