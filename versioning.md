@@ -1,8 +1,8 @@
 ### Checklist for creating a new release
-- Re-install SCT: `./install_sct` to make sure we use the latest Python's module (for testing and for the pip freeze)
 - Make sure to create a **milestone** for the new release and to include it in all relevant PRs.
 - Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct.
 - From branch `master`, create new temporary branch (example: `jca/X.Y.Z`)
+- Re-install SCT: `./install_sct` to make sure we use the latest Python's module (for testing and for the pip freeze)
 - Freeze the requirements:
 ~~~
 source ${SCT_DIR}/python/etc/profile.d/conda.sh
