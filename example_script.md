@@ -1,6 +1,8 @@
-SCT follows [PEP8](https://www.python.org/dev/peps/pep-0008/) style guidelines.
+A couple of basic rules:
+- SCT follows [PEP8](https://www.python.org/dev/peps/pep-0008/) style guidelines.
+- Right margin is set to 120 chars
 
-Convention for wrapping lines are illustrated below:
+Convention for wrapping lines is illustrated below:
 
 ```python
 from module import foo, bar, \
