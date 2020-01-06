@@ -15,7 +15,7 @@ This knowledge base contains information, for use by users and developers alike,
 ## Programming rules
 
 * [Commenting code](./commenting)
-* [Code style and PEP8 convention](./example_script)
+* [Code style and PEP8 convention](./code-style)
 * [Exceptions](./exceptions)
 * [File names](./file_name)
 * [Flags, variable names & classes](./variables)
