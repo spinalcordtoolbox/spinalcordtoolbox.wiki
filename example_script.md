@@ -1,5 +1,44 @@
 SCT follows [PEP8](https://www.python.org/dev/peps/pep-0008/) style guidelines.
 
+Convention for wrapping lines are illustrated below:
+
+```python
+from module import foo, bar, \
+    baz, quux
+
+long_expression = component_one + component_two + component_three + component_four + component_five + component_six
+
+
+def xyzzy(long_parameter_1,
+          long_parameter_2):
+    pass
+
+
+xyzzy('long_string_constant1',
+      'long_string_constant2')
+
+xyzzy(
+    'with',
+    'hanging',
+    'indent'
+    )
+attrs = [e.attr for e in
+         items]
+
+ingredients = [
+    'green',
+    'eggs',
+    ]
+
+if True:
+    pass
+
+try:
+    pass
+finally:
+    pass
+````
+
 Below is a commented example script (called via CLI), which you can use as a reference for code convention in SCT.
 
 Comments related to code convention start with double sharp: `##`
