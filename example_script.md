@@ -8,12 +8,12 @@ from module import foo, bar, \
 
 long_expression = component_one + component_two + component_three + component_four + component_five + component_six
 
-
+# for function definition, align with opening delimiter
 def xyzzy(long_parameter_1,
           long_parameter_2):
     pass
 
-
+# for calling a function, both conventions below are acceptable
 xyzzy('long_string_constant1',
       'long_string_constant2')
 
@@ -22,6 +22,7 @@ xyzzy(
     'hanging',
     'indent'
     )
+
 attrs = [e.attr for e in
          items]
 
