@@ -11,7 +11,7 @@ pip freeze > requirements-freeze.txt
 conda deactivate
 ~~~
 - Edit the generated file and remove the line that says: `-e git+https://github.com/neuropoly/spinalcordtoolbox.git@...`
-- Commit the updated requirements-freeze.txt
+- Commit the updated `requirements-freeze.txt`
 - Test the `batch_processing.sh` and make sure the numerical outputs as well as the fsleyes outputs are good.
 - Update CHANGES.md by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
 ~~~
