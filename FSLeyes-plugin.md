@@ -7,3 +7,5 @@ You can find some developer documentation at the following URLS. The documentati
 - https://users.fmrib.ox.ac.uk/~paulmc/fsleyes/apidoc/latest/
 - https://users.fmrib.ox.ac.uk/~paulmc/fsleyes/fslpy/latest/
 
+Useful doc for Python's wx module (used by FSLeyes):
+- https://wxpython.org/presentations/OSCON2003/wxPython-OSCON2003-v5.pdf
