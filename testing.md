@@ -116,13 +116,15 @@ Add this to the command (example below with polymtl smtp):
 
 ## sct_testing_data
 Light testing data to use for Travis, users and developers.
-Location:
+To download:
 ~~~~
-https://github.com/neuropoly/spinalcordtoolbox/releases/download/v3.0_beta17/sct_testing_data.zip
+sct_download_data -d sct_testing_data
 ~~~~
 
-## duke:/mri/sct_testing/large
-Connect with your polygrames account (using AFP) to connect to the large dataset for exhaustive testing. To manage the testing file metadata, visit [tristano web site](http://tristano.neuro.polymtl.ca). Instructions on how to add manually segmented files and generate a custom json dataset for testing is available on the site. Please contact either Julien or George to provide you with an account if you don't have one.
+## duke:sct_testing/large
+Large database of data from different sites, vendors, pathologies, quality. BIDS-compatible. Data related to an SCT issue are named: `sub-issueXXXX` (with XXXX being the issue number). Data from SCT users (isolated cases) are named: `sub-userXXXX` (with XXXX being incremented). Do not forget to add the entry to the .tsv file, with the information from the site.
+
+To get the data, connect with your polygrames account (using AFP) to connect to the large dataset for exhaustive testing. 
 
 ## File naming convention:
 see sct_testing/large/README.txt
