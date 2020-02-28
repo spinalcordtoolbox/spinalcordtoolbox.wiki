@@ -42,7 +42,7 @@ sct_run_batch parameters.sh process_data.sh
 ~~~
 [Release notes and Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md)
 
-Results of `batch_processing.sh` (ran on NAME_OS):
+Results of `batch_processing.sh` (ran on Abbey/Ubuntu 16.04):
 COPY/PASTE RESULTS HERE
 ~~~
 - Update `master`:
