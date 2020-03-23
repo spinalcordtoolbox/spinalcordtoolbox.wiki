@@ -33,3 +33,4 @@ This knowledge base contains information, for use by users and developers alike,
 * [The dev/ folder](https://github.com/neuropoly/spinalcordtoolbox/wiki/dev_folder)
 * [Compute Canada](https://github.com/neuropoly/spinalcordtoolbox/wiki/compute_canada)
 * [Excellent coding rules and general git procedure](http://scikit-learn.org/stable/developers/index.html#git-repo)
+* [SCT for windows 10: Installation on Windows subsystem for linux](https://github.com/neuropoly/spinalcordtoolbox/wiki/SCT-on-Windows-10:-Installation-instruction-for-SCT-on-Windows-subsytem-for-linux)
