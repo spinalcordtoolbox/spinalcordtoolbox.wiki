@@ -24,10 +24,10 @@ yes | apt install git curl bzip2 libglib2.0-0 gcc
 # Note: libglib2.0-0 is required by PyQt
 ```
 
-**For CentOS7:**
+**For CentOS6:**
 ```bash
 # in the Terminal
-docker pull centos:latest
+docker pull centos:centos6
 docker run -it centos:latest
 # in docker container
 yum -y update
