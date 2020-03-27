@@ -25,5 +25,5 @@ This binary was compiled using the source code available under ???
 
 ## isct_spine_detect, isct_train_svm
 
-These binaries were compiled by a collaborator (M. Sdika). The source code is currently not available, but will be at some point. If we need to re-compile the source, we can contact M. Sdika. 
+These binaries were compiled by a collaborator (M. Sdika) and are available at https://www.creatis.insa-lyon.fr/site7/en/ctrDetect. The source code is currently not available, but will be at some point. If we need to re-compile the source, we can contact M. Sdika. 
 
