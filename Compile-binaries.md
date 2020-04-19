@@ -1,4 +1,4 @@
-SCT is shipped with pre-compiled binaries. This page explains where these binaries come from and how they are compiled.
+SCT depends on pre-compiled binaries which the installer puts under `${SCT_DIR}/bin/`. This page explains where these binaries come from and how they are compiled.
 
 ## isct_ants*
 
@@ -18,10 +18,6 @@ This binary was compiled using the source code available under `dev/isct_propseg
 ## isct_dice_coefficient
 
 This binary was compiled using the source code available under `dev/isct_dice_coefficient`.
-
-## isct_check_detection
-
-This binary was compiled using the source code available under ???
 
 ## isct_spine_detect, isct_train_svm
 
