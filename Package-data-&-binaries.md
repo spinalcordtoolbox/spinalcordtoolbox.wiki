@@ -1,8 +1,6 @@
-This page explains how to package data and binaries used by SCT. Once you've generated the packages:
-- Upload them on [OSF/data "mirror 1"](https://osf.io/6zbyf/) and on [neuropoly wiki (downloads>sct) "mirror 2"](https://www.neuro.polymtl.ca/lib/exe/mediamanager.php?ns=&edid=wiki__text)
-- Update links on `sct_download_data`
+This page explains how to package data and binaries used by SCT. 
 
-# Binaries
+# Package Binaries
 
 All binaries that SCT uses, e.g.: isct_antsApplyTransforms, isct_antsRegistration, isct_propseg.
 
@@ -38,3 +36,11 @@ find . -name '.DS_Store' -type f -delete
 ````
 zip -r DATE_sct_example_data.zip sct_example_data
 ````
+
+# Upload to server
+
+Once you've generated the packages:
+- Upload them on:
+  - Mirror 1: [OSF/data](https://osf.io/6zbyf/) (if you do not have an account, as jcohenadad);
+  - Mirror 2: [neuropoly wiki (downloads>sct)](https://www.neuro.polymtl.ca/lib/exe/mediamanager.php?ns=&edid=wiki__text) (all neuropoly members have an account with write permissions)
+- Update links on `sct_download_data`
