@@ -36,7 +36,7 @@ PARAMS:
   -coord <int,int,int>   coordinates
   -param [list: ',']   parameters for something. E.g.: param1=x,param2=y
   -r {0,1}         remove temporary files.
-  -v {0,1,2}       Verbose. 0: nothing. 1: basic. 2: extended (or used for debug).
+  -v               Verbose. -v basic. -vv: extended (or used for debug).
   -h               help. Show this message
   -qc              The path where the quality control generated content will be saved
 ~~~
