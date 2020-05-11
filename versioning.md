@@ -48,7 +48,7 @@
     Results of `batch_processing.sh` (ran on Abbey/Ubuntu 16.04):
     COPY/PASTE RESULTS HERE
     ~~~
-- Update `master`:
+- Pull bugfixes and release notes back into `master`:
   - On Github, click "Compare and Pull request for release"
   - Submit PR
 - Advertise new release:
