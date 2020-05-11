@@ -1,52 +1,55 @@
 ### Checklist for creating a new release
 - Make sure to create a **milestone** for the new release and to include it in all relevant PRs.
 - Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct.
-- From branch `master`, create new temporary branch (example: `jca/X.Y.Z`)
+- Merge the latest work into the release branch `git checkout release; git merge --ff-only master`
 - Re-install SCT: `./install_sct` to make sure we use the latest Python's module (for testing and for the pip freeze)
 - Freeze the requirements:
-~~~
-source ${SCT_DIR}/python/etc/profile.d/conda.sh
-conda activate venv_sct
-pip freeze > requirements-freeze.txt
-conda deactivate
-~~~
+    ~~~
+    source ${SCT_DIR}/python/etc/profile.d/conda.sh
+    conda activate venv_sct
+    pip freeze > requirements-freeze.txt
+    conda deactivate
+    ~~~
 - Edit the generated file and remove the line that says: `-e git+https://github.com/neuropoly/spinalcordtoolbox.git@...`
 - Commit the updated `requirements-freeze.txt`
 - Test the `batch_processing.sh` from an Ubuntu station (for consistency across releases) and make sure the numerical outputs as well as the fsleyes outputs are good.
 - Update `CHANGES.md` by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
-~~~
-$SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
-~~~
-- Commit+push to `jca/X.Y.Z` (Commit message: CHANGES.md: Updated for XXX)
-- Wait for Travis to pass on `jca/X.Y.Z`
-- ```git checkout release```
-- ```git merge jca/X.Y.Z```
-- Edit version.txt (example: 3.0.1), commit, then push
+    ~~~
+    $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
+    ~~~
+- Commit+push to `release` (Commit message: CHANGES.md: Updated for XXX)
+  - this is now a release candidate
 - Test the release
-  - download the release from the release branch
-  - install it
+  - `git clean -xdi`
+  - `./install_sct`
   - run `batch_processing.sh`
   - OPTIONAL: test course material:
-~~~
-sct_download_data -d sct_course-beijing19
-cd sct_course-beijing19/multi_subject
-chmod 775 *
-sct_run_batch parameters.sh process_data.sh
-~~~
+    ~~~
+    sct_download_data -d sct_course-beijing19
+    cd sct_course-beijing19/multi_subject
+    chmod 775 *
+    sct_run_batch parameters.sh process_data.sh
+    ~~~
+  - Wait for Travis to pass on `release`.
+    - Travis does an exhaustive test on all supported platforms
+- Bug fix `release` until it passes all local tests and on Travis.
+  - each commit to `release` is a new release candidate
+- Edit version.txt (example: 3.0.1), commit, then push
+
 - On [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
   - **IMPORTANT**: Tag follows the following convention: MAJOR.MINOR.PATCH. Example: 3.0.1
   - **IMPORTANT**: choose Target: `release`
   - Name of release: "SCT vX.Y.Z"
   - Description: Copy/paste the following:
 
-~~~
-[Release notes and Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md)
-
-Results of `batch_processing.sh` (ran on Abbey/Ubuntu 16.04):
-COPY/PASTE RESULTS HERE
-~~~
+    ~~~
+    [Release notes and Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md)
+    
+    Results of `batch_processing.sh` (ran on Abbey/Ubuntu 16.04):
+    COPY/PASTE RESULTS HERE
+    ~~~
 - Update `master`:
-  - On Github, click "Compare and Pull request for jca/X.Y.Z"
+  - On Github, click "Compare and Pull request for release"
   - Submit PR
 - Advertise new release:
   - http://forum.spinalcordmri.org/c/sct
