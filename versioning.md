@@ -49,7 +49,7 @@
     COPY/PASTE RESULTS HERE
     ~~~
 - Pull bugfixes and release notes back into `master`:
-  - On Github, click "Compare and Pull request for release"
+  - On Github, click "Compare and Pull request for `release`"
   - Submit PR
 - Advertise new release:
   - http://forum.spinalcordmri.org/c/sct
