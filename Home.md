@@ -24,6 +24,7 @@ This knowledge base contains information, for use by users and developers alike,
 * [Moving away from matplotlib.pyplot (use OO)](./Moving-away-from-pyplot)
 * [Single/double quotes use for strings and quotes within](./Single-or-double-quotes)
 * [Single dash use for flags](./Dash-for-flags)
+* [CLI](./CLI)
 
 ## Misc
 
