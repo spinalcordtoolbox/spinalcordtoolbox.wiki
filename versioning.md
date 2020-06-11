@@ -1,8 +1,22 @@
 ### Checklist for creating a new release
+
 - Make sure to create a **milestone** for the new release and to include it in all relevant PRs.
 - Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct.
-- Merge the latest work into the release branch `git checkout release; git merge --ff-only master`
-- Re-install SCT: `./install_sct` to make sure we use the latest Python's module (for testing and for the pip freeze)
+- Start off from latest master branch: `git checkout master; git pull`
+- Create and switch to temp branch: `git checkout -b jca/v3.0.1`
+- `git clean -xdf`: Gets rid of all the files that are not part of the git repos, incl. the ones in .gitignore (that's the "x" flag), so we get a "clean" build.
+- Re-install SCT: `./install_sct` to make sure we use the latest Python's module (for testing)
+- Test the `batch_processing.sh` from an Ubuntu station (for consistency across releases) and make sure the numerical outputs as well as the fsleyes outputs are good.
+- Update `CHANGES.md` by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
+    ~~~
+    $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
+    ~~~
+- Merge jca/v3.0.1 to master
+
+**On the release branch**
+- `git checkout release`
+- Merge the latest work into the release branch `git merge --ff-only master`
+  - Note: the `git merge --ff-only master` will merge master on the release branch, and `--ff-only` will copying commits to release without doing any modifications during the merge.
 - Freeze the requirements:
     ~~~
     source ${SCT_DIR}/python/etc/profile.d/conda.sh
@@ -12,30 +26,14 @@
     ~~~
 - Edit the generated file and remove the line that says: `-e git+https://github.com/neuropoly/spinalcordtoolbox.git@...`
 - Commit the updated `requirements-freeze.txt`
-- Test the `batch_processing.sh` from an Ubuntu station (for consistency across releases) and make sure the numerical outputs as well as the fsleyes outputs are good.
-- Update `CHANGES.md` by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
-    ~~~
-    $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
-    ~~~
-- Commit+push to `release` (Commit message: CHANGES.md: Updated for XXX)
-  - this is now a release candidate
-- Test the release
-  - `git clean -xdi`
-  - `./install_sct`
-  - run `batch_processing.sh`
-  - OPTIONAL: test course material:
-    ~~~
-    sct_download_data -d sct_course-beijing19
-    cd sct_course-beijing19/multi_subject
-    chmod 775 *
-    sct_run_batch parameters.sh process_data.sh
-    ~~~
-  - Wait for Travis to pass on `release`.
-    - Travis does an exhaustive test on all supported platforms
-- Bug fix `release` until it passes all local tests and on Travis.
-  - each commit to `release` is a new release candidate
-- Edit version.txt (example: 3.0.1), commit, then push
+- Edit version.txt (example: 3.0.1), then commit
+- push to origin/release
+- Wait for Travis to pass on `release`.
+  - Travis does an exhaustive test on all supported platforms
+  - If you discover bugs, fix them under `jca/X.Y.Z` branch
+- Create PR to merge `jca/X.Y.Z` → `master`
 
+**Steps on Github**
 - On [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
   - **IMPORTANT**: Tag follows the following convention: MAJOR.MINOR.PATCH. Example: 3.0.1
   - **IMPORTANT**: choose Target: `release`
@@ -45,15 +43,14 @@
     ~~~
     [Release notes and Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md)
     
-    Results of `batch_processing.sh` (ran on Abbey/Ubuntu 16.04):
+    Results of `batch_processing.sh`:
     COPY/PASTE RESULTS HERE
     ~~~
-- Pull bugfixes and release notes back into `master`:
-  - On Github, click "Compare and Pull request for `release`"
-  - Submit PR
+
 - Advertise new release:
   - http://forum.spinalcordmri.org/c/sct
   - Link to Forum post on Slack Spinal Cord MRI + Mattermost BrainHack
+
 ### Convention for naming releases
 
 SCT versioning uses the following convention: MAJOR.MINOR.PATCH, where:
