@@ -3,7 +3,7 @@
 - Make sure to create a **milestone** for the new release and to include it in all relevant PRs.
 - Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct.
 - Start off from latest master branch: `git checkout master; git pull`
-- Create and switch to temp branch: `git checkout -b jca/v3.0.1`
+- Create and switch to temp branch: `git checkout -b jca/vX.Y.Z`
 - `git clean -xdf`: Gets rid of all the files that are not part of the git repos, incl. the ones in .gitignore (that's the "x" flag), so we get a "clean" build.
 - Re-install SCT: `./install_sct` to make sure we use the latest Python's module (for testing)
 - Test the `batch_processing.sh` from an Ubuntu station (for consistency across releases) and make sure the numerical outputs as well as the fsleyes outputs are good.
@@ -12,12 +12,12 @@
     ~~~
     $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
     ~~~
-- Open PR to merge `jca/v3.0.1` --> `master`
+- Open PR to merge `jca/vX.Y.Z` --> `master`
 - Once PR is merged: `git checkout master; git pull`
 
 **On the release branch**
 - `git checkout release`
-- Merge the latest work into the release branch `git merge --ff-only master`
+- Merge the latest work into the release branch `git merge --no-ff master`
   - Note: the `git merge --ff-only master` will merge master on the release branch, and `--ff-only` will copying commits to release without doing any modifications during the merge.
 - Freeze the requirements:
     ~~~
@@ -33,7 +33,6 @@
 - Wait for Travis to [pass on `release`](https://travis-ci.org/github/neuropoly/spinalcordtoolbox/branches).
   - Travis does an exhaustive test on all supported platforms
   - If you discover bugs, fix them under `jca/X.Y.Z` branch
-- Create PR to merge `jca/X.Y.Z` → `master`
 
 **Steps on Github**
 - On [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
