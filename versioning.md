@@ -30,7 +30,7 @@
 - Commit the updated `requirements-freeze.txt`
 - Edit version.txt (example: 3.0.1), then commit
 - push to origin/release
-- Wait for Travis to pass on `release`.
+- Wait for Travis to [pass on `release`](https://travis-ci.org/github/neuropoly/spinalcordtoolbox/branch/release).
   - Travis does an exhaustive test on all supported platforms
   - If you discover bugs, fix them under `jca/X.Y.Z` branch
 - Create PR to merge `jca/X.Y.Z` → `master`
