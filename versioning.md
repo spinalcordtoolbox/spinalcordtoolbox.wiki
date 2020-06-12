@@ -7,6 +7,7 @@
 - `git clean -xdf`: Gets rid of all the files that are not part of the git repos, incl. the ones in .gitignore (that's the "x" flag), so we get a "clean" build.
 - Re-install SCT: `./install_sct` to make sure we use the latest Python's module (for testing)
 - Test the `batch_processing.sh` from an Ubuntu station (for consistency across releases) and make sure the numerical outputs as well as the fsleyes outputs are good.
+  - **Important:** Keep these results accessible for copy/pasting later.
 - Update `CHANGES.md` by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
     ~~~
     $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
