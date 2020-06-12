@@ -12,7 +12,8 @@
     ~~~
     $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
     ~~~
-- Merge jca/v3.0.1 to master
+- Open PR to merge `jca/v3.0.1` --> `master`
+- Once PR is merged: `git checkout master; git pull`
 
 **On the release branch**
 - `git checkout release`
