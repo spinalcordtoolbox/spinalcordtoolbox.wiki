@@ -27,6 +27,7 @@
     conda deactivate
     ~~~
 - Edit the generated file and remove the line that says: `-e git+https://github.com/neuropoly/spinalcordtoolbox.git@...`
+  - Important: Manually-copy the platform-dependent lines (related to Pytorch), to avoid [this issue](https://github.com/neuropoly/spinalcordtoolbox/issues/2745)
 - Commit the updated `requirements-freeze.txt`
 - Edit version.txt (example: 3.0.1), then commit
 - push to origin/release
