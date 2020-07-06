@@ -24,14 +24,16 @@ yes | apt install git curl bzip2 libglib2.0-0 gcc
 # Note: libglib2.0-0 is required by PyQt
 ```
 
-**For CentOS6:**
+**For CentOS7:**
 ```bash
 # in the Terminal
-docker pull centos:centos6
-docker run -it centos:latest
+docker pull centos:centos7
+docker run -it centos:centos7
 # in docker container
-yum -y update
-yum -y install git bzip2 gcc wget which mesa-libGL unzip libXrender libxkbcommon-x11
+yum install -y which gcc git curl
+# save the state of the container. Open a new Terminal and run:
+docker ps -a  # list all containers
+docker commit <CONTAINER_ID> <YOUR_NAME>/centos:centos7
 ```
 
 ## Install SCT
