@@ -20,8 +20,8 @@ Formatting of logger is taken care of by [sct_utils.init_sct()](https://github.c
 ````python
 if __name__ == '__main__':
     arguments = get_parser().parse_args()
-    sct.init_sct(log_level=2 if arguments.v else 1)
+    sct.init_sct(log_level=2 if arguments.verbose else 1)
     main(arguments)
 ````
 
-Of course, this strategy implies to declare `-v` with `action=store_true` in the parser.
+Of course, this strategy implies to declare `-verbose` with `action=store_true` in the parser.
