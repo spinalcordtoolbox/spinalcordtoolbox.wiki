@@ -11,19 +11,17 @@ sct.printv('Finished! To view results, type: XYZ, type='info')
 Here we should **not** use printing, but logging instead. A logger is defined at the beginning of each library's file and later called in the code. Example:
 ```python
 import logging
-logger = logging.getLogger(__name__)
 
 logging.info('Running segmentation')
 logging.debug('Centerline fitting error is: {}'.format(fitting_error))
 ```
 Formatting of logger is taken care of by [sct_utils.init_sct()](https://github.com/neuropoly/spinalcordtoolbox/blob/master/scripts/sct_utils.py#L67), which is launched when calling the `__main__` of each SCT script. Example:
-```python
-if __name__ == "__main__":
-    sct.init_sct()
-    main()
-```
-In the `main()`, logging level is updated by catching the verbose parameter `-v`. Example:
-```python
-verbose = int(arguments.get('-v'))
-sct.init_sct(log_level=verbose, update=True)  # Update log level
-```
+
+````python
+if __name__ == '__main__':
+    arguments = get_parser().parse_args()
+    sct.init_sct(log_level=2 if arguments.v else 1)
+    main(arguments)
+````
+
+Of course, this strategy implies to declare `-v` with `action=store_true` in the parser.
