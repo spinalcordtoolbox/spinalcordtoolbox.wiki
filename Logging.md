@@ -28,7 +28,6 @@ parser.add_argument(
     '-v',
     action="store_true",
     help='Increase verbosity. Setting this option will enable showing DEBUG messages.',
-    required=False
 )
 ```
 
