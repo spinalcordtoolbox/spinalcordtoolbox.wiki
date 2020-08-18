@@ -19,7 +19,7 @@ logger.info("Running segmentation...")
 logger.debug(f"Centerline fitting error is: {fitting_error}")
 ```
 
-### How logging appears to users in SCT scripts
+### How logging appears to users of SCT scripts
 
 For each SCT script, the logging level is set using a single option as follows:
 
