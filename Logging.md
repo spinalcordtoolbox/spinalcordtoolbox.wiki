@@ -10,18 +10,40 @@ sct.printv('Finished! To view results, type: XYZ, type='info')
 ### Code in library's APIs (e.g. spinalcordtoolbox/resampling)
 Here we should **not** use printing, but logging instead. A logger is defined at the beginning of each library's file and later called in the code. Example:
 ```python
+# Start of module
 import logging
+logger = logging.getLogger(__name__)
 
-logging.info('Running segmentation')
-logging.debug('Centerline fitting error is: {}'.format(fitting_error))
+# Within code
+logger.info("Running segmentation...")
+logger.debug(f"Centerline fitting error is: {fitting_error}")
 ```
-Formatting of logger is taken care of by [sct_utils.init_sct()](https://github.com/neuropoly/spinalcordtoolbox/blob/master/scripts/sct_utils.py#L67), which is launched when calling the `__main__` of each SCT script. Example:
 
-````python
+### How logging appears to users in SCT scripts
+
+For each SCT script, the logging level is set using a single option as follows:
+
+```python
+parser.add_argument(
+    '-v',
+    action=store_true,
+    help='Increase verbosity. Setting this option will enable showing DEBUG messages.',
+    required=False
+)
+```
+
+This option converted into either `log_level=1` or `log_level=2` (`INFO` and `DEBUG` respectively), then passed to [`sct_utils.init_sct()`](https://github.com/neuropoly/spinalcordtoolbox/blob/bf3de687c20ac86717de3584296af1931e247784/scripts/sct_utils.py#L70-L72) when calling the `__main__` of each SCT script:
+
+```python
 if __name__ == '__main__':
     arguments = get_parser().parse_args()
     sct.init_sct(log_level=2 if arguments.verbose else 1)
     main(arguments)
-````
+```
 
-Of course, this strategy implies to declare `-verbose` with `action=store_true` in the parser.
+This means that only two of the [available logging levels](https://docs.python.org/3/library/logging.html#logging-levels) are exposed to users. These two logging levels correspond to the following message verbosities:
+
+| Log level |                  Messages shown                 |
+|:---------:|:-----------------------------------------------:|
+| `INFO`    | `CRITICAL`, `ERROR`, `WARNING`, `INFO`          |
+| `DEBUG`   | `CRITICAL`, `ERROR`, `WARNING`, `INFO`, `DEBUG` |
