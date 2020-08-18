@@ -36,7 +36,7 @@ This option converted into either `log_level=1` or `log_level=2` (`INFO` and `DE
 ```python
 if __name__ == '__main__':
     arguments = get_parser().parse_args()
-    sct.init_sct(log_level=2 if arguments.verbose else 1)
+    sct.init_sct(log_level=2 if arguments.v else 1)
     main(arguments)
 ```
 
