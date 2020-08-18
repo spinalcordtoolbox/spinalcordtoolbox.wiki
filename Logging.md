@@ -26,7 +26,7 @@ For each SCT script, the logging level is set using a single option as follows:
 ```python
 parser.add_argument(
     '-v',
-    action=store_true,
+    action="store_true",
     help='Increase verbosity. Setting this option will enable showing DEBUG messages.',
     required=False
 )
