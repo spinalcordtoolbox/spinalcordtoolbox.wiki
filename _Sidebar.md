@@ -1,3 +1,5 @@
+![SpinalCordToolbox](https://github.com/neuropoly/spinalcordtoolbox/blob/master/documentation/imgs/logo_sct.png)
+
   * [General](./General)
     * [Contribution guidelines](./General_Contribution-guidelines)
     * [Documentation](./General_Documentation)
