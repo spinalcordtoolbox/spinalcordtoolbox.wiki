@@ -1,0 +1,29 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [
+      "Commenting-2.md",
+      "Compile-binaries-2.md",
+      "Contributions-and-acknowledgement.md",
+      "Data-organization.md",
+      "Home.md",
+      "How-to-use-GUI-with-Docker.md",
+      "Label-definition.md",
+      "Neuropoly's-spinalcordtoolbox.git-repository-guidelines.md"
+    ],
+    "order": [
+      "General.md",
+      "Programming.md",
+      "Programming_Code-style.md"
+    ]
+  },
+  "separator": "_",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
