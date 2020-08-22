@@ -1,0 +1,147 @@
+# Unit tests
+
+To run unit testing in local SCT installation:
+```bash
+cd XXX  # move to a temp directory where a bunch of crap will be created locally
+source ${SCT_DIR}/python/etc/profile.d/conda.sh
+conda activate venv_sct
+pytest $SCT_DIR
+```
+# Docker
+
+To test SCT on a specific OS, Docker container can be used. First, [install Docker](https://docs.docker.com/install/). Then, follow instructions below for creating OS-specific SCT installation and testing. 
+
+## Run Docker image
+
+**For Ubuntu:**
+```bash
+# in the Terminal
+docker pull ubuntu:16.04
+docker run -it ubuntu
+# in docker container
+apt-get update
+yes | apt install git curl bzip2 libglib2.0-0 gcc
+# Note: libglib2.0-0 is required by PyQt
+```
+
+**For CentOS7:**
+```bash
+# in the Terminal
+docker pull centos:centos7
+docker run -it centos:centos7
+# in docker container
+yum install -y which gcc git curl
+# save the state of the container. Open a new Terminal and run:
+docker ps -a  # list all containers
+docker commit <CONTAINER_ID> <YOUR_NAME>/centos:centos7
+```
+
+## Install SCT
+After having installed your favorite OS, run SCT installer and test it:
+```bash
+git clone https://github.com/neuropoly/spinalcordtoolbox.git sct
+cd sct
+yes | ./install_sct
+export PATH="/sct/bin:${PATH}"
+sct_testing
+```
+
+## Run Docker with GUI
+
+In order to run scripts with GUI you need to allow X11 redirection. First, save your Docker image:
+
+1. Open another Terminal
+2. List current docker images
+```bash
+docker ps -a
+```
+3. Save container as new image
+```bash
+docker commit <CONTAINER_ID> <YOUR_NAME>/<DISTROS>:<VERSION>
+```
+
+Then, create an X11 server for handling display:
+
+1. Install XQuartz X11 server.
+2. Check ‘Allow connections from network clientsoption inXQuartz` settings.
+3. Quit and restart XQuartz.
+4. In XQuartz window xhost + 127.0.0.1
+5. In your other Terminal window, run:
+    - On OSX: `docker run -e DISPLAY=host.docker.internal:0 -it <CONTAINER_ID>`
+    - On Linux: `docker run -ti --rm -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix <CONTAINER_ID>`
+
+## Docker commands
+
+[Here](https://www.neuro.polymtl.ca/tips_and_tricks/docker#modify_a_docker_image) is a list of useful Docker commands.
+
+# Change Shell
+
+To change the default shell for testing purpose, use the following command (example below to change for tcsh):
+~~~
+chsh -s /bin/tcsh
+~~~
+
+# Make your SCT function testing-compatible
+The function that runs the test is called `sct_testing`. It calls a test script called `test_myfunction`. For example, the test for `sct_propseg` is called `test_sct_propseg.py`. All test functions are located under `$SCT_DIR/testing`.
+A test function has at least:
+- `init()` --> defines default arguments
+- `test_integrity()` --> for integrity testing.
+If integrity testing requires an external ground-truth file, this file needs to be specified as an input argument of the function, with the flag `-igt`. Example: `sct_propseg -i t2.nii.gz -c t2 -igt t2_seg_manual.nii.gz`.
+Also see examples of testing functions with and without integrity testing:
+- `test_sct_apply_transfo`: https://github.com/neuropoly/spinalcordtoolbox/blob/jca_issue1452/testing/test_sct_apply_transfo.py
+- `test_sct_propseg`: https://github.com/neuropoly/spinalcordtoolbox/blob/jca_issue1452/testing/test_sct_propseg.py
+  - `sct_propseg` (-igt flag): https://github.com/neuropoly/spinalcordtoolbox/blob/jca_issue1452/scripts/sct_propseg.py#L317
+- `sct_test_detect_pmj`: https://github.com/neuropoly/spinalcordtoolbox/blob/jca_issue1452/testing/test_sct_detect_pmj.py
+ 
+# Computers
+
+  - **pass**: OSX Mountain Lion, user installation: sct/sct33
+  - **monk**: OSX Mountain Lion, user installation: sct/sct33
+  - **ferguson**: Debian, user installation: sct/sct333; dev installation: neuropoly/___
+  - **bireli**: Ubuntu, dev installation: neuropoly/___
+  - **joplin**: 64-core
+  - **rosenberg**: 40-core, CentOS, dev installation: neuropoly/___
+  - **stark**: Supercomputer at UNF (64 cores). Note: sct_testing/large is installed on STARK computer under julien/data/sct_testing/large. To update it using rsync, use the script: ```@django/Users/jcohen/maintenance/update_testing_large_on_stark.sh```
+  - **cedar**: Supercomputer from Compute Canada. 
+    - for details on how to launch a job, see (internal): https://www.neuro.polymtl.ca/internal_resources/list_of_computers/clusters#cedar_cc
+    - sct_testing/large is installed under `/home/jcohen/data`. In order to sync it with NeuroPoly's sct_testing, use the following maintenance script:
+```@django/Users/jcohen/maintenance/cedar_sync_testing_large.sh ```
+
+## Email alert
+
+Add this to the command (example below with polymtl smtp):
+~~~
+-email email_to="XXX",email_from="XXX@polymtl.ca",login="XXX",passwd="XXX",smtp_host="smtp.polymtl.ca"
+~~~
+
+# Data 
+
+## sct_testing_data
+Light testing data to use for Travis, users and developers.
+To download:
+~~~~
+sct_download_data -d sct_testing_data
+~~~~
+
+## duke:sct_testing/large
+Large database of data from different sites, vendors, pathologies, quality. BIDS-compatible. Data related to an SCT issue are named: `sub-issueXXXX` (with XXXX being the issue number). Data from SCT users (isolated cases) are named: `sub-userXXXX` (with XXXX being incremented). Do not forget to add the entry to the .tsv file, with the information from the site.
+
+To get the data, connect with your polygrames account (using AFP) to connect to the large dataset for exhaustive testing. 
+
+## File naming convention:
+see sct_testing/large/README.txt
+
+## Generate ground-truth data
+
+Use this script to go faster: `132.207.65.40/Public_JCA/sct_testing/sct_testing/batch_generate_ground_truth_data.sh`
+
+### status for testing
+
+used in sct_testing:
+~~~
+status=0 --> pass
+status=200 --> input file not found
+status=201 --> ground truth file not found
+status=1,256,512,... --> crash
+status=99 --> integrity fail
+~~~
