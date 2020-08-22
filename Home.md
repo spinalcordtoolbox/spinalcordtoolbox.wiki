@@ -14,7 +14,7 @@ This knowledge base contains information, for use by users and developers alike,
 
 ## Programming rules
 
-* [Commenting code](./Programming:-Commenting-1)
+* [Commenting code](./Programming:-Commenting)
 * [Code style and PEP8 convention](./Programming:-Code-style)
 * [Exceptions](./Programming:-Exceptions)
 * [File names](./Programming:-File-names)
@@ -29,7 +29,7 @@ This knowledge base contains information, for use by users and developers alike,
 
 * [Activate SCT's Python environment](./Misc:-SCT-Python)
 * [Installing a development environment](./Misc:-Installation-dev)
-* [Compile binaries](./Misc:-Compile-binaries-1)
+* [Compile binaries](./Misc:-Compile-binaries)
 * [Package data & binaries](./Misc:-Package-data-and-binaries)
 * [FSLeyes plugin](./Misc:-FSLEyes-plugin)
 * [The dev/ folder](./Misc:-Dev-folder)
