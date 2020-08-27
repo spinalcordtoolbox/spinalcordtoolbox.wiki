@@ -21,7 +21,6 @@
     * [Compute Canada](./Misc%3A-Compute-Canada)
     * [Dev folder](./Misc%3A-Dev-folder)
     * [FSLEyes plugin](./Misc%3A-FSLEyes-plugin)
-    * [Installation dev](./Misc%3A-Installation-dev)
     * [Package data and binaries](./Misc%3A-Package-data-and-binaries)
     * [Project management](./Misc%3A-Project-management)
     * [SCT Python](./Misc%3A-SCT-Python)
