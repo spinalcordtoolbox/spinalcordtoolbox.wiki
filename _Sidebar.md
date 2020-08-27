@@ -1,7 +1,6 @@
 ![SpinalCordToolbox](https://github.com/neuropoly/spinalcordtoolbox/blob/master/documentation/imgs/logo_sct.png)
 
   * [Contributing](./Contributing)
-    * [Contributing guide](https://www.neuro.polymtl.ca/open_source/contributing)
     * [Installing SCT for development](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing:-Installing-SCT-for-development)
     * [Acknowledgements](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing:-Acknowledgements)
   * [Programming](./Programming)
