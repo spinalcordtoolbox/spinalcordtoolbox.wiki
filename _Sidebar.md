@@ -1,7 +1,12 @@
 ![SpinalCordToolbox](https://github.com/neuropoly/spinalcordtoolbox/blob/master/documentation/imgs/logo_sct.png)
 
+  * [Contributing](./Contributing)
+    * [Creating a bug report or feature request](
+    * [Installing SCT for development](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing:-Installing-SCT-for-development)
+    * [Git workflow](https://www.neuro.polymtl.ca/open_source/contributing/git_workflow)
+    * [Checklist for pull requests](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing:-Pull-request-checklist)
+    * [Tips for reviewing pull requests](https://www.neuro.polymtl.ca/open_source/contributing/code_reviews)
   * [General](./General)
-    * [Contribution guidelines](./General%3A-Contribution-guidelines)
     * [Documentation](./General%3A-Documentation)
     * [Sourceforge](./General%3A-Sourceforge)
     * [Testing](./General%3A-Testing)
