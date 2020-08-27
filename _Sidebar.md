@@ -6,6 +6,7 @@
     * [Git workflow](https://www.neuro.polymtl.ca/open_source/contributing/git_workflow)
     * [Checklist for pull requests](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing:-Pull-request-checklist)
     * [Tips for reviewing pull requests](https://www.neuro.polymtl.ca/open_source/contributing/code_reviews)
+    * [Acknowledgements](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing:-Acknowledgements)
   * [General](./General)
     * [Documentation](./General%3A-Documentation)
     * [Sourceforge](./General%3A-Sourceforge)
