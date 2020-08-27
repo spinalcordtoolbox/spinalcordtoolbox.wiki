@@ -4,7 +4,7 @@
     * [Creating a bug report or feature request](https://www.neuro.polymtl.ca/open_source/contributing/github_issues)
     * [Installing SCT for development](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing:-Installing-SCT-for-development)
     * [Git workflow](https://www.neuro.polymtl.ca/open_source/contributing/git_workflow)
-    * [Checklist for pull requests](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing:-Pull-request-checklist)
+    * [Checklist for pull requests](https://www.neuro.polymtl.ca/open_source/contributing/pull_request_checklist)
     * [Tips for reviewing pull requests](https://www.neuro.polymtl.ca/open_source/contributing/code_reviews)
     * [Acknowledgements](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing:-Acknowledgements)
   * [Programming](./Programming)
