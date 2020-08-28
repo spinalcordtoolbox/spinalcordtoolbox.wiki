@@ -32,3 +32,11 @@ Once the pull request is merged and the issue is closed, the card labels can be 
 # Impact
 
 The command name label are to point out which commands are impacted by the issue and pull request. You can add multiple commands if the change impacts a common dependency. 
+
+## Pull request requirements
+
+You **must** add labels to PRs, as these are used to automatically generate Changelog:
+
+  * **Category:** Choose **one** label that describes the [category](https://github.com/neuropoly/spinalcordtoolbox/wiki/Label-definition#category) (white font over purple background).
+  * **SCT Function:** Choose one or multiple labels corresponding to the SCT functions that are mainly affected by the PR (black font over light purple background).
+  * **Cross-compatibility:** If your PR breaks cross-compatibility with a previous stable release of SCT, you should add the label ''compatibility''.
