@@ -1,4 +1,13 @@
-# category
+# Label requirements
+
+You **must** add labels to PRs and issues, as these are used to automatically generate Changelog:
+
+  * **Category:** Choose **one** label that describes the [category](https://github.com/neuropoly/spinalcordtoolbox/wiki/Label-definition#category) (white font over purple background).
+  * **SCT Function:** Choose one or multiple labels corresponding to the SCT functions that are mainly affected by the PR (black font over light purple background).
+  * **Cross-compatibility:** If your PR breaks cross-compatibility with a previous stable release of SCT, you should add the label ''compatibility''.
+
+
+### Category
 
 Most issues and pull requests fall into the following categories. 
 
@@ -9,7 +18,7 @@ Most issues and pull requests fall into the following categories.
 * `testing` if the change is test related to SCT.
 * `installation` if the change alters the installation of SCT.
 
-# Change impact
+### Change impact
 
 The label points out the level of change the user will encounter after the change is integrated into the release. In most cases, the label is assigned on the pull request. 
 
@@ -17,7 +26,7 @@ The label points out the level of change the user will encounter after the chang
 * `fix:minor` the change either changes the API or the output of SCT. `feature` and `enhancement` are most probable.
 * `fix:major`  the change is large enough that is no longer possible to guarantee backwards compatibility.
 
-# The workflow phase
+### The workflow phase
 
 In the spirit of the [Kanban board](https://en.wikipedia.org/wiki/Kanban_board) the label represent what state the issue is in.
 
@@ -29,14 +38,7 @@ In the spirit of the [Kanban board](https://en.wikipedia.org/wiki/Kanban_board) 
 
 Once the pull request is merged and the issue is closed, the card labels can be removed. For open issues with no card labels, they are placed under `card:BACKLOG` by default.
 
-# Impact
+### Impact
 
 The command name label are to point out which commands are impacted by the issue and pull request. You can add multiple commands if the change impacts a common dependency. 
 
-## Pull request requirements
-
-You **must** add labels to PRs, as these are used to automatically generate Changelog:
-
-  * **Category:** Choose **one** label that describes the [category](https://github.com/neuropoly/spinalcordtoolbox/wiki/Label-definition#category) (white font over purple background).
-  * **SCT Function:** Choose one or multiple labels corresponding to the SCT functions that are mainly affected by the PR (black font over light purple background).
-  * **Cross-compatibility:** If your PR breaks cross-compatibility with a previous stable release of SCT, you should add the label ''compatibility''.
