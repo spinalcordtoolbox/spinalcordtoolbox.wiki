@@ -1,5 +1,3 @@
-# Label requirements
-
 You **must** add labels to PRs and issues, as these are used to automatically generate Changelog:
 
   * **Category:** Choose **one** label that describes the [category](https://github.com/neuropoly/spinalcordtoolbox/wiki/Label-definition#category) (white font over purple background).
