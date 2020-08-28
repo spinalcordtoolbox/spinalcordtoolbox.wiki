@@ -24,8 +24,8 @@
     * [Package data and binaries](./Misc%3A-Package-data-and-binaries)
     * [Project management](./Misc%3A-Project-management)
     * [SCT Python](./Misc%3A-SCT-Python)
-    * [Testing](./General%3A-Testing)
-    * [Versioning](./General%3A-Versioning)
+    * [Testing](./Misc%3A-Testing)
+    * [Versioning](./Misc%3A-Versioning)
     * [Sentry](./Misc%3A-Sentry)
 
 
