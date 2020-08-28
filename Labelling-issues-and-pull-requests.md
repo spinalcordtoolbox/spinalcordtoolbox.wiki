@@ -1,8 +1,9 @@
-You **must** add labels to PRs and issues, as these are used to automatically generate Changelog:
+You **must** add labels to PRs and issues, as these are used to automatically generate the Changelog:
 
   * **Category:** Choose **one** label that describes the [category](https://github.com/neuropoly/spinalcordtoolbox/wiki/Label-definition#category) (white font over purple background).
   * **SCT Function:** Choose one or multiple labels corresponding to the SCT functions that are mainly affected by the PR (black font over light purple background).
   * **Cross-compatibility:** If your PR breaks cross-compatibility with a previous stable release of SCT, you should add the label ''compatibility''.
+  * **Milestones:** This is a special label that groups issues and PRs by release. SCT should always have an open milestone that corresponds to the next upcoming release.
 
 
 ### Category
