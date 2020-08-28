@@ -2,6 +2,7 @@
 
   * [Contributing](./Contributing)
     * [Installing SCT for development](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing:-Installing-SCT-for-development)
+    * [Issue and pull request labels](https://github.com/neuropoly/spinalcordtoolbox/wiki/Issue-and-pull-request-labels)
     * [Acknowledgements](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing:-Acknowledgements)
   * [Programming](./Programming)
     * [Code style](./Programming%3A-Code-style)
