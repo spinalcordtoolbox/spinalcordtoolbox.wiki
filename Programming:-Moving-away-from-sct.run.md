@@ -65,6 +65,6 @@ This is better than the subprocess call, but is not ideal.
 
 Avoid this and instead import the functionality the proper way:
 
-- If a script script provides a useful core functionality, this means it should be moved to the API so that it can be used by other consumers.
+- If a script provides a useful core functionality, this means it should be moved to the API so that it can be used by other consumers.
 
-- I a script provieds a useful high-level functionality not relevant to the API, import that functionality instead of calling `script.main()`
+- I a script provides a useful high-level functionality not relevant to the API, import that specific functionality instead of calling `script.main()`.
