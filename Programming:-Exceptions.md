@@ -25,20 +25,26 @@ except ZeroDivisionError:
    raise ValueError("You cannot divide by zero!")
 ```
 
-And for a general exception:
+Avoid the following pattern:
 ```python
 try:
    something_right
 except Exception as e:
    raise Exception("Some exception occurred: {}".format(e))
 ```
+This adds not value, instead let the exception occur and propagate.
 
 In some cases, you don't need to raise the exception. Only mention it:
 ```python
 try:
    something_right
 except Exception as e:
-   logger.warning("Some exception occurred: {}".format(e))
+   logger.warning("Some exception occurred: {} but we are ignoring it".format(e))
+   pass
 ```
+
+General guidelines:
+- Try to be as specific as possible when handling exceptions (avoid catch-alls if possible)
+- Be explicit when silencing an exception
 
 More info at: https://docs.python.org/3/tutorial/errors.html
