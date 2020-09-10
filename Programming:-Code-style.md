@@ -42,7 +42,7 @@ finally:
     pass
 ````
 
-## CLI convention
+## CLI conventions
 
 Below is a commented example script (called via CLI), which you can use as a reference for code convention in SCT.
 
