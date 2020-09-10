@@ -42,6 +42,8 @@ finally:
     pass
 ````
 
+## CLI convention
+
 Below is a commented example script (called via CLI), which you can use as a reference for code convention in SCT.
 
 Comments related to code convention start with double sharp: `##`
