@@ -1,8 +1,6 @@
 Contributing to SCT
 ===================
 
-> **Note:** A WIP [DokuWiki Contributing Guide](https://www.neuro.polymtl.ca/open_source/contributing) has been created which could potentially replace each of NeuroPoly's project-specific "Contributing" pages. If you have feedback on this idea, please visit the corresponding [issue discussion](https://github.com/neuropoly/spinalcordtoolbox/issues/2856#issuecomment-682288519). Otherwise, please continue to refer to this page.
-
 Introduction
 ------------
 
