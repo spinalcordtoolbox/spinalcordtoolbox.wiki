@@ -52,8 +52,8 @@ ext_data         string     nii.gz
 fname_data       string     path+file+ext. E.g.: /users/john/data/my_file.nii.gz
 ftmp_data        string     temporary file name with extension that is updated within the code. E.g.: data.nii --> data_crop.nii --> data_crop_sub.nii
 im               object     msct_image.Image() object
-nii              object     nibabel image object
-data             array      numpy array containing data
+nii[_x]          object     nibabel image object, containing data x. Eg: nii_phase, nii_segmentation, etc.
+data[_x]         array      numpy array containing data x.
 remove_tmp_file  int        defined by flag -r
 ~~~
 
