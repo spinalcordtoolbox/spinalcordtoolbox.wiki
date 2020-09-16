@@ -1,0 +1,1 @@
+Editing the Wiki? If you're adding a new page or changing a title, be sure it fits the existing [Wiki Structure](https://github.com/neuropoly/spinalcordtoolbox/wiki/Wiki-Structure).
