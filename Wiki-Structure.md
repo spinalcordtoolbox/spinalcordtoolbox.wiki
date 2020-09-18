@@ -11,7 +11,7 @@ There are currently 3 categories in use for this wiki:
  * `Programming`: Code style conventions and design decisions for different components of SCT.
  * `Misc`: Anything that doesn't fit into the above two categories.
 
-Because these categories are quite broad with many subpages (especially Misc), it is possible that this Wiki could be structured differently. If you have ideas for a different structure for the Wiki, please message @joshuacwnewton and/or discuss with other SCT developers.
+Because these categories are quite broad with many subpages (especially Misc), it is possible that this Wiki could be structured differently. If you have ideas for a different structure for the Wiki, please discuss with other SCT developers.
 
 ### Configuring `github-wiki-sidebar`
 
