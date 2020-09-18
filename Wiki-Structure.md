@@ -30,9 +30,9 @@ The tool used by the GitHub Actions workflow has an `options.json` config file. 
       "Wiki-Structure.md"
     ],
     "order": [
-      "General.md",
+      "Contributing.md",
       "Programming.md",
-      "Programming_Code-style.md"
+      "Misc.md"
     ]
   },
   "separator": ":-",
