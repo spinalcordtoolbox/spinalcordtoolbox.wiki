@@ -24,11 +24,14 @@ logger.debug(f"Centerline fitting error is: {fitting_error}")
 For each SCT script, the logging level is set using a single option as follows:
 
 ```python
-parser.add_argument(
-    '-v',
-    action="store_true",
-    help='Increase verbosity. Setting this option will enable showing DEBUG messages.',
-)
+    parser.add_argument(
+        '-v',
+        metavar=Metavar.int,
+        type=int,
+        choices=(0, 1),
+        default=1,
+        help="Enable verbose output. 0 = off, 1 = on.",
+    )
 ```
 
 This option converted into either `log_level=1` or `log_level=2` (`INFO` and `DEBUG` respectively), then passed to [`sct_utils.init_sct()`](https://github.com/neuropoly/spinalcordtoolbox/blob/bf3de687c20ac86717de3584296af1931e247784/scripts/sct_utils.py#L70-L72) when calling the `__main__` of each SCT script:
