@@ -43,4 +43,4 @@ The tool used by the GitHub Actions workflow has an `options.json` config file. 
 }
 ```
 
-The documentation for this file is limited, but you may refer to the [Examples page](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Examples) that `github-wiki-sidebar` provides for more help on how to configure it.
+The documentation provided by `github-wiki-sidebar` for this file is limited, but you may refer to the [Examples page](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Examples) for more help on how to configure it.
