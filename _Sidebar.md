@@ -17,7 +17,6 @@
     * [Single or double quotes](./Programming%3A-Single-or-double-quotes)
     * [Useful file tools in Python](./Programming%3A-Useful-file-tools-in-Python)
     * [Variables](./Programming%3A-Variables)
-  * [General](./General)
   * [Misc](./Misc)
     * [Compile binaries](./Misc%3A-Compile-binaries)
     * [Compute Canada](./Misc%3A-Compute-Canada)
