@@ -26,14 +26,8 @@ The tool used by the GitHub Actions workflow has an `options.json` config file. 
   },
   "rules": {
     "exclude": [
-      "Commenting-2.md",
-      "Compile-binaries-2.md",
-      "Contributions-and-acknowledgement.md",
-      "Data-organization.md",
       "Home.md",
-      "How-to-use-GUI-with-Docker.md",
-      "Label-definition.md",
-      "Neuropoly's-spinalcordtoolbox.git-repository-guidelines.md"
+      "Wiki-Structure.md"
     ],
     "order": [
       "General.md",
