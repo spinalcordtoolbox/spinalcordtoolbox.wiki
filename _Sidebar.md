@@ -23,7 +23,7 @@
     * [Compile binaries](./Misc%3A-Compile-binaries)
     * [Compute Canada](./Misc%3A-Compute-Canada)
     * [Creating video tutorials](./Misc%3A-Creating-video-tutorials)
-    * [Data organization](./Misc%3A-Data-organization)
+    * [Datasets](./Misc%3A-Datasets)
     * [Dev folder](./Misc%3A-Dev-folder)
     * [Docker (Installing SCT, using GUI)](./Misc%3A-Docker-(Installing-SCT,-using-GUI))
     * [FSLEyes plugin](./Misc%3A-FSLEyes-plugin)
