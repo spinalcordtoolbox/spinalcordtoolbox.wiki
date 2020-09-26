@@ -27,12 +27,12 @@
     * [Dev folder](./Misc%3A-Dev-folder)
     * [Docker (Installing SCT, using GUI)](./Misc%3A-Docker-(Installing-SCT,-using-GUI))
     * [FSLEyes plugin](./Misc%3A-FSLEyes-plugin)
+    * [Lab computers](./Misc%3A-Lab-computers)
     * [Package data and binaries](./Misc%3A-Package-data-and-binaries)
     * [Project management](./Misc%3A-Project-management)
     * [SCT Python](./Misc%3A-SCT-Python)
     * [Sentry](./Misc%3A-Sentry)
     * [Sourceforge](./Misc%3A-Sourceforge)
-    * [Testing](./Misc%3A-Testing)
     * [Versioning](./Misc%3A-Versioning)
   * [PR checklist](./PR-checklist)
 
