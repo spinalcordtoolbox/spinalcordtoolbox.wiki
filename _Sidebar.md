@@ -7,6 +7,7 @@
     * [Testing your contribution](./Contributing%3A-Testing-your-contribution)
   * [Programming](./Programming)
     * [API code vs application code](./Programming%3A-API-code-vs-application-code)
+    * [Adding new tests](./Programming%3A-Adding-new-tests)
     * [Argparse in CLI scripts](./Programming%3A-Argparse-in-CLI-scripts)
     * [Code style](./Programming%3A-Code-style)
     * [Commenting](./Programming%3A-Commenting)
