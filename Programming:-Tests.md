@@ -11,7 +11,7 @@ SCT has two main types of tests:
 
 ### General recommendations
 
-* Ensure your tests clean up after themselves, so that no new files are left behind. Ideally, the test data directory (`sct_testing_data/`) should be left in the same state it was prior to the test.
+* Ensure your tests clean up after themselves, so that no new files are left behind. Ideally, the test data directory (`sct_testing_data/`) should be left in the same state it was in prior to the test.
 
 ### Unit tests
 
