@@ -1,7 +1,6 @@
 ![SpinalCordToolbox](https://github.com/neuropoly/spinalcordtoolbox/blob/master/documentation/imgs/logo_sct.png)
 
   * [Contributing](./Contributing)
-    * [Acknowledgements](./Contributing%3A-Acknowledgements)
     * [Installing SCT for development](./Contributing%3A-Installing-SCT-for-development)
     * [Labelling issues and pull requests](./Contributing%3A-Labelling-issues-and-pull-requests)
     * [Testing your contribution](./Contributing%3A-Testing-your-contribution)
@@ -20,6 +19,7 @@
     * [Useful file tools in Python](./Programming%3A-Useful-file-tools-in-Python)
     * [Variables](./Programming%3A-Variables)
   * [Misc](./Misc)
+    * [Acknowledgements](./Misc%3A-Acknowledgements)
     * [Compile binaries](./Misc%3A-Compile-binaries)
     * [Compute Canada](./Misc%3A-Compute-Canada)
     * [Creating video tutorials](./Misc%3A-Creating-video-tutorials)
