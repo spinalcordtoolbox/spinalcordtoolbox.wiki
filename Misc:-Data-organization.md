@@ -1,4 +1,5 @@
 Please respect the following path/file naming:
+
 ```
 - subject_x/
     - t1/
@@ -13,5 +14,6 @@ Please respect the following path/file naming:
         - mt0.nii.gz
         - mt1.nii.gz
         - mtr.nii.gz
+```
 
 An example batch to process multi-parametric data can be found [here](https://github.com/neuropoly/spinalcordtoolbox/blob/master/batch_processing.sh)
