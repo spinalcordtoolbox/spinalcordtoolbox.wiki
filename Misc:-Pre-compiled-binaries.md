@@ -1,6 +1,4 @@
-> **Note:** Two pages about compiling binaries existed in the Wiki when a cleanup was performed. For now, the content for both pages is listed here, but please edit this page to keep the most relevant information.
-
-### 1/2
+# Overview
 
 SCT depends on pre-compiled binaries which the installer puts under `${SCT_DIR}/bin/`. This page explains where these binaries come from and how they are compiled.
 
@@ -27,10 +25,7 @@ This binary was compiled using the source code available under `dev/isct_dice_co
 
 These binaries were compiled by a collaborator (M. Sdika) and are available at https://www.creatis.insa-lyon.fr/site7/en/ctrDetect. The source code is currently not available, but will be at some point. If we need to re-compile the source, we can contact M. Sdika. 
 
-### 2/2
-
-SCT uses some non-python code whose compiled executables are downloaded and installed when SCT has been installed with the installer.
-This page documents how these binaries are prepared for distribution.
+# Steps to recompile
 
 #### Preparation of released binaries
 
