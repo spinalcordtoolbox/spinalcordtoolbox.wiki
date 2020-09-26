@@ -9,6 +9,10 @@ SCT has two main types of tests:
 
 # Writing SCT tests
 
+### General recommendations
+
+* Ensure your tests clean up after themselves, so that no new files are left behind. Ideally, the test data directory (`sct_testing_data/`) should be left in the same state it was prior to the test.
+
 ### Unit tests
 
 TODO: Write guide for `pytest` tests.
