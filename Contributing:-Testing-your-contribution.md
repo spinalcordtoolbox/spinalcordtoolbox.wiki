@@ -7,7 +7,6 @@ SCT has two main types of tests:
 
 > **Note**: There is ongoing discussion to use `pytest` for SCT's functional tests instead of `sct_testing`. Please refer to Issue [#2893](https://github.com/neuropoly/spinalcordtoolbox/issues/2893) for more information.
 
-
 # Running SCT tests
 
 ### Unit tests
@@ -23,6 +22,12 @@ pytest $SCT_DIR
 ### Functional tests
 
 TODO: Write guide for running functional tests.
+
+### batch_processing.sh
+
+SCT also provides a shell script called `batch_processing.sh` to demonstrate typical usage of many scripts. `batch_processing.sh` is used in SCT's interactive workshop demos, as well. 
+
+While not a proper test, it can sometimes catch errors that existing tests miss, so it can be worthwhile to run this script when submitting a larger contribution.
 
 ### Changing your shell
 
