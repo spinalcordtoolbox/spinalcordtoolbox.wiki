@@ -4,6 +4,7 @@
     * [Acknowledgements](./Contributing%3A-Acknowledgements)
     * [Installing SCT for development](./Contributing%3A-Installing-SCT-for-development)
     * [Labelling issues and pull requests](./Contributing%3A-Labelling-issues-and-pull-requests)
+    * [Testing your contribution](./Contributing%3A-Testing-your-contribution)
   * [Programming](./Programming)
     * [API code vs application code](./Programming%3A-API-code-vs-application-code)
     * [Argparse in CLI scripts](./Programming%3A-Argparse-in-CLI-scripts)
