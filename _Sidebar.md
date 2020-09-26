@@ -30,7 +30,6 @@
     * [Lab computers](./Misc%3A-Lab-computers)
     * [Package data and binaries](./Misc%3A-Package-data-and-binaries)
     * [Project management](./Misc%3A-Project-management)
-    * [SCT Python](./Misc%3A-SCT-Python)
     * [Sentry](./Misc%3A-Sentry)
     * [Sourceforge](./Misc%3A-Sourceforge)
     * [Versioning](./Misc%3A-Versioning)
