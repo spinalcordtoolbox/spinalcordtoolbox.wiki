@@ -1,9 +1,13 @@
+# Mandatory labels
+
 The following labels are **mandatory** for PRs and issues, as they are used to automatically generate the Changelog:
 
   * [ ] **Category:** Choose **one** label that describes the category of issue. [_(Filter: `category`)_](https://github.com/neuropoly/spinalcordtoolbox/labels?q=category%3A)
   * [ ] **Context:** Choose one or multiple labels corresponding to the area of SCT's API or CLI affected by the changes. [_(Filter: `context`)_](https://github.com/neuropoly/spinalcordtoolbox/labels?q=context%3A)
  * [ ] **Priority:** Choose **one** of the three labels describing the urgency of the issue. [_(Filter: `priority`)_](https://github.com/neuropoly/spinalcordtoolbox/labels?q=priority%3A)
   * [ ] **Version milestones:** Groups issues and PRs by release. SCT should always have an [open milestone](https://github.com/neuropoly/spinalcordtoolbox/milestones) that corresponds to the next upcoming release. See [Versioning](https://github.com/neuropoly/spinalcordtoolbox/wiki/Misc:-Versioning) for more information.
+
+# Optional (but strongly recommended) labels
 
 The following labels are **strongly recommended** whenever appropriate, as they help with triaging and project management:
  * [ ] **Compatibility**: If your PR breaks cross-compatibility with a previous stable release of SCT, you should add the label ''compatibility''. Changes with this label necessitate a new major release, so please [plan accordingly](https://semver.org/#if-even-the-tiniest-backwards-incompatible-changes-to-the-public-api-require-a-major-version-bump-wont-i-end-up-at-version-4200-very-rapidly).
