@@ -1,27 +1,12 @@
-# Introduction
-
-SCT has two main types of test suites: 
-
-* **Unit tests:** Located in `unit_testing/`. Tests are run using `pytest`. Tests focus on individual modules/functions in isolation.
-* **Functional tests:** Located in `testing/`. Tests are run using `sct_testing`. Tests focus on testing processing pipelines. This is done by running CLI scripts, which chain image processing steps together.
-
-> **Note**: There is ongoing discussion to use `pytest` for SCT's functional tests instead of `sct_testing`. Please refer to Issue [#2893](https://github.com/neuropoly/spinalcordtoolbox/issues/2893) for more information.
-
 # Running SCT tests
 
-### Unit tests
+Unit tests and functional tests are run using `pytest`. You can simply activate the sct `venv` and run pytest`.
 
-To run unit testing in local SCT installation:
-```bash
-cd XXX  # move to a temp directory where a bunch of crap will be created locally
-source ${SCT_DIR}/python/etc/profile.d/conda.sh
+``` bash
+source python/etc/profile.d/conda.sh
 conda activate venv_sct
-pytest $SCT_DIR
+pytest
 ```
-
-### Functional tests
-
-TODO: Write guide for running functional tests.
 
 ### batch_processing.sh
 
