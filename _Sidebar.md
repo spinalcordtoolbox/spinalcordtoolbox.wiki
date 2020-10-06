@@ -21,6 +21,7 @@
   * [Misc](./Misc)
     * [Acknowledgements](./Misc%3A-Acknowledgements)
     * [Compute Canada](./Misc%3A-Compute-Canada)
+    * [Creating a new release](./Misc%3A-Creating-a-new-release)
     * [Creating video tutorials](./Misc%3A-Creating-video-tutorials)
     * [Datasets](./Misc%3A-Datasets)
     * [Dev folder](./Misc%3A-Dev-folder)
@@ -32,7 +33,6 @@
     * [Project management](./Misc%3A-Project-management)
     * [Sentry](./Misc%3A-Sentry)
     * [Sourceforge](./Misc%3A-Sourceforge)
-    * [Versioning](./Misc%3A-Versioning)
   * [PR checklist](./PR-checklist)
 
 
