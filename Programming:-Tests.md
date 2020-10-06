@@ -7,7 +7,7 @@ SCT has two main types of tests:
    - Functional tests written with the `pytest_console_scripts` library. These provide backwards compatibility with the old/deprecated tests written using the `sct_testing` method. New functional tests should **not** use this method.
    - "Native" functional tests written using `pytest`. This is the preferred way to write functional tests.
 
-Tests are run in parallel using the `pytest` command. The default configuration uses the `xdist` plugin to perform distributed testing (`num_workers == num_vcpu`). Tests are grouped by module for test functions and by class for test methods
+Tests are run in parallel using the `pytest` command. The default configuration uses the `xdist` plugin to perform distributed testing (`num_workers == num_vcpu`). Tests are grouped by module for test functions and by class for test methods.
 
 # Writing SCT tests
 
@@ -23,7 +23,7 @@ Tests are run in parallel using the `pytest` command. The default configuration 
 - Unit tests should aim to avoid coupling/interdependence.
 - Unit tests should not cause unexpected side effects (modify an input file, create unwanted artefacts on the filesystem, etc).
 - It is preferable to generate input data instead of relying on external input data where possible. This avoids regressions caused by the external data changing without the test being updated.
-- It is a good idea to parameterize tests.
+- It is a good idea to [parameterize tests](https://docs.pytest.org/en/stable/parametrize.html).
 
 ### Functional tests
 
@@ -51,7 +51,7 @@ See below the previous guidelines written for `sct_testing` functional tests (fo
 > ~~~
 
 * Should be written in `unit_testing/cli/sct_cli_${sct_function}.py`
-* Shared initialization/setup logic should be implemented in a fixture.
-* Sets of `(input_data/expected_results)` can be passed to the functional test via parameterization.
+* Shared initialization/setup logic should be implemented [in a fixture](https://docs.pytest.org/en/stable/fixture.html).
+* Sets of `(input_data/expected_results)` can be passed to the functional test via [parameterization](https://docs.pytest.org/en/stable/parametrize.html).
 * Should make a best effort at testing the main functionalities provided by the `sct_function`.
 * Should not call logic from another `sct_function`. That would be a higher-level functional test (TBD where to put? perhaps `unit_testing/meta/${meta_test_name}.py`?)
