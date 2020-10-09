@@ -13,7 +13,8 @@ Tests are run in parallel using the `pytest` command. The default configuration 
 
 ## General recommendations
 
-* Ensure your tests clean up after themselves, so that no new files are left behind. Ideally, the test data directory (`sct_testing_data/`) should be left in the same state it was in prior to the test.
+* Ensure your tests clean up after themselves, so that no new files are left behind. Ideally, the test data directory (`sct_testing_data/`) should be left in the same state it was in prior to the test. 
+    * The built-in pytest fixture [`tmp_path`](https://docs.pytest.org/en/stable/reference.html#std-fixture-tmp_path) provides an place to output files that will take care of cleanup automatically.
 * Use logging in tests (don't print).
 * It is a good idea to test the `pass` case and the `fail` case as well.
 
@@ -25,9 +26,17 @@ Tests are run in parallel using the `pytest` command. The default configuration 
 - It is preferable to generate input data instead of relying on external input data where possible. This avoids regressions caused by the external data changing without the test being updated.
 - It is a good idea to [parameterize tests](https://docs.pytest.org/en/stable/parametrize.html).
 
-### Functional tests
+### Functional tests (pytest)
 
-See below the previous guidelines written for `sct_testing` functional tests (for reference). The guidelines are still relevant, but should be applied leveraging the `pytest` framework as opposed to the `sct_testing` framework. The updated guidelines follow.
+* Should be written in `unit_testing/cli/sct_cli_${sct_function}.py`
+* Shared initialization/setup logic should be implemented [in a fixture](https://docs.pytest.org/en/stable/fixture.html).
+* Sets of `(input_data/expected_results)` can be passed to the functional test via [parameterization](https://docs.pytest.org/en/stable/parametrize.html).
+* Should make a best effort at testing the main functionalities provided by the `sct_function`.
+* Should not call logic from another `sct_function`. That would be a higher-level functional test (TBD where to put? perhaps `unit_testing/meta/${meta_test_name}.py`?)
+
+### Functional tests (sct_testing)
+
+See below for the previous guidelines written for `sct_testing` functional tests. They are preserved for reference to explain design choices made for tests in the `testing/` directory.
 
 > The function that runs the test is called `sct_testing`. It calls a test script called `test_myfunction`. For example, the test for > `sct_propseg` is called `test_sct_propseg.py`. All test functions are located under `$SCT_DIR/testing`.
 > A test function has at least:
@@ -50,8 +59,3 @@ See below the previous guidelines written for `sct_testing` functional tests (fo
 > status=99 --> integrity fail
 > ~~~
 
-* Should be written in `unit_testing/cli/sct_cli_${sct_function}.py`
-* Shared initialization/setup logic should be implemented [in a fixture](https://docs.pytest.org/en/stable/fixture.html).
-* Sets of `(input_data/expected_results)` can be passed to the functional test via [parameterization](https://docs.pytest.org/en/stable/parametrize.html).
-* Should make a best effort at testing the main functionalities provided by the `sct_function`.
-* Should not call logic from another `sct_function`. That would be a higher-level functional test (TBD where to put? perhaps `unit_testing/meta/${meta_test_name}.py`?)
