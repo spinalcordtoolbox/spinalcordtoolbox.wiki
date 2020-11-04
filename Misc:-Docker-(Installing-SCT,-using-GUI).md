@@ -1,1 +1,0 @@
-Please refer to https://spinalcordtoolbox.com/en/latest/user_section/installation.html#install-with-docker for this information.
