@@ -25,7 +25,6 @@
     * [Creating video tutorials](./Misc%3A-Creating-video-tutorials)
     * [Datasets](./Misc%3A-Datasets)
     * [Dev folder](./Misc%3A-Dev-folder)
-    * [Docker (Installing SCT, using GUI)](./Misc%3A-Docker-(Installing-SCT,-using-GUI))
     * [FSLEyes plugin](./Misc%3A-FSLEyes-plugin)
     * [How to package data and binaries](./Misc%3A-How-to-package-data-and-binaries)
     * [Lab computers](./Misc%3A-Lab-computers)
