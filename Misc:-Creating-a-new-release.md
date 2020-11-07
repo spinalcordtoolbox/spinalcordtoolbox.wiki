@@ -26,8 +26,16 @@
     pip freeze > requirements-freeze.txt
     conda deactivate
     ~~~
-- Edit the generated file and remove the line that says: `-e git+https://github.com/neuropoly/spinalcordtoolbox.git@...`
-  - Important: Manually-copy the platform-dependent lines (related to Pytorch), to avoid [this issue](https://github.com/neuropoly/spinalcordtoolbox/issues/2745)
+- Edit the generated `requirements-freeze.txt` file:
+  - Remove the line that says: `-e git+https://github.com/neuropoly/spinalcordtoolbox.git@...`
+  - Manually-copy the platform-dependent lines (related to Pytorch) from `requirements.txt` to `requirements-freeze.txt`, to avoid [this issue](https://github.com/neuropoly/spinalcordtoolbox/issues/2745). Example of lines:
+    ~~~
+    -f https://download.pytorch.org/whl/cpu/torch_stable.html
+    torch==1.5.0+cpu; sys_platform != "darwin"
+    torch==1.5.0; sys_platform == "darwin"
+    torchvision==0.6.0+cpu; sys_platform != "darwin"
+    torchvision==0.6.0; sys_platform == "darwin"
+    ~~~
 - Commit the updated `requirements-freeze.txt`
 - Edit version.txt (example: 3.0.1), then commit
 - push to origin/release
