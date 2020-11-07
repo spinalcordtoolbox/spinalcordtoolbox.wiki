@@ -8,9 +8,9 @@
 - Re-install SCT: `./install_sct` to make sure we use the latest Python's module (for testing)
 - Test the `batch_processing.sh` from an Ubuntu station (for consistency across releases) and make sure the numerical outputs as well as the fsleyes outputs are good.
   - **Important:** Keep these results accessible for copy/pasting later.
-- Update `CHANGES.md` by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
+- Update `CHANGES.md` by running the following command (you need to install [changelog](https://github.com/neuropoly/changelog) first):
     ~~~
-    $SCT_DIR/python/bin/python $SCT_DIR/install/sct_changelog.py
+    changelog --update --name CHANGES.md neuropoly/spinalcordtoolbox
     ~~~
 - Open PR to merge `jca/vX.Y.Z` --> `master`
 - Once PR is merged: `git checkout master; git pull`
