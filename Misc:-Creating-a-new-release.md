@@ -60,6 +60,7 @@
 - Advertise new release:
   - http://forum.spinalcordmri.org/c/sct
   - Link to Forum post on Slack Spinal Cord MRI + Mattermost BrainHack
+  - [neurostar.org](https://neurostars.org/t/spinal-cord-toolbox-sct-new-release-v5-0-0/17398)
 
 ### Convention for naming releases
 
