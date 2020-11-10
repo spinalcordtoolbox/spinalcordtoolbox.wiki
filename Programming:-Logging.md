@@ -19,30 +19,6 @@ logger.info("Running segmentation...")
 logger.debug(f"Centerline fitting error is: {fitting_error}")
 ```
 
-### How logging appears to users of SCT scripts
+### Verbosity and log levels
 
-For each SCT script, the logging level is set using a single option as follows:
-
-```python
-parser.add_argument(
-    '-v',
-    action="store_true",
-    help='Increase verbosity. Setting this option will enable showing DEBUG messages.',
-)
-```
-
-This option converted into either `log_level=1` or `log_level=2` (`INFO` and `DEBUG` respectively), then passed to [`sct_utils.init_sct()`](https://github.com/neuropoly/spinalcordtoolbox/blob/bf3de687c20ac86717de3584296af1931e247784/scripts/sct_utils.py#L70-L72) when calling the `__main__` of each SCT script:
-
-```python
-if __name__ == '__main__':
-    arguments = get_parser().parse_args()
-    sct.init_sct(log_level=2 if arguments.v else 1)
-    main(arguments)
-```
-
-This means that only two of the [available logging levels](https://docs.python.org/3/library/logging.html#logging-levels) are exposed to users. These two logging levels correspond to the following message verbosities:
-
-| Log level |                  Messages shown                 |
-|:---------:|:-----------------------------------------------:|
-| `INFO`    | `CRITICAL`, `ERROR`, `WARNING`, `INFO`          |
-| `DEBUG`   | `CRITICAL`, `ERROR`, `WARNING`, `INFO`, `DEBUG` |
+For each SCT script, the logging level is controlled using `-v`. However, as of this edit, verbosity for printv/logging is inconsistent between scripts. This is an active issue being discussed in https://github.com/neuropoly/spinalcordtoolbox/issues/2676.
