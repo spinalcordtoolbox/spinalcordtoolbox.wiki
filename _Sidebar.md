@@ -2,7 +2,6 @@
 
   * [Contributing](./Contributing)
     * [Installing SCT for development](./Contributing%3A-Installing-SCT-for-development)
-    * [Labelling issues and pull requests](./Contributing%3A-Labelling-issues-and-pull-requests)
     * [Pull request checklist](./Contributing%3A-Pull-request-checklist)
     * [Testing your contribution](./Contributing%3A-Testing-your-contribution)
   * [Programming](./Programming)
