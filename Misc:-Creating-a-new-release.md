@@ -18,24 +18,9 @@
 **On the release branch**
 - `git checkout release`
 - Merge the latest work into the release branch `git merge --no-ff master`
-  - Note: the `git merge --ff-only master` will merge master on the release branch, and `--ff-only` will copying commits to release without doing any modifications during the merge.
-- Freeze the requirements:
-    ~~~
-    source ${SCT_DIR}/python/etc/profile.d/conda.sh
-    conda activate venv_sct
-    pip freeze > requirements-freeze.txt
-    conda deactivate
-    ~~~
-- Edit the generated `requirements-freeze.txt` file:
-  - Remove the line that says: `-e git+https://github.com/neuropoly/spinalcordtoolbox.git@...`
-  - Manually-copy the platform-dependent lines (related to Pytorch) from `requirements.txt` to `requirements-freeze.txt`, to avoid [this issue](https://github.com/neuropoly/spinalcordtoolbox/issues/2745). Example of lines:
-    ~~~
-    -f https://download.pytorch.org/whl/cpu/torch_stable.html
-    torch==1.5.0+cpu; sys_platform != "darwin"
-    torch==1.5.0; sys_platform == "darwin"
-    torchvision==0.6.0+cpu; sys_platform != "darwin"
-    torchvision==0.6.0; sys_platform == "darwin"
-    ~~~
+  - `--no-ff` ensures a merge commit is made. This keeps the history of our `release` branch clear and informative. The pros and cons of using `--no-ff` are discussed [in this StackOverflow thread](https://stackoverflow.com/questions/18126297/when-to-use-the-no-ff-merge-option-in-git)
+- Generate a `requirements-freeze.txt` file using the `install/generate-requirements-freeze.sh` script in the SCT repo.
+   - This script automates a few additional steps that we need to take beyond the usual `pip freeze > requirements.txt`.
 - Commit the updated `requirements-freeze.txt`
 - Edit version.txt (example: 3.0.1), then commit
 - push to origin/release
