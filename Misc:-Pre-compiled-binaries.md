@@ -1,5 +1,3 @@
-> **Note:** This page used to be three separate pages (`Binaries compilation`, `Compile binaries`, `Package data and binaries`). They have been quickly merged for the sake of Wiki organization, but this page should be rewritten to address any duplicated/oudated information.
-
 # Pre-compiled binaries
 
 ## Overview
