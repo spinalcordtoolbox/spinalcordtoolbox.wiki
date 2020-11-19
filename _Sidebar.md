@@ -9,6 +9,7 @@
     * [Argparse in CLI scripts](./Programming%3A-Argparse-in-CLI-scripts)
     * [Code style](./Programming%3A-Code-style)
     * [Commenting](./Programming%3A-Commenting)
+    * [Documentation (Sphinx, argparse, docstrings)](./Programming%3A-Documentation-(Sphinx,-argparse,-docstrings))
     * [Exceptions](./Programming%3A-Exceptions)
     * [File names](./Programming%3A-File-names)
     * [Logging](./Programming%3A-Logging)
