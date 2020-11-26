@@ -1,4 +1,4 @@
-# Running SCT tests
+# Testing your contribution using existing SCT tests
 
 Unit tests and functional tests are run using `pytest`. You can simply activate the sct `venv` and run `pytest`:
 
@@ -6,7 +6,7 @@ Unit tests and functional tests are run using `pytest`. You can simply activate 
 cd $SCT_DIR
 source python/etc/profile.d/conda.sh
 conda activate venv_sct
-pytest
+pytest . 
 ```
 
 ### batch_processing.sh
@@ -21,3 +21,7 @@ To change the default shell for testing purpose, use the following command (exam
 ~~~
 chsh -s /bin/tcsh
 ~~~
+
+# Writing new SCT tests for your contribution
+
+Please refer to the [Programming: Tests](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Tests) page of the developer Wiki.
