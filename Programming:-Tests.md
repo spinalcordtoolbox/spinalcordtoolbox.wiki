@@ -2,10 +2,13 @@
 
 SCT has two main types of tests: 
 
-* **Unit tests:** Located in `unit_testing/test_${module}.py`. Tests are run using `pytest`. Tests focus on individual modules/functions in isolation.
-* **Functional tests:** Located in `unit_testing/cli/test_cli_${sct_function}.py`. This directory contains:
-   - Functional tests written with the `pytest_console_scripts` library. These provide backwards compatibility with the old/deprecated tests written using the `sct_testing` method. New functional tests should **not** use this method.
-   - "Native" functional tests written using `pytest`. This is the preferred way to write functional tests.
+1. **Unit tests** (`unit_testing/test_${module}.py`)
+    - They test individual modules/functions (i.e. the `spinalcordtoolbox` Python API) or isolated functions in CLI scripts (but not the full script).
+    - Tests are written and run using `pytest`. 
+2. **Functional tests** (`unit_testing/cli/test_cli_${sct_function}.py`)
+    - They test SCT's CLI scripts in full. 
+    - Tests are written and run using `pytest`, and use `sct_script.main()` to call the CLI script.
+    - **Note:** Some tests in this folder are written with the `pytest_console_scripts` library. These provide backwards compatibility with the old/deprecated tests written using the `sct_testing` method. New functional tests should **not** use this method.
 
 Tests are run in parallel using the `pytest` command. The default configuration uses the `xdist` plugin to perform distributed testing (`num_workers == num_vcpu`). Tests are grouped by module for test functions and by class for test methods.
 
@@ -29,6 +32,7 @@ Tests are run in parallel using the `pytest` command. The default configuration 
 ### Functional tests (pytest)
 
 * Should be written in `unit_testing/cli/sct_cli_${sct_function}.py`
+* Should call the script using `sct_function.main(args)` instead of using `subprocess`/`sct.run`. This allows things like `pytest.raises` to be used if [checking for an expected exception.](https://docs.pytest.org/en/stable/assert.html#assertions-about-expected-exceptions)
 * Shared initialization/setup logic should be implemented [in a fixture](https://docs.pytest.org/en/stable/fixture.html).
 * Sets of `(input_data/expected_results)` can be passed to the functional test via [parameterization](https://docs.pytest.org/en/stable/parametrize.html).
 * Should make a best effort at testing the main functionalities provided by the `sct_function`.
