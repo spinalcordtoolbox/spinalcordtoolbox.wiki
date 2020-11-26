@@ -30,4 +30,4 @@ chsh -s /bin/tcsh
 
 # Writing new SCT tests for your contribution
 
-Please refer to the [Programming: Tests](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Tests) page of the developer Wiki.
+Please refer to the [Programming: Tests](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Tests) page of the developer Wiki for guidelines on writing new tests.
