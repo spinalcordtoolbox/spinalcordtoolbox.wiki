@@ -8,7 +8,7 @@ SCT has two main types of tests:
 2. **Functional tests** (`unit_testing/cli/test_cli_${sct_function}.py`)
     - They test SCT's CLI scripts in full. 
     - Tests are written and run using `pytest`, and use `sct_script.main()` to call the CLI script.
-    - **Note:** Some tests in this folder are written with the `pytest_console_scripts` library. These provide backwards compatibility with the old/deprecated tests written using the `sct_testing` method. New functional tests should **not** use this method.
+    - **Note:** Some tests in this folder are written with the `pytest_console_scripts` library. These provide backwards compatibility with the old/deprecated tests (`testing/` directory) that were written using the `sct_testing` method. New functional tests should **not** use this method.
 
 Tests are run in parallel using the `pytest` command. The default configuration uses the `xdist` plugin to perform distributed testing (`num_workers == num_vcpu`). Tests are grouped by module for test functions and by class for test methods.
 
@@ -38,9 +38,9 @@ Tests are run in parallel using the `pytest` command. The default configuration 
 * Should make a best effort at testing the main functionalities provided by the `sct_function`.
 * Should not call logic from another `sct_function`. That would be a higher-level functional test (TBD where to put? perhaps `unit_testing/meta/${meta_test_name}.py`?)
 
-### Functional tests (sct_testing)
+### NO LONGER USED: Functional tests (sct_testing)
 
-See below for the previous guidelines written for `sct_testing` functional tests. They are preserved for reference to explain design choices made for tests in the `testing/` directory.
+The guidelines below are preserved for reference to explain design choices made for tests in the `testing/` directory.
 
 > The function that runs the test is called `sct_testing`. It calls a test script called `test_myfunction`. For example, the test for > `sct_propseg` is called `test_sct_propseg.py`. All test functions are located under `$SCT_DIR/testing`.
 > A test function has at least:
