@@ -16,7 +16,7 @@ pytest .
 In addition to the test suites above, SCT also provides a shell script called `batch_processing.sh` to demonstrate typical usage of many scripts. While not a proper test, it can sometimes catch errors that existing tests miss, so consider running this script when submitting a larger contribution. You can execute this script as follows:
 
 
-```
+```bash
 cd $SCT_DIR
 ./batch_processing.sh
 ```
@@ -24,9 +24,10 @@ cd $SCT_DIR
 ### Changing your shell
 
 To change the default shell for testing purpose, use the following command (example below to change for tcsh):
-~~~
+
+```bash
 chsh -s /bin/tcsh
-~~~
+```
 
 # Writing new SCT tests for your contribution
 
