@@ -2,7 +2,7 @@
 
 ### Unit/functional tests
 
-Unit tests and functional tests are run using `pytest`. You can simply activate the sct `venv` and run `pytest`:
+Unit tests and functional tests are run using `pytest`. They are run as part of SCT's continuous integration builds. If you would like to test locally, however, you can simply activate the sct `venv` and run `pytest`:
 
 ``` bash
 cd $SCT_DIR
@@ -13,9 +13,13 @@ pytest .
 
 ### batch_processing.sh
 
-In addition to the test suites above, SCT also provides a shell script called `batch_processing.sh` to demonstrate typical usage of many scripts.
+In addition to the test suites above, SCT also provides a shell script called `batch_processing.sh` to demonstrate typical usage of many scripts. While not a proper test, it can sometimes catch errors that existing tests miss, so consider running this script when submitting a larger contribution. You can execute this script as follows:
 
-While not a proper test, it can sometimes catch errors that existing tests miss, so consider running this script when submitting a larger contribution.
+
+```
+cd $SCT_DIR
+./batch_processing.sh
+```
 
 ### Changing your shell
 
