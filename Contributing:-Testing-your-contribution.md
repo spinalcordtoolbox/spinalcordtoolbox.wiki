@@ -1,5 +1,7 @@
 # Testing your contribution using existing SCT tests
 
+### Unit/functional tests
+
 Unit tests and functional tests are run using `pytest`. You can simply activate the sct `venv` and run `pytest`:
 
 ``` bash
