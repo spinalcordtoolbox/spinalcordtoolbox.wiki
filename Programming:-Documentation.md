@@ -106,6 +106,23 @@ Instead, SCT uses integer values to explicitly set behavior. For example:
     )
 ```
 
+### Delimiting for list arguments
+
+Historically, SCT has used the `,` and `:` characters to delimit lists of arguments. For example, a list of coordinates may be written as `-coord x1,y1,y1,z1:x2,y2,y2,z2` and a list of label values might be formatted as `-labels v1,v2,v3`. `argparse`, however, does not support arbitrary delimiting, and instead uses space-delimiting for lists of argument values (e.g. `-labels v1 v2 v3`).
+
+So, in order to provide backwards compatibility, a factory function was created called `list_type`. It returns a type function that parses a string as a typed list. See the example usage below:
+
+```python
+    func_group.add_argument(
+        '-keep',
+        metavar=Metavar.list,
+        type=list_type(',', int),
+        help="Keep labels of specific value (specified here) from reference image."
+    )
+```
+
+This works OK, but prevents us from using some of argparse's built-in features. For example, if we want to limit the number of arguments to exactly 2, we can't use `nargs=2` with this `type=list_type` work-around. 
+
 # Documentation for SCT's Python API
 
 SCT automatically generates API function descriptions using docstrings and Sphinx's `automodule` functionality, which is rendered on the [Python API](https://spinalcordtoolbox.com/en/stable/dev_section/api.html) page of the documentation.
