@@ -3,10 +3,10 @@
 SCT has two main types of tests: 
 
 1. **Unit tests** (`unit_testing/test_${module}.py`)
-    - They test individual modules/functions (i.e. the `spinalcordtoolbox` Python API) or isolated functions in CLI scripts (but not the full script).
+    - They test individual modules/functions in the `spinalcordtoolbox` Python API, or isolated functions in CLI scripts (but not the full script).
     - Tests are written and run using `pytest`. 
 2. **Functional tests** (`unit_testing/cli/test_cli_${sct_function}.py`)
-    - They test SCT's CLI scripts in full. 
+    - They test SCT's CLI scripts in full (as if called by a user). 
     - Tests are written and run using `pytest`, and use `sct_script.main()` to call the CLI script.
     - **Note:** Some tests in this folder are written with the `pytest_console_scripts` library. These provide backwards compatibility with the old/deprecated tests (`testing/` directory) that were written using the `sct_testing` method. New functional tests should **not** use this method.
 
