@@ -6,11 +6,17 @@ Below is a list of typical tasks involved in the management of this project:
 - Make new releases and announce them
 - Update the wiki (e.g. a page like this one 😉 )
 
-**Interaction with users**
-- Be reactive to users questions on the forum; if you don't have the expertise, redirect to someone with the expertise
-- Help organize courses for the project (put together course material, test it, etc.)
-
 **Documentation**
 - Make sure the documentation is sound, up-to-date (maybe recent changes in the code outdated the documentation)
 - Create/Update video tutorial material
 
+**Interaction with users**
+- Be reactive to users questions on the forum; if you don't have the expertise, redirect to someone with the expertise
+- Help organize courses for the project (put together course material, test it, etc.)
+
+**Advertising on specialized sites and social media**
+- Advertise the project on social media (FB, Twitter, etc.) and specialized sites (OHBM, ISMRM, MICCAI, etc.)
+- Every time the project is used and cited, post on social media
+
+**Help on recruitment**
+- Post announce or contact directly potential candidates for software development, image processing, deep learning, MRI physics
