@@ -31,6 +31,10 @@ Tests are run in parallel using the `pytest` command. The default configuration 
 
 ### Functional tests (pytest)
 
+These tests exist in `unit_testing/cli`, and should gradually phase out the old functional tests (see the section below). So, double-check the `testing/` folder for redundancy between old and new tests, and remove older tests when possible. 
+
+For the newer tests, please follow these guidelines:
+
 * Should be written in `unit_testing/cli/sct_cli_${sct_function}.py`
 * Should call the script using `sct_function.main(args)` instead of using `subprocess`/`sct.run`. This allows things like `pytest.raises` to be used if [checking for an expected exception.](https://docs.pytest.org/en/stable/assert.html#assertions-about-expected-exceptions)
 * Shared initialization/setup logic should be implemented [in a fixture](https://docs.pytest.org/en/stable/fixture.html).
@@ -40,7 +44,7 @@ Tests are run in parallel using the `pytest` command. The default configuration 
 
 ### NO LONGER USED: Functional tests (sct_testing)
 
-The guidelines below are preserved for reference to explain design choices made for tests in the `testing/` directory.
+These older tests are stored in the `testing/` directory, and are called using `pytest_console_scripts`. The guidelines below are preserved for reference to explain design choices made for those tests.
 
 > The function that runs the test is called `sct_testing`. It calls a test script called `test_myfunction`. For example, the test for > `sct_propseg` is called `test_sct_propseg.py`. All test functions are located under `$SCT_DIR/testing`.
 > A test function has at least:
