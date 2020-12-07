@@ -31,7 +31,7 @@ Tests are run in parallel using the `pytest` command. The default configuration 
 
 ### Functional tests (pytest)
 
-These tests exist in `unit_testing/cli`. As new tests are written, they should gradually phase out the old functional tests (see the section below). So, double-check the `testing/` folder for redundancy between old and new tests, and remove older tests when possible. 
+These tests exist in the `unit_testing/cli/` folder. As new tests are written, they should gradually phase out the old functional tests (see the section below). So, double-check the `testing/` folder for redundancy between old and new tests, and remove older tests when possible. 
 
 For the newer tests, please follow these guidelines:
 
@@ -44,7 +44,7 @@ For the newer tests, please follow these guidelines:
 
 ### NO LONGER USED: Functional tests (sct_testing)
 
-These older tests are stored in the `testing/` directory. The way they are called is by using `sct_testing` inside `unit_testing/cli` tests with the suffix `_backwards_compatibility`. For example: 
+These older tests are stored in the `testing/` directory. The way they are called is by using `sct_testing` inside `unit_testing/cli/` tests with the suffix `_backwards_compatibility`. For example: 
 
 ```python
 @pytest.mark.script_launch_mode('subprocess')
