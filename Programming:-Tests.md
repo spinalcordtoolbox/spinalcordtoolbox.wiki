@@ -44,7 +44,19 @@ For the newer tests, please follow these guidelines:
 
 ### NO LONGER USED: Functional tests (sct_testing)
 
-These older tests are stored in the `testing/` directory, and are called using `pytest_console_scripts`. The guidelines below are preserved for reference to explain design choices made for those tests.
+These older tests are stored in the `testing/` directory. The way they are called is using `sct_testing` inside `unit_testing/cli` tests with the suffix `_backwards_compatibility`. For example: 
+
+```python
+@pytest.mark.script_launch_mode('subprocess')
+def test_sct_deepseg_sc_backwards_compat(script_runner):
+    ret = script_runner.run('sct_testing', '--function', 'sct_deepseg_sc')
+    logger.debug(f"{ret.stdout}")
+    logger.debug(f"{ret.stderr}")
+    assert ret.success
+    assert ret.stderr == ''
+```
+
+These tests should be gradually phased out. The guidelines below are preserved for reference to explain design choices made for those tests.
 
 > The function that runs the test is called `sct_testing`. It calls a test script called `test_myfunction`. For example, the test for > `sct_propseg` is called `test_sct_propseg.py`. All test functions are located under `$SCT_DIR/testing`.
 > A test function has at least:
