@@ -44,7 +44,7 @@ For the newer tests, please follow these guidelines:
 
 ### NO LONGER USED: Functional tests (sct_testing)
 
-These older tests are stored in the `testing/` directory. The way they are called is by using `sct_testing` inside `unit_testing/cli/` tests with the suffix `_backwards_compatibility`. For example: 
+These older tests are stored in the `testing/` directory. The way they are called is by using `sct_testing` inside `unit_testing/cli/` tests with the suffix `_backwards_compat`. For example: 
 
 ```python
 @pytest.mark.script_launch_mode('subprocess')
