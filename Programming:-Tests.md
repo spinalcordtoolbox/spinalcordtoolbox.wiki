@@ -31,7 +31,7 @@ Tests are run in parallel using the `pytest` command. The default configuration 
 
 ### Functional tests (pytest)
 
-These tests exist in `unit_testing/cli`, and should gradually phase out the old functional tests (see the section below). So, double-check the `testing/` folder for redundancy between old and new tests, and remove older tests when possible. 
+These tests exist in `unit_testing/cli`. As new tests are written, they should gradually phase out the old functional tests (see the section below). So, double-check the `testing/` folder for redundancy between old and new tests, and remove older tests when possible. 
 
 For the newer tests, please follow these guidelines:
 
