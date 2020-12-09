@@ -6,6 +6,7 @@
     * [Testing your contribution](./Contributing%3A-Testing-your-contribution)
   * [Programming](./Programming)
     * [API code vs application code](./Programming%3A-API-code-vs-application-code)
+    * [CLI script conventions (structure, argparse)](./Programming%3A-CLI-script-conventions-(structure,-argparse))
     * [Code style](./Programming%3A-Code-style)
     * [Commenting](./Programming%3A-Commenting)
     * [Documentation](./Programming%3A-Documentation)
