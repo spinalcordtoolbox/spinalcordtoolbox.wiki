@@ -30,6 +30,7 @@ def main(argv=None):
     arguments = parser.parse_args(argv if argv else ['--help'])
     verbose = arguments.v
     set_global_loglevel(verbose=verbose)
+    param = Param()  # Note: Not all SCT scripts have or need this, but it is commonly used
 ```
 
 ##### `def main(argv=None):`
@@ -43,6 +44,10 @@ By convention, each script has a function called `get_parser` which creates an a
 ##### `set_global_loglevel(verbose=verbose)`
 
 Finally, the global logging level is set here using the `-v` argument. The `set_global_loglevel` function maps verbosity values (e.g. 0/1/2 or True/False) to corresponding logging levels (`"WARNING", "INFO", "DEBUG"`).
+
+##### `param = Param()`
+
+Some SCT scripts use a `Param` object to store default values, and to group and pass parameters needed for specific image processing operations.
 
 ## Argparse conventions
 
