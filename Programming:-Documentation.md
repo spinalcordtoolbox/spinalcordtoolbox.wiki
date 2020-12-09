@@ -22,7 +22,7 @@ SCT provides step-by-step usage examples for its CLI scripts. These can be found
 
 SCT also uses `argparse` to document its scripts. Calling `<sct_script> -h` will bring up the help description for that script. These help descriptions are also displayed verbatim on the [Command-line Tools](https://spinalcordtoolbox.com/en/stable/user_section/command-line.html) page of the documentation. This is done using the `sphinxcontrib.programoutput` package. 
 
-Updating the text of help descriptions should be fairly straightforward. However, if you are adding new arguments or changing argparse functionality, you should refer to the [Argparse conventions](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming:-CLI-script-conventions-(structure,-argparse)#argparse-conventions) Wiki section.
+Updating the text of help descriptions should be fairly straightforward. However, if you are adding new arguments or changing argparse functionality, you should refer to the [Argparse conventions](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming:-CLI-script-conventions-(structure,-argparse)#argparse-conventions) Wiki section for programming conventions.
 
 # Documentation for SCT's Python API
 
