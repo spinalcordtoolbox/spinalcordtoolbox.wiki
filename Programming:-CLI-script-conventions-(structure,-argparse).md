@@ -45,7 +45,7 @@ By convention, each script has a function called `get_parser` which creates an a
 
 ##### `set_global_loglevel(verbose=verbose)`
 
-Finally, the global logging level is set here using the `-v` argument. The `set_global_loglevel` function maps verbosity values (e.g. 0/1/2 or True/False) to corresponding logging levels (`"WARNING", "INFO", "DEBUG"`).
+The global logging level is set here using the `-v` argument. The `set_global_loglevel` function maps verbosity values (e.g. 0/1/2 or True/False) to corresponding logging levels (`"WARNING", "INFO", "DEBUG"`).
 
 ##### `param = Param()`
 
