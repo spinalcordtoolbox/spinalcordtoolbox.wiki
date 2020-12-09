@@ -11,6 +11,7 @@ When SCT is installed to a user's system, entry points are created for each CLI 
 Each CLI script follows a specific structure, and must contain the following components:
 
 ```python
+# Located at the very bottom of the script
 if __name__ == '__main__':
     init_sct()
     main(sys.argv[1:])
@@ -25,6 +26,7 @@ A function that runs a number of initialization steps related to `logging`, `Sen
 Command-line arguments are explicitly passed to main, rather than implicitly used through `argparse`, because `main` is designed to take arguments.
 
 ```python
+# Located directly above the `if __name__ == "__main__"` block
 def main(argv=None):
     parser = get_parser()
     arguments = parser.parse_args(argv if argv else ['--help'])
