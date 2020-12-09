@@ -19,7 +19,7 @@ if __name__ == '__main__':
 
 ##### `init_sct` 
 
-A function that runs a number of initialization steps related to `logging`, `Sentry`, and emitting a status message. 
+A function that runs a number of initialization steps related to `logging`, `Sentry`, and emitting status messages. 
 
 ##### `sys.argv[1:]` 
 
