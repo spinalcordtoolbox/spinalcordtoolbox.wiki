@@ -1,0 +1,148 @@
+# CLI scripts
+
+CLI scripts are located in `spinalcordtoolbox/scripts`. Each script is a tool built on top of the submodules within the `spinalcordtoolbox` Python package. 
+
+For example, `spinalcordtoolbox/scripts/sct_deepseg.py` is a command-line tool for deep-learning based segmentation. It uses the Python functions within the corresponding `spinalcordtoolbox/deepseg/` module.
+
+When SCT is installed to a user's system, entry points are created for each CLI script, and the scripts are added to the user's `$PATH`. This way, each script can be called from the terminal by name (e.g. `sct_deepseg.py` is called using the `sct_deepseg` command).
+
+## Structure
+
+Each CLI script follows a specific structure, and must contain the following components:
+
+```python
+if __name__ == '__main__':
+    init_sct()
+    main(sys.argv[1:])
+```
+
+##### `init_sct` 
+
+A function that runs a number of initialization steps related to `logging`, `Sentry`, and emitting a status message. 
+
+##### `sys.argv[1:]` 
+
+Command-line arguments are explicitly passed to main, rather than implicitly used through `argparse`, because `main` is designed to take arguments.
+
+```python
+def main(argv=None):
+    parser = get_parser()
+    arguments = parser.parse_args(argv if argv else ['--help'])
+    verbose = arguments.v
+    set_global_loglevel(verbose=verbose)
+```
+
+##### `def main(argv=None):`
+
+Each script's `main()` function takes in a list of unparsed arguments. This allows each CLI script to also be called programmatically, which is important when writing [tests for CLI scripts](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Tests#functional-tests-pytest).
+
+##### `parser = get_parser()`
+
+By convention, each script has a function called `get_parser` which creates an argument parser object. (Guidelines for argument parsing are provided in the [Argparse conventions](#argparse-conventions) section.) 
+
+##### `set_global_loglevel(verbose=verbose)`
+
+Finally, the global logging level is set here using the `-v` argument. The `set_global_loglevel` function maps verbosity values (e.g. 0/1/2 or True/False) to corresponding logging levels (`"WARNING", "INFO", "DEBUG"`).
+
+## Argparse conventions
+
+The conventions below apply to the `get_parser()` function present in each CLI script.
+
+### Argparse initialization
+
+SCT uses a few unique settings when we initialize the parser. For an example, here is the parser for `sct_warp_template.py`:
+
+```python
+    parser = argparse.ArgumentParser(
+        description="This function warps the template and all atlases to a destination image.",
+        formatter_class=SmartFormatter,
+        add_help=None,
+        prog=os.path.basename(__file__).strip(".py")
+    )
+```
+
+##### `SmartFormatter`
+
+This is a custom formatter class which combines functionality from two of argparse's built-in formatters: [`RawTextHelpFormatter`](https://docs.python.org/3/library/argparse.html#argparse.RawTextHelpFormatter) and [`ArgumentDefaultsHelpFormatter`](https://docs.python.org/3/library/argparse.html#argparse.ArgumentDefaultsHelpFormatter)
+
+##### `add_help=None`
+
+This workaround is necessary because we're forced to use [manual argument groups](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming:-Argparse-in-CLI-scripts#argument-groups). By specifying this, we can later manually add the help to the `OPTIONAL` argument group as follows:
+
+```python
+    optional = parser.add_argument_group("\nOPTIONAL ARGUMENTS")
+    optional.add_argument(
+        "-h",
+        "--help",
+        action="help",
+        help="Show this help message and exit."
+    )
+```
+
+##### `prog=os.path.basename(__file__).strip(".py")`
+
+When users call our CLI scripts, they omit the `.py`. For example, `sct_warp_template.py` is called using `sct_warp_template`. 
+
+This setting fixes the usage in the argparse help output so that the `.py` is properly omitted.
+
+### Dash for Flags
+
+We follow the following convention based on the [discussion here](https://github.com/neuropoly/spinalcordtoolbox/pull/2658#discussion_r413459855):
+
+- Use **single dash** on string flags:
+```python
+    parser.add_argument(
+        '-i',
+        metavar='IMAGE',
+        help='Input image #1 (mandatory)',
+        required=True
+    )
+```
+
+### Argument groups
+
+Because we use a dash for all of our arguments, `argparse` thinks we want _all_ of our arguments to be optional, even when we set `required=True`. This is a known quirk of argparse, and is discussed further in [this PR comment thread](https://github.com/neuropoly/spinalcordtoolbox/pull/2819#discussion_r476115503).
+
+This means we have to manually group arguments into `MANDATORY` and `OPTIONAL` argument groups, rather than let `argparse` do it for us. See [this StackOverflow discussion](https://stackoverflow.com/questions/24180527/argparse-required-arguments-listed-under-optional-arguments) for more details.
+
+### Typical argument names across all of our scripts
+
+Please see the [Flags section](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Variables#flags) on the Variables Wiki page for examples of names used across many scripts. Please adhere to this to keep names consistent between scripts.
+
+### Integer (0/1) options vs. `action="store_true"`
+
+[`action="store_true"`](https://docs.python.org/3/library/argparse.html#action) is a common way of handling options (on/off arguments) in argparse. When this is set, an argument's value will default to `False`, but become `True` when the argument is passed.
+
+In many cases, this imposes constraints and makes an argument less usable. For example, if the default for an argument is typically `True`, then you must instead use `action="store_false"`. This can be awkward, as you provide the argument to turn _off_ behavior, which may not be intituitive.
+
+Instead, SCT uses integer values to explicitly set behavior. For example:
+
+```python
+    optional.add_argument(
+        '-r',
+        metavar=Metavar.int,
+        type=int,
+        choices=[0, 1],
+        default=1,
+        help="Remove temporary files. O = no, 1 = yes"
+    )
+```
+
+### Delimiting for list arguments
+
+Historically, SCT has used the `,` and `:` characters to delimit lists of arguments. For example, a list of coordinates may be written as `-coord x1,y1,y1,z1:x2,y2,y2,z2` and a list of label values might be formatted as `-labels v1,v2,v3`. `argparse`, however, does not support arbitrary delimiting, and instead uses space-delimiting for lists of argument values (e.g. `-labels v1 v2 v3`).
+
+So, in order to provide backwards compatibility, a factory function was created called `list_type`. It returns a type function that parses a string as a typed list. See the example usage below:
+
+```python
+    func_group.add_argument(
+        '-keep',
+        metavar=Metavar.list,
+        type=list_type(',', int),
+        help="Keep labels of specific value (specified here) from reference image."
+    )
+```
+
+This works OK, but prevents us from using some of argparse's built-in features. For example, if we want to limit the number of arguments to exactly 2, we can't use `nargs=2` with this `type=list_type` work-around. 
+
+**Note:** [Issue #3605](https://github.com/neuropoly/spinalcordtoolbox/issues/3065) was created to switch to space delimiting. Please revise this section of the internal dev docs when that issue has been addressed.
