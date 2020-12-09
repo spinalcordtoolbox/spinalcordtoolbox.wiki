@@ -21,7 +21,7 @@ if __name__ == '__main__':
 
 A function that runs a number of initialization steps related to `logging`, `Sentry`, and emitting status messages. 
 
-##### `sys.argv[1:]` 
+##### `main(sys.argv[1:])` 
 
 Command-line arguments are explicitly passed to main, rather than implicitly used through `argparse`, because `main` is designed to take arguments.
 
