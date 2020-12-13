@@ -10,8 +10,48 @@ When SCT is installed to a user's system, entry points are created for each CLI 
 
 Each CLI script follows a specific structure, and must contain the following components:
 
+### 1. Setup, description, and attribution
+
+At the very top of the file, we use a commented section to describe the script and provide attribution.
+
+```
+#!/usr/bin/env python
+# -*- coding: utf-8
+#
+# Segmentation of the spinal cord using convolutional neural networks
+#
+# Copyright (c) 2019 Polytechnique Montreal <www.neuro.polymtl.ca>
+# Authors: Bob Dylan
+#
+# About the license: see the file LICENSE.TXT
+```
+
+### 2. Imports
+
+Imports should be grouped by type into one of 3 categories. Each import should also be a separate line.
+
 ```python
-# Located at the very bottom of the script
+# Standard library imports
+import os
+import sys
+import argparse
+
+# Third party imports
+import numpy as np
+import nibabel as nib
+
+# Location application/library specific imports
+from spinalcordtoolbox.utils import Metavar, SmartFormatter, ActionCreateFolder
+from spinalcordtoolbox.image import Image
+```
+
+For standard libraries, DO NOT use, for example, `from package import function` (because of redundant cyclic import in python call). Instead, use `import package` or `import package as pkg`, then use `pkg.path` in code.
+
+### 3. `if __name__ == "__main__"` block
+
+This is located at the very bottom of the file, and should stay minimal, as follows:
+
+```python
 if __name__ == '__main__':
     init_sct()
     main(sys.argv[1:])
@@ -19,11 +59,13 @@ if __name__ == '__main__':
 
 ##### `init_sct` 
 
-A function that runs a number of initialization steps related to `logging`, `Sentry`, and emitting status messages. 
+A function that runs a number of CLI initialization steps related to `logging`, `Sentry`, and emitting status messages. 
 
 ##### `main(sys.argv[1:])` 
 
 Command-line arguments are explicitly passed to main, rather than implicitly used through `argparse`, because `main` is designed to take arguments.
+
+### 4. `main()` function
 
 ```python
 # Located directly above the `if __name__ == "__main__"` block
@@ -70,7 +112,24 @@ SCT uses a few unique settings when we initialize the parser. For an example, he
 
 ##### `SmartFormatter`
 
-This is a custom formatter class which combines functionality from two of argparse's built-in formatters: [`RawTextHelpFormatter`](https://docs.python.org/3/library/argparse.html#argparse.RawTextHelpFormatter) and [`ArgumentDefaultsHelpFormatter`](https://docs.python.org/3/library/argparse.html#argparse.ArgumentDefaultsHelpFormatter)
+This is a custom formatter class which combines functionality from two of argparse's built-in formatters: [`ArgumentDefaultsHelpFormatter`](https://docs.python.org/3/library/argparse.html#argparse.ArgumentDefaultsHelpFormatter) and [`RawTextHelpFormatter`](https://docs.python.org/3/library/argparse.html#argparse.RawTextHelpFormatter).
+
+* `ArgumentsDefaultsHelpFormatter` appends an argument's default value to the end of the help description.
+* `RawTextHelpFormatter` enables the use of the "`R|`" prefix which lets `\n` characters be used as follows:
+
+```python
+    optional.add_argument(
+        '-centerline',
+        choices=('svm', 'cnn', 'viewer', 'file'),
+        default='svm'
+        help="R|Method used for extracting the centerline:\n"
+             " svm: Automatic detection using Support Vector Machine algorithm.\n"
+             " cnn: Automatic detection using Convolutional Neural Network.\n"
+             " viewer: Semi-automatic detection using manual selection of a few points with an interactive viewer "
+             "followed by regularization.\n"
+             " file: Use an existing centerline (use with flag -file_centerline)",
+    )
+```
 
 ##### `add_help=None`
 
