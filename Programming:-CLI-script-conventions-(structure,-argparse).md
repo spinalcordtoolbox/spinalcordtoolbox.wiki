@@ -74,17 +74,7 @@ This is a custom formatter class which combines functionality from two of argpar
 
 ##### `add_help=None`
 
-This workaround is necessary because we're forced to use [manual argument groups](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming:-Argparse-in-CLI-scripts#argument-groups). By specifying this, we can later manually add the help to the `OPTIONAL` argument group as follows:
-
-```python
-    optional = parser.add_argument_group("\nOPTIONAL ARGUMENTS")
-    optional.add_argument(
-        "-h",
-        "--help",
-        action="help",
-        help="Show this help message and exit."
-    )
-```
+This workaround is necessary because we're forced to use [manual argument groups](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming:-Argparse-in-CLI-scripts#argument-groups). By specifying this, we can later manually add the help to the `OPTIONAL` argument group. See the [Argument Groups](#argument-groups) section of this Wiki page for more information.
 
 ##### `prog=os.path.basename(__file__).strip(".py")`
 
@@ -111,6 +101,24 @@ We follow the following convention based on the [discussion here](https://github
 Because we use a dash for all of our arguments, `argparse` thinks we want _all_ of our arguments to be optional, even when we set `required=True`. This is a known quirk of argparse, and is discussed further in [this PR comment thread](https://github.com/neuropoly/spinalcordtoolbox/pull/2819#discussion_r476115503).
 
 This means we have to manually group arguments into `MANDATORY` and `OPTIONAL` argument groups, rather than let `argparse` do it for us. See [this StackOverflow discussion](https://stackoverflow.com/questions/24180527/argparse-required-arguments-listed-under-optional-arguments) for more details.
+
+```python
+    mandatory = parser.add_argument_group("\nMANDATORY ARGUMENTS")
+    mandatory.add_argument(
+        '-i',
+        required=True,
+        help="Input image. Example: t1.nii.gz",
+        metavar=Metavar.file,
+    )
+
+    optional = parser.add_argument_group("\nOPTIONAL ARGUMENTS")
+    optional.add_argument(
+        '-h',
+        '--help',
+        action="help",
+        help="Show this help message and exit."
+    )
+```
 
 ### Typical argument names across all of our scripts
 
