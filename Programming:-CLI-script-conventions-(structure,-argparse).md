@@ -133,7 +133,7 @@ This is a custom formatter class which combines functionality from two of argpar
 
 ##### `add_help=None`
 
-This workaround is necessary because we're forced to use [manual argument groups](#argument-groups). By specifying this, we can later manually add the help to the `OPTIONAL` argument group. If we did neither, then `-h` wouldn't show up in the proper location.
+This workaround is necessary because we're forced to use [manual argument groups](#argument-groups). By specifying this, we can later manually add the help to the `OPTIONAL` argument group. If we instead left `add_help` as default, then `-h` would show up in its own argument group, rather than with the `OPTIONAL` argument group.
 
 ##### `prog=os.path.basename(__file__).strip(".py")`
 
