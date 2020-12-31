@@ -15,6 +15,7 @@
     * [Logging](./Programming%3A-Logging)
     * [Moving away from pyplot](./Programming%3A-Moving-away-from-pyplot)
     * [Moving away from sct.run](./Programming%3A-Moving-away-from-sct.run)
+    * [Shell scripts (install_sct, .ci.sh, .travis.sh)](./Programming%3A-Shell-scripts-(install_sct,-.ci.sh,-.travis.sh))
     * [Single or double quotes](./Programming%3A-Single-or-double-quotes)
     * [Tests](./Programming%3A-Tests)
     * [Useful file tools in Python](./Programming%3A-Useful-file-tools-in-Python)
