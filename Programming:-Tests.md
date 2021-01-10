@@ -13,6 +13,7 @@ Below are some general recommendations that apply to all kinds of tests:
 * Use the built-in pytest fixture [`tmp_path`](https://docs.pytest.org/en/stable/reference.html#std-fixture-tmp_path) as an output folder. This ensures that no new files are left behind by your tests. Ideally, the test data directory (`sct_testing_data/`) should be left in the same state it was in prior to the test. 
 * Use logging in tests (don't print).
 * It is a good idea to test the `pass` case and the `fail` case as well.
+* Try not to repeat yourself. If you're using the same setup/initialization steps across multiple tests, consider grouping them into a [fixture](https://docs.pytest.org/en/stable/fixture.html).
 
 
 
@@ -33,7 +34,6 @@ Functional tests exist in the `unit_testing/cli/` folder, and are grouped by scr
 For the newer tests, please follow these guidelines:
 
 * Call the CLI script using `sct_function.main(args)` instead of using `subprocess`/`sct.run`. This allows things like `pytest.raises` to be used if [checking for an expected exception.](https://docs.pytest.org/en/stable/assert.html#assertions-about-expected-exceptions)
-* Shared initialization/setup logic should be implemented [in a fixture](https://docs.pytest.org/en/stable/fixture.html).
 * Should make a best effort at testing the main functionalities provided by the `sct_function`.
 * Should not call logic from another `sct_function`. That would be a higher-level functional test (TBD where to put? perhaps `unit_testing/meta/${meta_test_name}.py`?)
 
