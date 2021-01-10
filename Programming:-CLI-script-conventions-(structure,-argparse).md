@@ -4,11 +4,9 @@ CLI scripts are located in `spinalcordtoolbox/scripts`. Each script is a tool bu
 
 When SCT is installed to a user's system, entry points are created for each CLI script, and the scripts are added to the user's `$PATH`. This way, each script can be called from the terminal by name (e.g. `sct_deepseg.py` is called using the `sct_deepseg` command).
 
-## Structure
-
 Each CLI script follows a specific structure, and must contain the following components:
 
-### 1. Setup, description, and attribution
+## 1. Setup, description, and attribution
 
 At the very top of the file, we use a commented section to describe the script and provide attribution.
 
@@ -24,7 +22,7 @@ At the very top of the file, we use a commented section to describe the script a
 # About the license: see the file LICENSE.TXT
 ```
 
-### 2. Imports
+## 2. Imports
 
 Imports should be grouped by type into one of 3 categories. Each import should also be a separate line.
 
@@ -45,7 +43,7 @@ from spinalcordtoolbox.image import Image
 
 For standard libraries, DO NOT use, for example, `from package import function` (because of redundant cyclic import in python call). Instead, use `import package` or `import package as pkg`, then use `pkg.path` in code.
 
-### 3. `if __name__ == "__main__"` block
+## 3. `if __name__ == "__main__"` block
 
 This is located at the very bottom of the file, and should stay minimal, as follows:
 
@@ -63,7 +61,7 @@ A function that runs a number of CLI initialization steps related to `logging`, 
 
 Command-line arguments are explicitly passed to main, rather than implicitly used through `argparse`, because `main` is designed to take arguments.
 
-### 4. `main()` function
+## 4. `main()` function
 
 ```python
 # Located directly above the `if __name__ == "__main__"` block
@@ -91,9 +89,9 @@ The global logging level is set here using the `-v` argument. The `set_global_lo
 
 Some SCT scripts use a `Param` object to store default values, and to group and pass parameters needed for specific image processing operations.
 
-## Argparse conventions
+## 5. `get_parser()`
 
-The conventions below apply to the `get_parser()` function present in each CLI script.
+`get_parser()` is a function used to set up an `ArgumentParser` object for parsing CLI arguments. Please refer to the conventions below when setting up your parser:
 
 ### Argparse initialization
 
