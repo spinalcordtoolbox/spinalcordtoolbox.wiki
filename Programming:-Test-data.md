@@ -8,10 +8,14 @@ This page is about choosing input data for test functions. For writing the test 
 
 Currently, dummy test data can be found in several places:
 
-* Functions inside `spinalcordtoolbox/testing/create_test_data.py`: Used by `test_math.py`, `test_centerline.py`, and `test_deepseg_sc.py`.
-* Fixtures inside test modules, e.g. `unit_testing/test_image.py`, `unit_testing/test_reports.py`, etc.: Used on a per-module based.
+* Functions inside `spinalcordtoolbox/testing/create_test_data.py`
+    * Check this first to see if you can import and re-use any of the dummy functions for your tests.
+    * Used by `unit_testing/test_math.py`, `unit_testing/test_centerline.py`, and `unit_testing/test_deepseg_sc.py`.
+* Fixtures inside test modules
+    * Used on a per-module basis, e.g. in `unit_testing/test_image.py`, `unit_testing/test_reports.py`.
+    * Create new fixtures for your test module only if you know they can't be re-used.
 
-Check `create_test_data.py` first to see if you can re-use any of the dummy functions in that script. If not, then create fixtures for your test module. For example:
+Here is an example of a dummy data fixture:
 
 ```python
 @pytest.fixture
