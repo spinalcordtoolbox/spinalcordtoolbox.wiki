@@ -6,4 +6,4 @@ This page is about choosing input data for test functions. For writing the test 
 
 ### Dummy data
 
-### Using data fixtures with parametrization
+### Parametrization
