@@ -31,7 +31,7 @@ def fake_3dimage_custom(data):
 
 This folder is downloaded at the start of each test session using a session-scoped Pytest fixture inside `conftest.py`. It contains MRI images for several different modalities/contrasts (`t1`, `t2`, `dmri`, etc.). It also contains processed versions of these images (segmented spinal cords, labeled spinal cords, etc.) so that you don't have to run time-consuming SCT CLI commands to setup your test data.
 
-Real anatomical data is useful for creating realistic usage conditions. In many cases, however, these images are overkill for testing specific functions. As well, the testing data is maintained in a separate repository (https://github.com/sct-data/sct_testing_data/), so changes there require us to remember to update the corresponding tests, which carries a risk of regressions. For these reasons, when possible, you should use dummy data for your specific test functions.
+Real anatomical data is useful for creating realistic usage conditions. In many cases, however, these images are overkill for testing specific functions. As well, the testing data is maintained in [a separate repository](https://github.com/sct-data/sct_testing_data/), so changes there require us to remember to update the corresponding tests, which carries a risk of regressions. For these reasons, when possible, you should use [**dummy data**](#dummy-data) for your specific test functions.
 
 ### Parametrization
 
