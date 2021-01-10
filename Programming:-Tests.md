@@ -1,6 +1,10 @@
-# Writing SCT tests
+# Writing tests for SCT
 
 We use `pytest` to verify that `spinalcordtoolbox` is working correctly. SCT has two main types of tests: [**Unit Tests**](#unit-tests), which test functions in SCT's Python API, and [**Functional Tests**](#functional-tests), which test SCT's CLI scripts.
+
+For instructions on how to run the test suite, refer to the **[Testing your contribution](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing%3A-Testing-your-contribution)** Wiki page.
+
+## General recommendations
 
 Below are some general recommendations that apply to all kinds of tests:
 
@@ -9,7 +13,7 @@ Below are some general recommendations that apply to all kinds of tests:
 * Use logging in tests (don't print).
 * It is a good idea to test the `pass` case and the `fail` case as well.
 
-For instructions on how to run the test suite, refer to the **[Testing your contribution](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing%3A-Testing-your-contribution)** Wiki page.
+
 
 ## Unit tests
 
@@ -52,6 +56,9 @@ def test_sct_deepseg_sc_backwards_compat(script_runner):
 
 These tests should be gradually phased out. The guidelines below are preserved for reference to explain design choices made for those tests.
 
+<details>
+<summary><b>Hidden, click to show</b></summary>
+
 > The function that runs the test is called `sct_testing`. It calls a test script called `test_myfunction`. For example, the test for > `sct_propseg` is called `test_sct_propseg.py`. All test functions are located under `$SCT_DIR/testing`.
 > A test function has at least:
 > - `init()` --> defines default arguments
@@ -72,4 +79,4 @@ These tests should be gradually phased out. The guidelines below are preserved f
 > status=1,256,512,... --> crash
 > status=99 --> integrity fail
 > ~~~
-
+</details>
