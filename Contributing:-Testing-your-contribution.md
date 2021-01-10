@@ -5,10 +5,16 @@
 Unit tests and functional tests are run using `pytest`. They are run as part of SCT's continuous integration builds. If you would like to test locally, however, you can simply activate the sct `venv` and run `pytest`:
 
 ``` bash
+# Setup environment
 cd $SCT_DIR
 source python/etc/profile.d/conda.sh
 conda activate venv_sct
+
+# Run all of the tests
 pytest . 
+
+# Run only one test module
+pytest unit_testing/cli/test_cli_sct_deepseg.py
 ```
 
 ### batch_processing.sh
