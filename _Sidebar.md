@@ -17,6 +17,7 @@
     * [Moving away from sct.run](./Programming%3A-Moving-away-from-sct.run)
     * [Shell scripts (install_sct, .ci.sh, .travis.sh)](./Programming%3A-Shell-scripts-(install_sct,-.ci.sh,-.travis.sh))
     * [Single or double quotes](./Programming%3A-Single-or-double-quotes)
+    * [Test data](./Programming%3A-Test-data)
     * [Tests](./Programming%3A-Tests)
     * [Useful file tools in Python](./Programming%3A-Useful-file-tools-in-Python)
     * [Variables](./Programming%3A-Variables)
