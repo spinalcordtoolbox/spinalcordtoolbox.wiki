@@ -1,6 +1,6 @@
 # Writing SCT tests
 
-We use `pytest` to verify that `spinalcordtoolbox` is working correctly. SCT has two main types of tests: [**Unit Tests**](unit-tests), which test functions in SCT's Python API, and [**Functional Tests**](functional-tests), which test SCT's CLI scripts.
+We use `pytest` to verify that `spinalcordtoolbox` is working correctly. SCT has two main types of tests: [**Unit Tests**](#unit-tests), which test functions in SCT's Python API, and [**Functional Tests**](#functional-tests), which test SCT's CLI scripts.
 
 Below are some general recommendations that apply to all kinds of tests:
 
