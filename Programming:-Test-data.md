@@ -1,10 +1,8 @@
-# Test data
-
 > **Note:** The organization and usage of test data is currently an active point of discussion in [**Issue #3136**](https://github.com/neuropoly/spinalcordtoolbox/issues/3136).
 
 This page is about choosing input data for test functions. For writing the test functions themselves, please refer to the [**Tests**](programming%3A-tests) page.
 
-### Dummy data
+## Dummy data
 
 Currently, dummy test data can be found in several places:
 
@@ -27,13 +25,13 @@ def fake_3dimage_custom(data):
 ```
 
 
-### Real anatomical data: `sct_testing_data/`
+## Real anatomical data: `sct_testing_data/`
 
 This folder is downloaded at the start of each test session using a session-scoped Pytest fixture inside `conftest.py`. It contains MRI images for several different modalities/contrasts (`t1`, `t2`, `dmri`, etc.). It also contains processed versions of these images (segmented spinal cords, labeled spinal cords, etc.) so that you don't have to run time-consuming SCT CLI commands to setup your test data.
 
 Real anatomical data is useful for creating realistic usage conditions. In many cases, however, these images are overkill for testing specific functions. As well, the testing data is maintained in [a separate repository](https://github.com/sct-data/sct_testing_data/), so changes there require us to remember to update the corresponding tests, which carries a risk of regressions. For these reasons, when possible, you should use [**dummy data**](#dummy-data) for your specific test functions.
 
-### Parametrization
+## Parametrization
 
 Parametrization is defining multiple sets of arguments for a single test, and is a compact way of producing multiple test cases for a single test function. Typically, the `@pytest.mark.parametrize` decorator would be used to parametrize test functions. However, it has a big limitation: parametrization can't be used with fixtures. (https://github.com/pytest-dev/pytest/issues/349) 
 
