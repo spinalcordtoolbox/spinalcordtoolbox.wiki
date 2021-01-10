@@ -15,7 +15,7 @@ For instructions on how to run the test suite, refer to the **[Testing your cont
 
 Unit tests exist in the `unit_testing/` directory, and are grouped by module into test files called `test_${module}.py`. They test individual modules/functions in the `spinalcordtoolbox` Python API, or isolated functions in CLI scripts (but not the full script).
 
-Tests are written and run using `pytest`. 
+For tests, please follow these guidelines:
 
 - Unit tests should aim to be simple and specific.
 - Unit tests should aim to avoid coupling/interdependence.
@@ -25,7 +25,7 @@ Tests are written and run using `pytest`.
 
 ## Functional tests
 
-These tests exist in the `unit_testing/cli/` folder. As new tests are written, they should gradually phase out the old functional tests (see the section below). So, double-check the `testing/` folder for redundancy between old and new tests, and remove older tests when possible. 
+These tests exist in the `unit_testing/cli/` folder, and are grouped by script into test files called `sct_cli_${sct_function}.py`. As new tests are written, they should gradually phase out the [**Old functional tests**](#old-functional-tests-sct_testing). So, double-check the `testing/` folder for redundancy between old and new tests, and remove older tests when possible. 
 
 For the newer tests, please follow these guidelines:
 
