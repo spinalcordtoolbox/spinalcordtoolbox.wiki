@@ -1,5 +1,7 @@
 # Testing your contribution using existing SCT tests
 
+This page is about running SCT's test suite. If you would like to write new tests for SCT, please refer to the **[Tests](tests)** Wiki page.
+
 ### Unit/functional tests
 
 Unit tests and functional tests are run using `pytest`. They are run as part of SCT's continuous integration builds. If you would like to test locally, however, you can simply activate the sct `venv` and run `pytest`:
@@ -34,7 +36,3 @@ To change the default shell for testing purpose, use the following command (exam
 ```bash
 chsh -s /bin/tcsh
 ```
-
-# Writing new SCT tests for your contribution
-
-Please refer to the [Programming: Tests](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Tests) page of the developer Wiki for guidelines on writing new tests.
