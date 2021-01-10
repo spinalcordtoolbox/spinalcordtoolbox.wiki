@@ -36,5 +36,5 @@ from spinalcordtoolbox.image import Image
 
 Or alternatively:
 ```python
-import spinalcordtoolbox.image as image
+import spinalcordtoolbox.image as sct_image
 ```
