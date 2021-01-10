@@ -25,7 +25,6 @@ For tests, please follow these guidelines:
 - Unit tests should aim to be simple and specific.
 - Unit tests should aim to avoid coupling/interdependence.
 - Unit tests should not cause unexpected side effects (modify an input file, create unwanted artefacts on the filesystem, etc).
-- It is preferable to generate input data instead of relying on external input data where possible. This avoids regressions caused by the external data changing without the test being updated.
 
 ## Functional tests
 
