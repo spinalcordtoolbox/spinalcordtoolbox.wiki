@@ -9,7 +9,7 @@ For instructions on how to run the test suite, refer to the **[Testing your cont
 Below are some general recommendations that apply to all kinds of tests:
 
 * For input data, you can use real anatomical data from `sct_testing_data/`, or create dummy data using a Pytest fixture. For more information, refer to the **[Test data](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming:-Test-data)** Wiki page.
-* [**Parametrization**](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming:-Test-data#parametrization) can be used to repeat tests for different test cases.
+* [**Parametrization**](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming:-Test-data#parametrization) can be used to repeat tests across multiple different test cases.
 * Use the built-in pytest fixture [`tmp_path`](https://docs.pytest.org/en/stable/reference.html#std-fixture-tmp_path) as an output folder. This ensures that no new files are left behind by your tests. Ideally, the test data directory (`sct_testing_data/`) should be left in the same state it was in prior to the test. 
 * Use logging in tests (don't print).
 * It is a good idea to test the `pass` case and the `fail` case as well.
