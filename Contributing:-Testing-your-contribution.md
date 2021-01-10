@@ -1,6 +1,6 @@
 # Testing your contribution using existing SCT tests
 
-This page is about running SCT's test suite. If you would like to write new tests for SCT, please refer to the **[Tests](tests)** Wiki page.
+This page is about running SCT's test suite. If you would like to write new tests for SCT, please refer to the **[Tests](Programming%3A-Tests)** Wiki page.
 
 ### Unit/functional tests
 
