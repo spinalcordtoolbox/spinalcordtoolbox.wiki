@@ -9,6 +9,7 @@ For instructions on how to run the test suite, refer to the **[Testing your cont
 Below are some general recommendations that apply to all kinds of tests:
 
 * For input data, you can use real anatomical data from `sct_testing_data/`, or create dummy data using a Pytest fixture. For more information, refer to the **[Test data](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming:-Test-data)** Wiki page.
+* [Parametrization](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming:-Test-data#parametrization) can be used to repeat tests for different test cases.
 * Use the built-in pytest fixture [`tmp_path`](https://docs.pytest.org/en/stable/reference.html#std-fixture-tmp_path) as an output folder. This ensures that no new files are left behind by your tests. Ideally, the test data directory (`sct_testing_data/`) should be left in the same state it was in prior to the test. 
 * Use logging in tests (don't print).
 * It is a good idea to test the `pass` case and the `fail` case as well.
@@ -25,7 +26,6 @@ For tests, please follow these guidelines:
 - Unit tests should aim to avoid coupling/interdependence.
 - Unit tests should not cause unexpected side effects (modify an input file, create unwanted artefacts on the filesystem, etc).
 - It is preferable to generate input data instead of relying on external input data where possible. This avoids regressions caused by the external data changing without the test being updated.
-- It is a good idea to [parameterize tests](https://docs.pytest.org/en/stable/parametrize.html).
 
 ## Functional tests
 
@@ -35,7 +35,6 @@ For the newer tests, please follow these guidelines:
 
 * Call the CLI script using `sct_function.main(args)` instead of using `subprocess`/`sct.run`. This allows things like `pytest.raises` to be used if [checking for an expected exception.](https://docs.pytest.org/en/stable/assert.html#assertions-about-expected-exceptions)
 * Shared initialization/setup logic should be implemented [in a fixture](https://docs.pytest.org/en/stable/fixture.html).
-* Sets of `(input_data/expected_results)` can be passed to the functional test via [parameterization](https://docs.pytest.org/en/stable/parametrize.html).
 * Should make a best effort at testing the main functionalities provided by the `sct_function`.
 * Should not call logic from another `sct_function`. That would be a higher-level functional test (TBD where to put? perhaps `unit_testing/meta/${meta_test_name}.py`?)
 
