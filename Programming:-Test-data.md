@@ -13,7 +13,6 @@ Currently, dummy test data can be found in several places:
     * Used by `unit_testing/test_math.py`, `unit_testing/test_centerline.py`, and `unit_testing/test_deepseg_sc.py`.
 * Fixtures inside test modules
     * Used on a per-module basis, e.g. in `unit_testing/test_image.py`, `unit_testing/test_reports.py`.
-    * Create new fixtures for your test module only if you know they can't be re-used.
 
 Here is an example of a dummy data fixture:
 
