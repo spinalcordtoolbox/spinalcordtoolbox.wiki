@@ -1,6 +1,6 @@
 > **Note:** The organization and usage of test data is currently an active point of discussion in [**Issue #3136**](https://github.com/neuropoly/spinalcordtoolbox/issues/3136).
 
-This page is about choosing input data for test functions. For writing the test functions themselves, please refer to the [**Tests**](programming%3A-tests) page.
+This page is about choosing input data when writing test functions. Guidelines for writing the test functions themselves can be found on the [**Tests**](programming%3A-tests) Wiki page.
 
 ## Dummy data
 
