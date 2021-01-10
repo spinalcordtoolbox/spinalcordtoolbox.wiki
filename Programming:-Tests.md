@@ -33,8 +33,7 @@ These tests exist in the `unit_testing/cli/` folder, and are grouped by script i
 
 For the newer tests, please follow these guidelines:
 
-* Should be written in `unit_testing/cli/sct_cli_${sct_function}.py`
-* Should call the script using `sct_function.main(args)` instead of using `subprocess`/`sct.run`. This allows things like `pytest.raises` to be used if [checking for an expected exception.](https://docs.pytest.org/en/stable/assert.html#assertions-about-expected-exceptions)
+* Call the CLI script using `sct_function.main(args)` instead of using `subprocess`/`sct.run`. This allows things like `pytest.raises` to be used if [checking for an expected exception.](https://docs.pytest.org/en/stable/assert.html#assertions-about-expected-exceptions)
 * Shared initialization/setup logic should be implemented [in a fixture](https://docs.pytest.org/en/stable/fixture.html).
 * Sets of `(input_data/expected_results)` can be passed to the functional test via [parameterization](https://docs.pytest.org/en/stable/parametrize.html).
 * Should make a best effort at testing the main functionalities provided by the `sct_function`.
