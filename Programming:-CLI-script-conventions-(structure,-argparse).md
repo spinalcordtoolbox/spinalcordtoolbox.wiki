@@ -6,6 +6,12 @@ When SCT is installed to a user's system, entry points are created for each CLI 
 
 Each CLI script follows a specific structure, and must contain the following components:
 
+1. [Setup, description, and attribution](#1-setup-description-and-attribution)
+2. [Imports](#2-imports)
+3. [`if __name__ == "__main__"` block](#3-if-__name__--__main__-block)
+4. [`main()` function](#4-main-function)
+5. [`get_parser()`: Argparse conventions](#5-get_parser)
+
 ## 1. Setup, description, and attribution
 
 At the very top of the file, we use a commented section to describe the script and provide attribution.
