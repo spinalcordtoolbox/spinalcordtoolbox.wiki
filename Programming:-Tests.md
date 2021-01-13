@@ -2,6 +2,7 @@ We use `pytest` to verify that `spinalcordtoolbox` is working correctly. SCT has
 
 For instructions on how to run the test suite, refer to the **[Testing your contribution](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing%3A-Testing-your-contribution)** Wiki page.
 
+
 ## General recommendations
 
 Below are some general recommendations that apply to all kinds of tests:
@@ -14,7 +15,6 @@ Below are some general recommendations that apply to all kinds of tests:
 * Try not to repeat yourself. If you're using the same setup/initialization steps across multiple tests, consider grouping them into a [fixture](https://docs.pytest.org/en/stable/fixture.html).
 
 
-
 ## Unit tests
 
 Unit tests exist in the `unit_testing/` directory, and are grouped by module into test files called `test_${module}.py`. They test individual modules/functions in the `spinalcordtoolbox` Python API, or isolated functions in CLI scripts (but not the full script).
@@ -25,6 +25,7 @@ For tests, please follow these guidelines:
 - Unit tests should aim to avoid coupling/interdependence.
 - Unit tests should not cause unexpected side effects (modify an input file, create unwanted artefacts on the filesystem, etc).
 
+
 ## Functional tests
 
 Functional tests exist in the `unit_testing/cli/` folder, and are grouped by script into test files called `sct_cli_${sct_function}.py`. As new tests are written, they should gradually phase out the [**Old functional tests**](#old-functional-tests-sct_testing). So, double-check the `testing/` folder for redundancy between old and new tests, and remove older tests when possible. 
@@ -34,6 +35,20 @@ For the newer tests, please follow these guidelines:
 * Call the CLI script using `sct_function.main(args)` instead of using `subprocess`/`sct.run`. This allows things like `pytest.raises` to be used if [checking for an expected exception.](https://docs.pytest.org/en/stable/assert.html#assertions-about-expected-exceptions)
 * Should make a best effort at testing the main functionalities provided by the `sct_function`.
 * Should not call logic from another `sct_function`. That would be a higher-level functional test (TBD where to put? perhaps `unit_testing/meta/${meta_test_name}.py`?)
+
+
+## Running tests locally
+
+Before running test locally you need to activate SCT's conda environment:
+```bash
+source $SCT_DIR/python/etc/profile.d/conda.sh 
+conda activate venv_sct
+```
+
+And then run pytest
+```
+pytest $SCT_DIR/unit_testing
+```
 
 #### Old functional tests: `sct_testing`
 
