@@ -33,6 +33,8 @@ Real anatomical data is useful for creating realistic usage conditions. In many 
 
 ## Parametrization
 
+**Note:** This section is pending based on [Pull Request #3152](https://github.com/neuropoly/spinalcordtoolbox/pull/3152). Don't actually look at this yet! Focus on the sections above. :sweat_smile: 
+
 Parametrization involves defining multiple sets of arguments for a single test, and is a compact way of producing multiple test cases for a single test function. Typically, the `@pytest.mark.parametrize` decorator would be used to parametrize test functions. However, it has a big limitation: parametrization can't be used with fixtures. (https://github.com/pytest-dev/pytest/issues/349) 
 
 To fix this, we use `@parametrize` from the [`pytest_cases`](https://smarie.github.io/python-pytest-cases/#why-pytest-cases) plugin instead. Example usage can be seen below:
