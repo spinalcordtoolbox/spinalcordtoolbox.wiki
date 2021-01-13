@@ -31,9 +31,7 @@ This folder is downloaded at the start of each test session using a session-scop
 
 Real anatomical data is useful for creating realistic usage conditions. In many cases, however, these images are overkill for testing specific functions. As well, the testing data is maintained in [a separate repository](https://github.com/sct-data/sct_testing_data/), so changes there require us to remember to update the corresponding tests, which carries a risk of regressions. For these reasons, when possible, you should use [**dummy data**](#dummy-data) for your specific test functions.
 
-## Parametrization
-
-**Note:** This section is pending based on [Pull Request #3152](https://github.com/neuropoly/spinalcordtoolbox/pull/3152). Don't actually look at this yet! Focus on the sections above. :sweat_smile: 
+## (The section below is pending based on [Pull Request #3152](https://github.com/neuropoly/spinalcordtoolbox/pull/3152). Don't actually follow this yet! Focus on the sections above. :sweat_smile:)
 
 Parametrization involves defining multiple sets of arguments for a single test, and is a compact way of producing multiple test cases for a single test function. Typically, the `@pytest.mark.parametrize` decorator would be used to parametrize test functions. However, it has a big limitation: parametrization can't be used with fixtures. (https://github.com/pytest-dev/pytest/issues/349) 
 
