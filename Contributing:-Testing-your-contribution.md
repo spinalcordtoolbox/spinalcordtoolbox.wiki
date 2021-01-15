@@ -41,7 +41,7 @@ addopts = --verbose -p no:xdist
 python_files = unit_testing/test_*.py unit_testing/cli/test_*.py
 ``` 
 
-You may want to also add this new `pytest.ini` file to your local project-scoped gitigore file ([`/.git/info/exclude`](https://git-scm.com/docs/gitignore#_description)) so that you don't accidentally commit it.
+You may want to also add this new `pytest.ini` file to your local project-scoped gitignore file ([`/.git/info/exclude`](https://git-scm.com/docs/gitignore#_description)) so that you don't accidentally commit it.
 
 ## `batch_processing.sh`
 
