@@ -31,12 +31,12 @@ There are a few ways you can get around this locally:
 ```ini
 # pytest.ini
 #
-# This file overrides 'setup.cfg'. It includes an edit that disables pytest-xdist locally. 
+# This file overrides '/setup.cfg'. It includes an edit that disables pytest-xdist locally. 
 # This is to work around pytest-xdist's stdout issue: 
 #     https://github.com/pytest-dev/pytest/issues/1693#issuecomment-233282644
 
 [pytest]
-# Tweak to addopts: Add "-p no:xdist" and remove "--numprocesses auto --dist=loadscope" 
+# Tweak to setup.cfg's 'addopts': Add "-p no:xdist" and remove "--numprocesses auto --dist=loadscope" 
 addopts = --verbose -p no:xdist
 python_files = unit_testing/test_*.py unit_testing/cli/test_*.py
 ``` 
