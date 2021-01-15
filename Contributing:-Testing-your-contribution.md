@@ -31,7 +31,7 @@ If you want to get around this locally, there are a few things you can do:
 ```ini
 # pytest.ini
 #
-# This file overrides '/setup.cfg'. It includes an edit that disables pytest-xdist locally. 
+# This file overrides '/setup.cfg' locally. It includes an edit that disable the pytest-xdist plugin. 
 # This is to work around pytest-xdist's stdout issue: 
 #     https://github.com/pytest-dev/pytest/issues/1693#issuecomment-233282644
 
