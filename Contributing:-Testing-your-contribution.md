@@ -26,7 +26,7 @@ We use the `pytest-xdist` plugin to enable parallelization for our test suite. H
 If you want to get around this locally, there are a few things you can do: 
 
 1. If you need to quickly print something, use `logging.warning`, which prints to `stderr` instead.
-2. Disable `pytest-xdist` locally by creating a `pytest.ini` file in SCT's root directory, containing the following:
+2. For a more permanent solution, you can disable `pytest-xdist` locally by creating a `pytest.ini` file in SCT's root directory, containing the following:
 
 ```ini
 # pytest.ini
