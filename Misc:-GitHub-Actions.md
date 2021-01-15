@@ -1,0 +1,1 @@
+TODO for @joshuacwnewton: Write summary of gotchas/tricks discovered in [**Issue #3071**](https://github.com/neuropoly/spinalcordtoolbox/issues/3071) and [**Pull Request #3125**](https://github.com/neuropoly/spinalcordtoolbox/pull/3125).
