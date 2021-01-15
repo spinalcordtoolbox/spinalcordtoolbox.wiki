@@ -23,7 +23,7 @@ pytest unit_testing/cli/test_cli_sct_deepseg.py
 
 We use the `pytest-xdist` plugin to enable parallelization for our test suite. However, by design [`pytest-xdist` uses `stdin`/`stdout` to control execution](https://github.com/pytest-dev/pytest/issues/1693#issuecomment-233282644). This means we [cannot view the output of `stdout`](https://stackoverflow.com/a/46111048), which prevents us from using the [`-s`](https://stackoverflow.com/a/14414325) and [`-r`](https://stackoverflow.com/a/59156707) pytest options.
 
-There are a few ways you can get around this locally: 
+If you want to get around this locally, there are a few things you can do: 
 
 1. If you need to quickly print something, use `logging.warning`, which prints to `stderr` instead.
 2. Disable `pytest-xdist` locally by creating a `pytest.ini` file in SCT's root directory, containing the following:
@@ -40,6 +40,8 @@ There are a few ways you can get around this locally:
 addopts = --verbose -p no:xdist
 python_files = unit_testing/test_*.py unit_testing/cli/test_*.py
 ``` 
+
+You may want to also add this new `pytest.ini` file to your local project-scoped gitigore file ([`/.git/info/exclude`](https://git-scm.com/docs/gitignore#_description)) so that you don't accidentally commit it.
 
 ## `batch_processing.sh`
 
