@@ -101,16 +101,9 @@ Some SCT scripts use a `Param` object to store default values, and to group and 
 
 ### Argparse initialization
 
-SCT uses a few unique settings when we initialize the parser. For an example, here is the parser for `sct_warp_template.py`:
+SCT uses a few unique settings when we initialize the parser. So, we have grouped these settings into [`SCTArgumentParser`](https://github.com/neuropoly/spinalcordtoolbox/blob/9dec9dfd0d37c64c337008c30d0a301a422cf230/spinalcordtoolbox/utils/shell.py#L102-L140), which subclasses `argparse.ArgumentParser` and overrides the default values for configuration parameters. 
 
-```python
-    parser = argparse.ArgumentParser(
-        description="This function warps the template and all atlases to a destination image.",
-        formatter_class=SmartFormatter,
-        add_help=None,
-        prog=os.path.basename(__file__).strip(".py")
-    )
-```
+Below are descriptions of the changes made:
 
 ##### `SmartFormatter`
 
