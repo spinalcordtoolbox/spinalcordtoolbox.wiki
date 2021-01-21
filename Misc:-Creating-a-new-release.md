@@ -1,7 +1,7 @@
 ### Checklist for creating a new release
 
-- Make sure to create a **milestone** for the new release and to include it in all relevant PRs.
-- Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct.
+- Make sure to create a **milestone** for the new release and to include it in all relevant PRs. ([Helpful search filter](https://github.com/neuropoly/spinalcordtoolbox/pulls?q=is%3Apr+is%3Amerged+no%3Amilestone+merged%3A%3E%3D2020-11-13))
+- Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct. ([Helpful search filter](https://github.com/neuropoly/spinalcordtoolbox/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2020-11-13+))
 - Start off from latest master branch: `git checkout master; git pull`
 - Create and switch to temp branch: `git checkout -b jca/vX.Y.Z`
 - `git clean -xdf`: Gets rid of all the files that are not part of the git repos, incl. the ones in .gitignore (that's the "x" flag), so we get a "clean" build.
