@@ -19,7 +19,7 @@ pytest .
 pytest unit_testing/cli/test_cli_sct_deepseg.py
 ```
 
-Entries within [`setup.cfg`](https://github.com/neuropoly/spinalcordtoolbox/blob/master/setup.cfg) file define which `pytest` settings are included by default. At time of writing, these are:
+Entries within [`setup.cfg`](https://github.com/neuropoly/spinalcordtoolbox/blob/master/setup.cfg) file define which `pytest` settings are applied by default. At time of writing, these are:
 
 ```ini
 [tool:pytest]
