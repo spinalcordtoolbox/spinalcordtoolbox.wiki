@@ -19,6 +19,14 @@ pytest .
 pytest unit_testing/cli/test_cli_sct_deepseg.py
 ```
 
+Entries within [`setup.cfg`](https://github.com/neuropoly/spinalcordtoolbox/blob/master/setup.cfg) file define which `pytest` settings are included by default. At time of writing, these are:
+
+```ini
+[tool:pytest]
+addopts = --verbose --numprocesses auto --dist=loadscope
+python_files = unit_testing/test_*.py unit_testing/cli/test_*.py
+```
+
 ### Accessing stdout during testing
 
 We use the `pytest-xdist` plugin to enable parallelization for our test suite. However, by design [`pytest-xdist` uses `stdin`/`stdout` to control execution](https://github.com/pytest-dev/pytest/issues/1693#issuecomment-233282644). This means we [cannot view the output of `stdout`](https://stackoverflow.com/a/46111048), which prevents us from using the [`-s`](https://stackoverflow.com/a/14414325) and [`-r`](https://stackoverflow.com/a/59156707) pytest options.
