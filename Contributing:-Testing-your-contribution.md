@@ -29,7 +29,7 @@ addopts = --verbose
 python_files = unit_testing/test_*.py unit_testing/cli/test_*.py
 ```
 
-You can override these settings locally by using a `pytest.ini` file instead, which takes precedence over `setup.cfg`.
+You can override these settings locally by adding a separate [`pytest.ini`](https://docs.pytest.org/en/stable/customize.html#pytest-ini) file (same syntax). This takes precedence over `setup.cfg`.
 
 ### A note about parallelization
 
