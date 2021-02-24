@@ -29,6 +29,8 @@ addopts = --verbose
 python_files = unit_testing/test_*.py unit_testing/cli/test_*.py
 ```
 
+You can override these settings locally by using a `pytest.ini` file instead, which takes precedence over `setup.cfg`.
+
 ### A note about parallelization
 
 SCT does not currently use parallelization for tests. `pytest-xdist` was used for several months, however its downsides outweighed its benefits, so it was removed. (See [PR #3212](https://github.com/neuropoly/spinalcordtoolbox/pull/3212) for more context.)
