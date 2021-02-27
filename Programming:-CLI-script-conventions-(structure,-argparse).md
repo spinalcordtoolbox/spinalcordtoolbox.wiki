@@ -107,7 +107,7 @@ The remainder of `main()` then uses the arguments to performing file I/O, image 
 
 ### SCT's subclassed `ArgumentParser`
 
-SCT uses a few unique settings when we initialize our parser. So, we have grouped these settings into [`SCTArgumentParser`](https://github.com/neuropoly/spinalcordtoolbox/blob/9dec9dfd0d37c64c337008c30d0a301a422cf230/spinalcordtoolbox/utils/shell.py#L102-L140), which subclasses `argparse.ArgumentParser` and overrides the default values for configuration parameters. 
+SCT uses a few unique settings when we initialize our parser. So, we have grouped these settings into [`SCTArgumentParser`](https://github.com/neuropoly/spinalcordtoolbox/blob/9dec9dfd0d37c64c337008c30d0a301a422cf230/spinalcordtoolbox/utils/shell.py#L102-L140), which subclasses `argparse.ArgumentParser` and overrides some of the default parameter values. 
 
 Below are descriptions of the changes included in `SCTArgumentParser`:
 
