@@ -77,6 +77,8 @@ def main(argv=None):
     verbose = arguments.v
     set_global_loglevel(verbose=verbose)
     param = Param()  # Note: Not all SCT scripts have or need this, but it is commonly used
+
+    # Other functionality follows...
 ```
 
 ##### `def main(argv=None):`
@@ -94,6 +96,10 @@ The global logging level is set here using the `-v` argument. The `set_global_lo
 ##### `param = Param()`
 
 Some SCT scripts use a `Param` object to store default values, and to group and pass parameters needed for specific image processing operations.
+
+##### Other functionality
+
+The remainder of `main()` then uses the arguments to performing file I/O, image processing, etc.
 
 ## 5. `get_parser()`
 
