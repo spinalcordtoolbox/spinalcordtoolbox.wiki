@@ -65,7 +65,7 @@ A function that runs a number of CLI initialization steps related to `logging`, 
 
 ##### `main(sys.argv[1:])` 
 
-Command-line arguments are explicitly passed to main, rather than implicitly used through `argparse`, because `main` is designed to take arguments.
+Command-line arguments are explicitly passed to main, rather than implicitly parsed through `argparse`. This allows `main` to be called by other functions, too, which is used extensively in our test suite.
 
 ## 4. `main()` function
 
