@@ -1,6 +1,6 @@
 # CLI scripts
 
-CLI scripts are located in `spinalcordtoolbox/scripts`. Each script is a tool built on top of the submodules within the `spinalcordtoolbox` Python package. _(For example, `spinalcordtoolbox/scripts/sct_deepseg.py` is a command-line tool for deep-learning based segmentation. It uses the Python functions within the corresponding `spinalcordtoolbox/deepseg/` module.)_
+CLI scripts are located in `spinalcordtoolbox/scripts`. Most scripts are tools built on top of other modules within the `spinalcordtoolbox` Python package. _(For example, `spinalcordtoolbox/scripts/sct_deepseg.py` is a command-line tool for deep-learning based segmentation. It uses the Python functions within the corresponding `spinalcordtoolbox/deepseg/` module.)_
 
 When SCT is installed to a user's system, entry points are created for each CLI script, and the scripts are added to the user's `$PATH`. This way, each script can be called from the terminal by name (e.g. `sct_deepseg.py` is called using the `sct_deepseg` command).
 
