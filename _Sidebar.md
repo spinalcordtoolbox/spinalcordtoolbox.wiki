@@ -7,7 +7,7 @@
   * [Programming](./Programming)
     * [API code vs application code](./Programming%3A-API-code-vs-application-code)
     * [Argparse usage in CLI scripts](./Programming%3A-Argparse-usage-in-CLI-scripts)
-    * [CLI script conventions (structure, argparse)](./Programming%3A-CLI-script-conventions-(structure,-argparse))
+    * [CLI script structure](./Programming%3A-CLI-script-structure)
     * [Code style](./Programming%3A-Code-style)
     * [Commenting](./Programming%3A-Commenting)
     * [Documentation](./Programming%3A-Documentation)
