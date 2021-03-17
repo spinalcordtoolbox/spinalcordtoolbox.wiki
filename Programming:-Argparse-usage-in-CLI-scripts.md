@@ -111,7 +111,7 @@ We follow the following convention based on the [discussion here](https://github
 Each `add_argument` statement has 2 parameters for specifying type:
 
 * `type`: Specifies a function to perform typecasting on whatever value is passed (all argument values start out as `str`).
-* `metavar`: Text to be shown when `<sct_function> --help` is displayed. We have a class containing strings called `Metavar` that shows the mappings.
+* `metavar`: Text to be shown when `<sct_function> --help` is displayed. We have a class containing strings called `Metavar`, which helps keep `metavar` usage consistent and easy to update.
 
 ```python
 class Metavar(Enum):
