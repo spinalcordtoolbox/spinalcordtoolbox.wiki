@@ -129,7 +129,7 @@ class Metavar(Enum):
         return self.value
 ```
 
-Example: Specifying `metavar.str` will format the 'help' like this:
+Example: Specifying `metavar=Metavar.str` will format the 'help' like this:
 
 ```
   -o <str>              Name of the output NIFTI image.
