@@ -12,7 +12,7 @@ It is downloaded at the start of each test session using a session-scoped Pytest
 
 ### `sct_example_data/`
 
-This folder is just like `sct_testing_data/`, except the images are uncropped, so they are larger and will take longer to process. You should use `sct_testing_data/` in your final tests, and only use `sct_example_data/` for debugging or reproducing issues.
+This folder is just like `sct_testing_data/`, except the images are uncropped, so they are larger and will take longer to process. So, to keep your tests light, you should only use images from `sct_testing_data/`. But, `sct_example_data/` is still useful for debugging or reproducing issues.
 
 You can manually download this folder using the command `sct_download_data -d sct_example_data`.
 
