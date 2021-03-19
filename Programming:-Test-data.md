@@ -14,6 +14,8 @@ It is downloaded at the start of each test session using a session-scoped Pytest
 
 This folder is just like `sct_testing_data/`, except the images are uncropped, so they are larger and will take longer to process. So, to keep your tests light, you should only use images from `sct_testing_data/`. But, `sct_example_data/` is still useful for debugging or reproducing issues.
 
+Notably, data from this folder is also used by the [`batch_processing.sh` script](https://spinalcordtoolbox.com/en/stable/user_section/getting-started.html#batch-processing-example), because that script is meant to demonstrate typical workflows for SCT.
+
 You can manually download this folder using the command `sct_download_data -d sct_example_data`.
 
 
