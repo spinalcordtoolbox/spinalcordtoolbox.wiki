@@ -1,10 +1,20 @@
 > **Note:** The organization and usage of test data is currently an active point of discussion in [**Issue #3136**](https://github.com/neuropoly/spinalcordtoolbox/issues/3136).
 
-This page is about choosing input data when writing test functions. Guidelines for writing the test functions themselves can be found on the [**Tests**](programming%3A-tests) Wiki page.
+This page is about the sample data available to work with when debugging and writing test functions. Guidelines for writing the test functions themselves can be found on the [**Tests**](programming%3A-tests) Wiki page.
+
+## Real anatomical images
+
+### `sct_testing_data/`
+
+This folder is downloaded at the start of each test session using a session-scoped Pytest fixture inside `conftest.py`. It contains cropped MRI images for several different modalities/contrasts (`t1`, `t2`, `dmri`, etc.). It also contains processed versions of these images (segmented spinal cords, labeled spinal cords, etc.) so that you don't have to run time-consuming SCT CLI commands to setup your test data.
+
+### `sct_example_data/`
+
+This folder is just like `sct_testing_data/`, except the images are uncropped, so they are larger and will take longer to process. You should use `sct_testing_data/` in your final tests, and only use `sct_example_data/` for debugging or reproducing issues.
 
 ## Dummy data
 
-Currently, dummy test data can be found in several places:
+If you'd like to create your own data from scratch, there are dummy data functions that can help you:
 
 * Functions inside `spinalcordtoolbox/testing/create_test_data.py`
     * Check this first to see if you can import and re-use any of the dummy functions for your tests.
@@ -24,14 +34,9 @@ def fake_3dimage_custom(data):
     return nibabel.nifti1.Nifti1Image(data, affine)
 ```
 
+When writing tests, if possible, try to re-use dummy data functions rather than creating new ones. 
 
-## Real anatomical data: `sct_testing_data/`
-
-This folder is downloaded at the start of each test session using a session-scoped Pytest fixture inside `conftest.py`. It contains MRI images for several different modalities/contrasts (`t1`, `t2`, `dmri`, etc.). It also contains processed versions of these images (segmented spinal cords, labeled spinal cords, etc.) so that you don't have to run time-consuming SCT CLI commands to setup your test data.
-
-Real anatomical data is useful for creating realistic usage conditions. In many cases, however, these images are overkill for testing specific functions. As well, the testing data is maintained in [a separate repository](https://github.com/sct-data/sct_testing_data/), so changes there require us to remember to update the corresponding tests, which carries a risk of regressions. For these reasons, when possible, you should use [**dummy data**](#dummy-data) for your specific test functions.
-
-## Parametrizing data fixtures 
+## Using fixtures with `pytest.mark.parametrize`
 
 > **Note:** The section below is pending based on [Pull Request #3152](https://github.com/neuropoly/spinalcordtoolbox/pull/3152).
 
