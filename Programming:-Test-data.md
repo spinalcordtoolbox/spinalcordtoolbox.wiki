@@ -6,11 +6,16 @@ This page is about the sample data available to work with when debugging and wri
 
 ### `sct_testing_data/`
 
-This folder is downloaded at the start of each test session using a session-scoped Pytest fixture inside `conftest.py`. It contains cropped MRI images for several different modalities/contrasts (`t1`, `t2`, `dmri`, etc.). It also contains processed versions of these images (segmented spinal cords, labeled spinal cords, etc.) so that you don't have to run time-consuming SCT CLI commands to setup your test data.
+This folder contains cropped MRI images for several different modalities/contrasts (`t1`, `t2`, `dmri`, etc.). It also contains processed versions of these images (segmented spinal cords, labeled spinal cords, etc.) so that you don't have to run time-consuming SCT CLI commands to setup your test data.
+
+It is downloaded at the start of each test session using a session-scoped Pytest fixture inside `conftest.py`. Alternatively, you can manually download this folder using the command `sct_download_data -d sct_testing_data`.
 
 ### `sct_example_data/`
 
 This folder is just like `sct_testing_data/`, except the images are uncropped, so they are larger and will take longer to process. You should use `sct_testing_data/` in your final tests, and only use `sct_example_data/` for debugging or reproducing issues.
+
+You can manually download this folder using the command `sct_download_data -d sct_example_data`.
+
 
 ## Dummy data
 
