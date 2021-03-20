@@ -2,7 +2,7 @@
 
   * [Contributing](./Contributing)
     * [Installing SCT for development](./Contributing%3A-Installing-SCT-for-development)
-    * [Pull request checklist](./Contributing%3A-Pull-request-checklist)
+    * [Pull request guidelines](./Contributing%3A-Pull-request-guidelines)
     * [Testing your contribution](./Contributing%3A-Testing-your-contribution)
   * [Programming](./Programming)
     * [API code vs application code](./Programming%3A-API-code-vs-application-code)
