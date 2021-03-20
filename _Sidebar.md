@@ -6,7 +6,7 @@
     * [Pull request guidelines](./Contributing%3A-Pull-request-guidelines)
     * [Testing your contribution](./Contributing%3A-Testing-your-contribution)
   * [Programming](./Programming)
-    * [API code vs application code](./Programming%3A-API-code-vs-application-code)
+    * [API code vs CLI code](./Programming%3A-API-code-vs-CLI-code)
     * [Argparse usage in CLI scripts](./Programming%3A-Argparse-usage-in-CLI-scripts)
     * [CLI script structure](./Programming%3A-CLI-script-structure)
     * [Commenting](./Programming%3A-Commenting)
