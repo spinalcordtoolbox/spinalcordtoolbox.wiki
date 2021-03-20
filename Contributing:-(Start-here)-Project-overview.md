@@ -6,7 +6,7 @@ This document describes the high-level architecture of SCT. If you want to famil
 
 On the highest level, `spinalcordtoolbox` is a set of command-line tools used to process spinal cord MRI images. Typical processing tasks include:
 
-* **Spinal cord segmentation:** An MRI image will contain other features, such as vertebral discs and tissue, so it is useful to identify the cord within the image.
+* **Spinal cord segmentation:** A spinal cord MRI image will typically contain other features, such as vertebral discs and tissue, so it is useful to identify the cord within the image.
 * **Template registration:** This is a method for aligning scans from different subjects using a common reference space called a 'template'.
 * **Motion correction:** Subjects may move during MRI scans, so it is helpful to correct motion artifacts, and to adjust any shifts within the image.
 * **Metric calculation:** Typical metrics include cross-sectional area (CSA) of the spinal cord.
@@ -21,7 +21,16 @@ The sections below highlight important areas of the code base. These are the are
 
 ### `./spinalcordtoolbox/scripts`
 
+This directory contains entry point scripts for the command-line tools. The entry points contain logic for argument parsing and file I/O, but most of the image processing is done in separate modules.
+
 ### `./spinalcordtoolbox/`
+
+The parent directory of `scripts/` contains several other modules that act as a API backend for the user-facing command-line entry points. The idea here is for there to be a separation between layers.
+
+![CLI layer vs API layer](https://www.neuro.polymtl.ca/_media/internal_resources/namespace/cli-vs-api.png)
+
+
+The goal of this is to allow other packages to build on top of `spinalcordtoolbox` when it becomes `pip`-installable.
 
 ### `./install_sct`
 
