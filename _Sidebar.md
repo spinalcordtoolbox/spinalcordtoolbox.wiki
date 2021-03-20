@@ -30,9 +30,9 @@
     * [Dev folder](./Misc%3A-Dev-folder)
     * [FSLEyes plugin](./Misc%3A-FSLEyes-plugin)
     * [GitHub Actions](./Misc%3A-GitHub-Actions)
+    * [How to compile ANTs binaries](./Misc%3A-How-to-compile-ANTs-binaries)
     * [How to package data and binaries](./Misc%3A-How-to-package-data-and-binaries)
     * [Lab computers](./Misc%3A-Lab-computers)
-    * [Pre compiled binaries](./Misc%3A-Pre-compiled-binaries)
     * [Project management](./Misc%3A-Project-management)
     * [Sentry](./Misc%3A-Sentry)
 
