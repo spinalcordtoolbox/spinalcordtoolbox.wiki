@@ -4,7 +4,7 @@ This document describes the high-level architecture of SCT. If you want to famil
 
 ## Bird's eye view
 
-On the highest level, `spinalcordtoolbox` is a set of command-line tools used to process spinal cord MRI images. Typical processing tasks include:
+On the highest level, `spinalcordtoolbox` is a set of command-line tools used to process spinal cord MRI images. Example processing tasks include:
 
 * **Spinal cord segmentation:** A spinal cord MRI image will typically contain other features, such as vertebral discs and tissue, so it is useful to identify the cord within the image.
 * **Template registration:** This is a method for aligning scans from different subjects using a common reference space called a 'template'.
