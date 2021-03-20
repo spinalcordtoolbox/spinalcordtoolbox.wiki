@@ -1,6 +1,6 @@
 Thank you for your interest in contributing to Spinal Cord Toolbox! :tada: 
 
-Spinal Cord Toolbox uses the following pages to guide contributions:
+This Wiki contains developer documentation for SCT.
 
-* The [NeuroPoly Contributing Guidelines](https://www.neuro.polymtl.ca/software/contributing) provide instructions for development workflows, and for creating issues or pull requests. 
-* The [SCT Developer Wiki](https://github.com/neuropoly/spinalcordtoolbox/wiki) acts as a knowledge base for documenting internal design decisions specific to the SCT codebase. It also contains step-by-step walkthroughs for common SCT maintainer tasks.
+* Start with the [Overview of the code base](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing:-(Start-here)-Overview-of-the-code-base) page, which will explain how SCT is structured.
+* Once you're ready to contribute, take a look at the [NeuroPoly Contributing Guidelines](https://www.neuro.polymtl.ca/software/contributing). It provides guidance on using Git/GitHub, including how to open issues, work on branches, and submit pull requests.
