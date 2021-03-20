@@ -1,5 +1,4 @@
-# PR checklist
-Some guidelines that contributors and reviewers can use to improve the quality of code introduced in the project.
+Contributors and reviewers can use these guidelines to improve the quality of code introduced in the project.
 
 ## Tests
 - Unit tests should be included if the code introduces new functionality.
