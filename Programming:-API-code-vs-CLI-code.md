@@ -1,9 +1,9 @@
 Spinalcordtoolbox offers the following:
-- A set of high level tools located in `./spinalcordtoolbox/scripts`
+- A set of high level command-line tools located in `./spinalcordtoolbox/scripts`
 - A low-level API located in `./spinalcordtoolbox`
 
 
-## High-level layer (scripts)
+## High-level layer (CLI scripts)
 These scripts are mostly API wrappers providing convenience functionality to users. Applications developed using the API should go here.
 
 #### What goes here
@@ -14,7 +14,7 @@ These scripts are mostly API wrappers providing convenience functionality to use
 #### What does not go here
 - Any core/business logic related to processing/analysis
 
-## Low-level layer (API)
+## Low-level layer (API modules)
 The API contains the business logic of the toolbox and should be implemented in a way that makes it useful to be consumed by applications.
 The API should not be aware of what is happening at a higher level (e.g application layer)
 
