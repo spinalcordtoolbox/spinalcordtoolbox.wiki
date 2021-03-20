@@ -1,1 +1,0 @@
-Test to see how github-wiki-sidebar sorts titles starting with `(`
