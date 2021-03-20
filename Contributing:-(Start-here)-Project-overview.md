@@ -25,12 +25,13 @@ This directory contains entry point scripts for the command-line tools. The entr
 
 ### `./spinalcordtoolbox/`
 
-The parent directory of `scripts/` contains several other modules that act as a API backend for the user-facing command-line entry points. The idea here is for there to be a separation between layers.
+The parent directory of `scripts/` contains several other modules that act as a API backend for command-line entry points. The idea here is for there to be a separation between layers, as illustrated in the figure below.
 
-![CLI layer vs API layer](https://www.neuro.polymtl.ca/_media/internal_resources/namespace/cli-vs-api.png)
+<p align="center">
+  <img src="https://github.com/spinalcordtoolbox/doc-figures/raw/master/internal-dev-docs/cli-vs-api.png">
+</p>
 
-
-The goal of this is to allow other packages to build on top of `spinalcordtoolbox` when it becomes `pip`-installable.
+The goal of this is to allow developers to build other packages on top of `spinalcordtoolbox` when it becomes `pip`-installable.
 
 ### `./install_sct`
 
