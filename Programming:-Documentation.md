@@ -42,29 +42,29 @@ SCT's main page used to be on Sourceforge: https://sourceforge.net/projects/spin
 
 Even though the page is no longer maintained, the steps below are preserved for historical purposes:
 
-### Generate documentation
+> ### Generate documentation
 
-add `-sf` after a function name. Example:
-~~~
-sct_label_utils -sf
-~~~
-Then copy/paste the Terminal output into sourceforge "list of tools" documentation.
- 
-### How to upload files using rsync
+> add `-sf` after a function name. Example:
+> ~~~
+> sct_label_utils -sf
+> ~~~
+> Then copy/paste the Terminal output into sourceforge "list of tools" documentation.
+>  
+> ### How to upload files using rsync
 
-Example:
-````
-rsync -e ssh FILE_TO_UPLOAD jcohenadad@frs.sourceforge.net:/home/frs/project/spinalcordtoolbox/1.0/
-````
+> Example:
+> ````
+> rsync -e ssh FILE_TO_UPLOAD jcohenadad@frs.sourceforge.net:/home/frs/project/spinalcordtoolbox/1.0/
+> ````
 
-### Connect via ssh
+> ### Connect via ssh
 
-Run these two commands:
-~~~~
-ssh jcohenadad,spinalcordtoolbox@shell.sourceforge.net create
-ssh jcohenadad,spinalcordtoolbox@shell.sourceforge.net
-~~~~
-Then go to folder hosting project files:
-~~~~
-/home/frs/project/spinalcordtoolbox
-~~~~
+> Run these two commands:
+> ~~~~
+> ssh jcohenadad,spinalcordtoolbox@shell.sourceforge.net create
+> ssh jcohenadad,spinalcordtoolbox@shell.sourceforge.net
+> ~~~~
+> Then go to folder hosting project files:
+> ~~~~
+> /home/frs/project/spinalcordtoolbox
+> ~~~~
