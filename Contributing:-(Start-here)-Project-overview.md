@@ -4,7 +4,7 @@ This document describes the high-level architecture of SCT. If you want to famil
 
 ## Bird's eye view
 
-On the highest level, `spinalcordtoolbox` is a set of command-line tools used to process spinal cord MRI images. Some examples of what SCT is used for include:
+On the highest level, `spinalcordtoolbox` is a set of command-line tools used to process spinal cord MRI images. SCT's main uses include:
 
 * **Spinal cord segmentation:** A spinal cord MRI image will typically contain other features, such as vertebral discs and tissue, so it is useful to identify the cord within the image.
 * **Template registration:** This is a method for aligning scans from different subjects using a common reference space called a 'template'.
@@ -21,27 +21,25 @@ The sections below highlight important areas of the code base. These are the are
 
 ### `./spinalcordtoolbox/scripts`
 
-Within the `spinalcordtoolbox` package is the `scripts/` directory, which contains entry points for the command-line tools. The entry points contain logic for argument parsing and file I/O, but most of the image processing is done in separate modules.
+Within the `spinalcordtoolbox` package is the `scripts/` submodule, which contains entry points for the command-line tools. The entry points contain logic for argument parsing and file I/O, but most of the image processing is separated out into other modules.
 
 ### `./spinalcordtoolbox/`
 
-Besides `scripts/`, this directory contains several other modules that act as a API backend for command-line entry points. The idea here is for there to be a separation between layers, as illustrated in the figure below.
+Besides `scripts/`, the package contains several other modules that act as a API backend for the command-line entry points. The idea here is for there to be a separation between layers, with the CLI layer being built on top of the functions in the API layer, as illustrated in the figure below.
 
 <p align="center">
   <img src="https://github.com/spinalcordtoolbox/doc-figures/raw/master/internal-dev-docs/cli-vs-api.png">
 </p>
 
-The goal of separating out core functionality like this is to allow developers to build other tools on top `spinalcordtoolbox` when it is able to be published on PyPI. For more information about the separation of layers, refer to [API code vs. CLI code](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-API-code-vs-CLI-code)
+The goal of separating out core functionality like this is to allow developers to build their own scripts on top the modules within `spinalcordtoolbox`. For more information about the separation of layers, refer to the [API code vs. CLI code](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-API-code-vs-CLI-code) page.
 
 ### `./setup.py`
 
-Like many Python packages, SCT uses `setuptools` for building the package. However, `setup.py`, can't currently be used to `pip` install the package for the reasons outlined in [Issue #1526: Packaging](https://github.com/neuropoly/spinalcordtoolbox/issues/1526) and [Issue #2669: Packaging Dependencies](https://github.com/neuropoly/spinalcordtoolbox/issues/2669)
-
-Instead, we rely on a separate shell script to install SCT.
+Like many Python packages, SCT uses `setuptools` for building the package. However, `setup.py` can't currently be used to fully install the package and its dependencies for the reasons outlined in [Issue #1526: Packaging](https://github.com/neuropoly/spinalcordtoolbox/issues/1526) and [Issue #2669: Packaging Dependencies](https://github.com/neuropoly/spinalcordtoolbox/issues/2669). 
 
 ### `./install_sct`
 
-This script is adds a number of additional setups before and after `setup.py`, namely:
+Because `setup.py` is not enough, we rely on a separate shell script (`install_sct`) to take care of the following extra steps:
 
 * Handling `pytorch-cpu`, which is not available via PyPI.
 * Downloading large dependencies, e.g. deep learning model files.
@@ -50,11 +48,17 @@ This script is adds a number of additional setups before and after `setup.py`, n
 
 ### `./bin/`
 
-After installation, this directory is where entry points and pre-compiled binary dependencies are placed. `install_sct` will edit the user's `$PATH` to include this directory.
+After installation, this directory is where entry points and pre-compiled binary dependencies are placed. `install_sct` will edit the user's `$PATH` to include this directory so that the command-line tools can be called.
 
 ### `./documentation/`
 
+This directory contains documentation pages written for the Sphinx library. For more information, refer to the [Documentation](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Documentation) Wiki page.
+
 ### `./unit_testing/`
+
+This directory is where new Pytest tests are written. For more information, refer to the [Tests](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Tests) Wiki page.
+
+You may notice that there are other testing directories, such as `./tests/`, `./testing/`, and `./spinalcordtoolbox/testing`. 
 
 ### `./.github/`
 
