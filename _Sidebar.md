@@ -10,6 +10,7 @@
     * [Argparse usage in CLI scripts](./Programming%3A-Argparse-usage-in-CLI-scripts)
     * [CLI script structure](./Programming%3A-CLI-script-structure)
     * [Commenting](./Programming%3A-Commenting)
+    * [Documentation](./Programming%3A-Documentation)
     * [Exceptions](./Programming%3A-Exceptions)
     * [Logging](./Programming%3A-Logging)
     * [Moving away from pyplot](./Programming%3A-Moving-away-from-pyplot)
