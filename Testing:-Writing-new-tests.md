@@ -1,6 +1,6 @@
 We use `pytest` to verify that `spinalcordtoolbox` is working correctly. SCT has two main types of tests: [**Unit Tests**](#unit-tests), which test individual functions in SCT's Python API, and [**Functional Tests**](#functional-tests), which test SCT's CLI scripts.
 
-For instructions on how to run the test suite, refer to the **[Testing your contribution](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing%3A-Testing-your-contribution)** Wiki page.
+For instructions on how to run the test suite, refer to the **[Running the test suite](https://github.com/neuropoly/spinalcordtoolbox/wiki/Testing%3A-Running-the-test-suite)** Wiki page.
 
 
 ## General recommendations
