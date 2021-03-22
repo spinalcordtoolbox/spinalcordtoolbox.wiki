@@ -29,12 +29,18 @@ The tool used by the GitHub Actions workflow has an `options.json` config file. 
   "rules": {
     "exclude": [
       "Home.md",
-      "Wiki-Structure.md"
+      "Wiki-Structure.md",
+      "Contributing:-Testing-your-contribution.md",
+      "Programming:-Documentation.md",
+      "Programming:-Test-data.md",
+      "Programming:-Tests.md"
     ],
     "order": [
       "Contributing.md",
       "Programming.md",
-      "Misc.md"
+      "Documentation.md",
+      "Testing.md",
+      "Misc"
     ]
   },
   "separator": ":-",
