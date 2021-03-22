@@ -1,6 +1,3 @@
-# Dataset organization/structure
-
-
 > **Note:** The organization and usage of test data is currently an active point of discussion in [**Issue #3136**](https://github.com/neuropoly/spinalcordtoolbox/issues/3136).
 
 This page is about the sample data available to work with when debugging and writing test functions. Guidelines for writing the test functions themselves can be found on the [**Tests**](programming%3A-tests) Wiki page.
