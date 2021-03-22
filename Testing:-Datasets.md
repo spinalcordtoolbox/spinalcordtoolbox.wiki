@@ -3,7 +3,7 @@ This page is about the sample data available to work with when debugging and wri
 SCT provides two types of data for use in testing and debugging:
 
 1. [Real anatomical images](#real-anatomical-images)
-2. [Dummy data](#dummy-data
+2. [Dummy data](#dummy-data)
 
 > **Note:** The organization and usage of test data is currently an active point of discussion in [**Issue #3136**](https://github.com/neuropoly/spinalcordtoolbox/issues/3136).
 
