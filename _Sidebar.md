@@ -28,7 +28,6 @@
     * [Creating a new release](./Misc%3A-Creating-a-new-release)
     * [Creating video tutorials](./Misc%3A-Creating-video-tutorials)
     * [Datasets](./Misc%3A-Datasets)
-    * [Dev folder](./Misc%3A-Dev-folder)
     * [FSLEyes plugin](./Misc%3A-FSLEyes-plugin)
     * [GitHub Actions](./Misc%3A-GitHub-Actions)
     * [How to compile binaries (ANTs, isct)](./Misc%3A-How-to-compile-binaries-(ANTs,-isct))
