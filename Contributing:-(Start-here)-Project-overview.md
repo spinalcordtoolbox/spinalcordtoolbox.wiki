@@ -56,11 +56,11 @@ This is a separate directory containing setup scripts for packaging and releasin
 
 ### `/documentation/`
 
-This directory contains documentation pages written for the Sphinx library. For more information, refer to the [Documentation](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Documentation) Wiki page.
+This directory contains documentation pages written for the Sphinx library. For more information, refer to the [Documentation](https://github.com/neuropoly/spinalcordtoolbox/wiki/Documentation) Wiki section.
 
 ### `/unit_testing/`
 
-This directory is where new Pytest tests are written. For more information, refer to the [Tests](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Tests) Wiki page.
+This directory is where new Pytest tests are written. For more information, refer to the [Testing](https://github.com/neuropoly/spinalcordtoolbox/wiki/Testing) Wiki page.
 
 (Note: You may notice that there are other testing directories, such as `/tests/`, `/testing/`, and `/spinalcordtoolbox/testing/`. These directories are left over from previous testing setups, and will be cleaned up as part of [Issue #3219](https://github.com/neuropoly/spinalcordtoolbox/issues/3219).)
 
