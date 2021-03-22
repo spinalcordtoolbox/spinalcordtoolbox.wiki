@@ -70,6 +70,6 @@ This directory contains the workflow files that define our GitHub Actions CI bui
 
 ### `./dev/`
 
-This is currently a holding area for intermediate code (e.g. for research and development). Here, you will find scripts used in the creation of machine learning models, templates, and atlases, and more. While SCT may only use the end-results of this development, it is important to preserve the training and testing scripts. This is because many of the contributions to SCT are made by research students, and are published as part of conference papers or workshops. So, it helps to have a static location to point back to, in order to provide transparent methodologies.
+This is currently a holding area for intermediate code (e.g. for research and development). Here, you will find scripts used in the creation of machine learning models, templates, atlases, and more. While SCT may only use the end results of these scripts, it is important to preserve this training and testing code. This is because many of the contributions to SCT are made by research students, and are published as part of conference papers or workshops. So, it helps to have a static location to point back to, in order to provide transparent methodologies.
 
 (Note: There are other directories that are similar in purpose, such as `/util/` and `/flirtsch/`.)
