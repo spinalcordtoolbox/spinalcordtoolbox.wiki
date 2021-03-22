@@ -91,7 +91,7 @@ Each script's `main()` function takes in a list of unparsed arguments. This allo
 
 ##### `parser = get_parser()`
 
-By convention, each script has a function called `get_parser` which creates an argument parser object. (Guidelines for argument parsing are provided in the [**`get_parser()`**](#5-get_parser) section.) 
+By convention, each script has a function called `get_parser` which creates an argument parser object.
 
 ##### `set_global_loglevel(verbose=verbose)`
 
