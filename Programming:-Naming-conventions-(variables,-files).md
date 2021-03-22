@@ -7,7 +7,8 @@ path_data        string     path to directory, e.g.: /users/john/data/
 file_data        string     my_file
 ext_data         string     nii.gz
 fname_data       string     path+file+ext. E.g.: /users/john/data/my_file.nii.gz
-ftmp_data        string     temporary file name with extension that is updated within the code. E.g.: data.nii --> data_crop.nii --> data_crop_sub.nii
+ftmp_data        string     temporary file name with extension that is updated within the code. 
+                            (E.g.: data.nii --> data_crop.nii --> data_crop_sub.nii)
 im               object     msct_image.Image() object
 nii[_x]          object     nibabel image object, containing data x. Eg: nii_phase, nii_segmentation, etc.
 data[_x]         array      numpy array containing data x.
@@ -24,15 +25,41 @@ im_seg
 im_label
 ~~~
 
-### Bash variables
+## File names
 
-Bash variables are preferred to be written this way: `$foo` rather than this way: `${foo}`. 
+### Prefix
 
-The second option is useful when appending some text after the variable is needed, for instance: `${foo}_test_1`
+- File prefix for user function: ``sct_`` (e.g., sct_register_multimodal.py)
+- File prefix for internal function: ``isct_`` (e.g., isct_register_straight_spinalcord_to_template.py)
+- File prefix for modules: ``msct_`` (e.g., msct_utils.py)
 
-## Anatomical vocabulary
+### Use underscore to separate words
 
-Intervertebral disc (not disk).
+Use underscores. Don't use capitals. Example: 
+
+* ``sct_split_data.m`` --> :-)
+* `sctSplitData.m` --> :-(
+
+### Attach "spinalcord"
+
+If you have to write "spinal cord", attach it together. Example: 
+
+* ``sct_straighten_spinalcord`` -->  :-)
+* ``sct_straighten_spinal_cord`` --> :-(
+
+### Put the verb before the object
+
+* ``sct_register_slicewise.py`` --> :-)
+* ``sct_slicewise_register.py`` --> :-(
+
+### Be explicit
+
+* ``sct_register_to_anat_slicewise.sh`` --> :-)
+* ``sct_register.sh`` --> :-(
+
+### Anatomical vocabulary
+
+* Intervertebral disc (not disk).
 
 ## Classes
 
@@ -44,14 +71,3 @@ class Param:
         self.verbose = 1
 ```
 
-## If-Statements
-
-On bash there are different ways to write if statements, with single square brackets or with double square brackets. 
-
-The preferred way to do it is with double square brackets. See the example below.
-```
- foo="yes"
- if [[ $foo ]]; then
- 
- fi
-```
