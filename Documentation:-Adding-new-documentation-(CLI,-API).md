@@ -10,7 +10,7 @@ Updating the text of help descriptions should be fairly straightforward. However
 
 SCT provides step-by-step usage examples for its CLI scripts. These can be found in the [Tutorials](https://spinalcordtoolbox.com/en/stable/tutorials/tutorials.html) section of the rendered documentation. Be sure to update these tutorials alongside any breaking changes to the functionality of scripts.
 
-## Python API documenation
+## Python API documentation
 
 ### Docstrings
 
