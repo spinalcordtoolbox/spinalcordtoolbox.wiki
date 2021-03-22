@@ -12,6 +12,8 @@
     "order": [
       "Contributing.md",
       "Programming.md",
+      "Documentation.md",
+      "Testing.md",
       "Misc"
     ]
   },
