@@ -37,19 +37,6 @@ For the newer tests, please follow these guidelines:
 * Should not call logic from another `sct_function`. That would be a higher-level functional test (TBD where to put? perhaps `unit_testing/meta/${meta_test_name}.py`?)
 
 
-## Running tests locally
-
-Before running test locally you need to activate SCT's conda environment:
-```bash
-source $SCT_DIR/python/etc/profile.d/conda.sh 
-conda activate venv_sct
-```
-
-And then run pytest
-```
-pytest $SCT_DIR/unit_testing
-```
-
 #### Old functional tests: `sct_testing`
 
 SCT also maintains older tests written using the `sct_testing` framework. These are stored in the `testing/` directory. The way they are called is by using `sct_testing` inside `unit_testing/cli/` tests with the suffix `_backwards_compat`. For example: 
