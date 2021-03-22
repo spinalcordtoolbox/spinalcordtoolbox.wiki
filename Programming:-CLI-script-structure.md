@@ -109,4 +109,21 @@ The remainder of `main()` then uses the arguments to performing file I/O, image 
 
 ### 5. `get_parser()`
 
-`get_parser()` is a function used to set up an `ArgumentParser` object for parsing CLI arguments. Please refer to the [Argparse-usage-in-CLI-scripts](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Argparse-usage-in-CLI-scripts) page for detailed notes on how to set up the parser.
+`get_parser()` is a function used to set up an `ArgumentParser` object for parsing CLI arguments. It's typically structured like this:
+
+```python
+def get_parser():
+    parser = SCTArgumentParser(
+        description="Lorum ipsum."
+    )
+
+    mandatory = parser.add_argument_group("\nMANDATORY ARGUMENTS")
+    # Mandatory arguments defined here
+
+    optional = parser.add_argument_group("\nOPTIONAL ARGUMENTS")
+    # Optional arguments defined here
+
+    return parser
+```
+
+Please refer to the [Argparse-usage-in-CLI-scripts](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Argparse-usage-in-CLI-scripts) page for detailed notes on how to set up the parser.
