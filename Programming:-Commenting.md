@@ -1,11 +1,3 @@
-> **Note:** Two pages named Commenting existed in the Wiki when a cleanup was performed. For now, the content for both pages is listed here, but please edit this page to keep the most relevant information.
-
-### 1/2
-
-Pls see: http://www.sphinx-doc.org/en/master/usage/restructuredtext/domains.html#info-field-lists
-
-### 2/2
-
 When the code is not straightforward, please comment it to improve maintainability:
 
 * When a piece of code is fixing a notable issue and the usefulness of the code is not obvious (this happens), you can add a comment that refers to the github issue ID:  
