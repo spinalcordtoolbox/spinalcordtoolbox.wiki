@@ -21,6 +21,8 @@
     * [Test data](./Programming%3A-Test-data)
     * [Tests](./Programming%3A-Tests)
     * [Useful file tools in Python](./Programming%3A-Useful-file-tools-in-Python)
+  * [Documentation](./Documentation)
+  * [Testing](./Testing)
   * [Misc](./Misc)
     * [Acknowledgements](./Misc%3A-Acknowledgements)
     * [Compute Canada](./Misc%3A-Compute-Canada)
