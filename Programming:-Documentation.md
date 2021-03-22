@@ -30,11 +30,7 @@ Updating the text of help descriptions should be fairly straightforward. However
 
 ## Documentation for SCT's Python API
 
-SCT automatically generates API function descriptions using docstrings and Sphinx's `automodule` functionality, which is rendered on the [Python API](https://spinalcordtoolbox.com/en/stable/dev_section/api.html) page of the documentation.
-
-As SCT's Python API is not stable (or even accessible to users), filling in these docstrings has not been a high priority. 
-
-> **TODO:** Write guidelines for docstring best practices. 
+SCT automatically generates API function descriptions using docstrings and Sphinx's `automodule` functionality, which is rendered on the [Python API](https://spinalcordtoolbox.com/en/stable/dev_section/api.html) page of the documentation. Please follow the guidelines on the page [Info field lists](http://www.sphinx-doc.org/en/master/usage/restructuredtext/domains.html#info-field-lists) when writing docstrings.
 
 ## Sourceforge
 
