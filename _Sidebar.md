@@ -28,6 +28,7 @@
     * [CI (GitHub Actions)](./Testing%3A-CI-(GitHub-Actions))
     * [Datasets](./Testing%3A-Datasets)
     * [Running the test suite](./Testing%3A-Running-the-test-suite)
+    * [Writing new tests](./Testing%3A-Writing-new-tests)
   * [Misc](./Misc)
     * [Acknowledgements](./Misc%3A-Acknowledgements)
     * [Compute Canada](./Misc%3A-Compute-Canada)
