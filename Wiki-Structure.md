@@ -6,10 +6,12 @@ The sidebar of this Wiki is generated automatically from the pages in the Wiki u
 
 ### Categories
 
-There are currently 3 categories in use for this wiki:
+There are currently 5 categories in use for this wiki:
  * `Contributing`: Guidelines and suggestions for contributing to SCT, such as Git usage or the setup of a development environment.
  * `Programming`: Code style conventions and design decisions for different components of SCT.
- * `Misc`: Anything that doesn't fit into the above two categories.
+ * `Documentation`: Non-code text related to our Sphinx/RTD docs, such as tutorials, docstrings, and SCT courses.
+ * `Testing`: Notes on our test suite, including `Pytest`, `sct_testing`, CI (GitHub Actions), and `batch_processing.sh`.
+ * `Misc`: Anything that doesn't fit into the above categories.
 
 Because these categories are quite broad with many subpages (especially Misc), it is possible that this Wiki could be structured differently. If you have ideas for a different structure for the Wiki, please discuss with other SCT developers.
 
