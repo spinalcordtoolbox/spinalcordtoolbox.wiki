@@ -51,6 +51,22 @@ This setting fixes the usage in the argparse help output so that the `.py` is pr
 
 ----
 
+### Single dash for arguments:
+
+We follow the following convention based on the [discussion here](https://github.com/neuropoly/spinalcordtoolbox/pull/2658#discussion_r413459855):
+
+- Use **single dash**:
+```python
+    parser.add_argument(
+        '-i',
+        metavar=metavar.image,
+        help='Input image #1 (mandatory)',
+        required=True
+    )
+```
+
+----
+
 ### Typical argument names across all of our scripts
 
 N.B. Rule: use "-" instead of "_" for separating words. E.g.: -init-mask
@@ -87,22 +103,6 @@ PARAMS:
   -h               help. Show this message
   -qc              The path where the quality control generated content will be saved
 ~~~
-
-----
-
-### Single dash for arguments:
-
-We follow the following convention based on the [discussion here](https://github.com/neuropoly/spinalcordtoolbox/pull/2658#discussion_r413459855):
-
-- Use **single dash**:
-```python
-    parser.add_argument(
-        '-i',
-        metavar=metavar.image,
-        help='Input image #1 (mandatory)',
-        required=True
-    )
-```
 
 ----
 
