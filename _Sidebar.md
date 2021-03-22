@@ -12,7 +12,6 @@
     * [Commenting](./Programming%3A-Commenting)
     * [Documentation](./Programming%3A-Documentation)
     * [Exceptions](./Programming%3A-Exceptions)
-    * [File names](./Programming%3A-File-names)
     * [Logging](./Programming%3A-Logging)
     * [Moving away from pyplot](./Programming%3A-Moving-away-from-pyplot)
     * [Moving away from sct.run](./Programming%3A-Moving-away-from-sct.run)
