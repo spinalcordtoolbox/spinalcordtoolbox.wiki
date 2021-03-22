@@ -28,6 +28,8 @@ To generate ground truth data, use this script to go faster: `132.207.65.40/Publ
 
 ## Dummy data
 
+### Functions and fixtures
+
 If you'd like to create your own data from scratch, there are dummy data functions that can help you:
 
 * Functions inside `spinalcordtoolbox/testing/create_test_data.py`
@@ -50,7 +52,7 @@ def fake_3dimage_custom(data):
 
 When writing tests, if possible, try to re-use dummy data functions rather than creating new ones. 
 
-## Using fixtures with `pytest.mark.parametrize`
+### Using fixtures with `pytest.mark.parametrize`
 
 > **Note:** The section below is pending based on [Pull Request #3152](https://github.com/neuropoly/spinalcordtoolbox/pull/3152).
 
