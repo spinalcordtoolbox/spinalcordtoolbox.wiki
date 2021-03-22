@@ -2,6 +2,11 @@
 
 This page is about the sample data available to work with when debugging and writing test functions. Guidelines for writing the test functions themselves can be found on the [**Tests**](programming%3A-tests) Wiki page.
 
+SCT provides two types of data for use in testing and debugging:
+
+1. [Real anatomical images](#real-anatomical-images)
+2. [Dummy data](#dummy-data)
+
 ## Real anatomical images
 
 ### `sct_testing_data/`
