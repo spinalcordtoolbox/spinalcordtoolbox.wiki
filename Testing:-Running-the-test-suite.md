@@ -1,4 +1,4 @@
-This page is about running SCT's test suite. If you would like to write new tests for SCT, please refer to the **[Tests](Programming%3A-Tests)** Wiki page.
+This page is about running SCT's test suite. If you would like to write new tests for SCT, please refer to the **[Writing New Tests](https://github.com/neuropoly/spinalcordtoolbox/wiki/Testing%3A-Writing-new-tests)** Wiki page.
 
 ## Pytest
 
