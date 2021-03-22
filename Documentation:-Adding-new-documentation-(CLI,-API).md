@@ -17,7 +17,7 @@ SCT provides step-by-step usage examples for its CLI scripts. These can be found
 Please follow the guidelines on the page [Info field lists](http://www.sphinx-doc.org/en/master/usage/restructuredtext/domains.html#info-field-lists) when writing docstrings. For example:
 
 ```python
-def send_message(sender, recipient, message_body, [priority=1]):
+def send_message(sender, recipient, message_body, priority=1):
    """
    Send a message to a recipient
 
