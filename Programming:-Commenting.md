@@ -1,3 +1,5 @@
+> TODO: Is this section needed? This might fall under "common knowledge" to be expected of devs, i.e. not worth having a page about
+
 When the code is not straightforward, please comment it to improve maintainability:
 
 * When a piece of code is fixing a notable issue and the usefulness of the code is not obvious (this happens), you can add a comment that refers to the github issue ID:  
