@@ -8,7 +8,7 @@ On the highest level, `spinalcordtoolbox` is a set of command-line tools used to
 
 * **Spinal cord segmentation:** A spinal cord MRI image will typically contain other features, such as vertebral discs and tissue, so it is useful to identify the cord within the image.
 * **Template registration:** This is a method for aligning scans from different subjects using a common reference space called a 'template'.
-* **Motion correction:** Subjects may move during MRI scans, so it is helpful to correct motion artifacts, and to adjust any shifts within the image.
+* **Motion correction:** Subjects may move during MRI scans, so it is helpful to correct motion artifacts and to adjust any shifts within the image.
 * **Metric calculation:** Typical metrics include cross-sectional area (CSA) of the spinal cord.
 
 There are many data formats for MRI images, but SCT works primarily with the [NIfTI-1 Data Format](https://nifti.nimh.nih.gov/nifti-1/). (If you are new to working with medical imaging data, the [documentation](https://nipy.org/nibabel/coordinate_systems.html) for the `nibabel` library is a good introduction. SCT uses `nibabel` extensively in its backend, so it is helpful to learn about its data format.)
