@@ -43,6 +43,16 @@ This is a custom formatter class which combines functionality from two of argpar
 
 This workaround is necessary because we're forced to use [manual argument groups](#argument-groups). By specifying this, we can later manually add the help to the `OPTIONAL` argument group. If we instead left `add_help` as default, then `-h` would show up in its own argument group, rather than with the `OPTIONAL` argument group.
 
+```python
+    # This needs to be re-added to the OPTIONAL argument group
+    optional.add_argument(
+        "-h",
+        "--help",
+        action="help",
+        help="show this help message and exit"
+    )
+```
+
 ##### `prog=os.path.basename(__file__).strip(".py")`
 
 When users call our CLI scripts, they omit the `.py`. For example, `sct_warp_template.py` is called using `sct_warp_template`. 
