@@ -33,7 +33,7 @@ This is a custom formatter class which combines functionality from two of argpar
         help="R|Method used for extracting the centerline:\n"
              " svm: Automatic detection using Support Vector Machine algorithm.\n"
              " cnn: Automatic detection using Convolutional Neural Network.\n"
-             " viewer: Semi-automatic detection using manual selection of a few points with 
+             " viewer: Semi-automatic detection using manual selection of a few points with"
              "an interactive viewer followed by regularization.\n"
              " file: Use an existing centerline (use with flag -file_centerline)",
     )
