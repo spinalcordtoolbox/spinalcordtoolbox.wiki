@@ -54,7 +54,7 @@ This is a separate directory containing setup scripts for packaging and releasin
 
 ### `/documentation/`
 
-This directory contains documentation pages written for the Sphinx library. For more information, refer to the [Documentation](https://github.com/neuropoly/spinalcordtoolbox/wiki/Documentation) Wiki section.
+This directory contains documentation pages (written for [Sphinx](https://www.sphinx-doc.org/en/master/) and [ReadTheDocs](https://readthedocs.org/)). For more information, refer to the [Documentation](https://github.com/neuropoly/spinalcordtoolbox/wiki/Documentation) Wiki section.
 
 ### `/unit_testing/`
 
