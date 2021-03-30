@@ -47,12 +47,15 @@ The changes below require the SCT installation to be refreshed.
 
 ### New CLI command
 
-If a new CLI command is added, you won't need to re-run the entire `install_sct` script. Instead, you can simply run:
+If a new CLI command is added, you will need to re-run the entire `install_sct` script. `install_sct` contains steps to expose the CLI entry points created inside SCT's `venv_sct` virtual environment.
 
 ```bash
-# Make sure SCT's conda environment is activated first
-cd $SCT_DIR
-pip install -e .
+## Create launchers for Python scripts
+print info "Creating launchers for Python scripts..."
+mkdir -p "$SCT_DIR/$BIN_DIR"
+for file in "$SCT_DIR"/python/envs/venv_sct/bin/*sct*; do
+  cp "$file" "$SCT_DIR/$BIN_DIR/" || die "Problem creating launchers!"
+done.
 ```
 
 And it will create an command-line entry point for the new script.
