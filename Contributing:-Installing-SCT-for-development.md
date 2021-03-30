@@ -62,7 +62,7 @@ done.
 
 ### Upgraded dependency
 
-Re-running `install_sct` is also not necessary if an upstream `pip` dependency has been upgraded and you want to test it locally (e.g. `ivadomed`). Instead, you can just run:
+Re-running `install_sct` isn't necessary if an upstream `pip` dependency has been upgraded and you want to test it locally (e.g. `ivadomed`). Instead, you can just run:
 
 ```bash
 # Make sure SCT's conda environment is activated first
