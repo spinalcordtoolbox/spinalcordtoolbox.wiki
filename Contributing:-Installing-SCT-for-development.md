@@ -63,5 +63,5 @@ Re-running `install_sct` is also not necessary if an upstream `pip` dependency h
 
 ```bash
 # Make sure SCT's conda environment is activated first
-pip install --upgrade <package-name>
+pip install --upgrade PackageName
 ```
