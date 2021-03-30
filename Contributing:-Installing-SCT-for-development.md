@@ -47,7 +47,7 @@ The changes below require the SCT installation to be refreshed.
 
 ### New CLI command
 
-If a new CLI command is added, you will need to re-run the entire `install_sct` script. `install_sct` contains steps to expose the CLI entry points created inside SCT's `venv_sct` virtual environment.
+If a new CLI command is added, you will need to re-run the entire `install_sct` script. This is because `install_sct` contains steps to expose the CLI entry points created inside SCT's `venv_sct` virtual environment.
 
 ```bash
 ## Create launchers for Python scripts
