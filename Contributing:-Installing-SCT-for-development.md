@@ -1,6 +1,6 @@
-# Developer installation
+## Installing for development
 
-## Code checkout
+First, check out the project using one of the methods below:
 
 If you're a project member, you should have ssh/https access to github.com/neuropoly:
 ```sh
@@ -12,20 +12,14 @@ Else, feel free to fork the project on github and checkout your fork:
 git clone git@github.com:zougloub/spinalcordtoolbox.git
 ```
 
-Or even just do an anonymous clone:
-```sh
-git clone git://github.com/neuropoly/spinalcordtoolbox.git
-```
-
-## Installation of Toolbox Dependencies
-
-SCT bundles some data, rarely-compiled binaries, and even a complete Python installation (through conda).
-When necessary, you can install this by doing:
+Then, run the installer using the following commands:
 
 ~~~
 cd spinalcordtoolbox
 ./install_sct
 ~~~
+
+This will install SCT to a fresh conda environment using `pip install -e .`. It will also download some additional large dependencies, such as datasets, deep learning models, and template files.
 
 ## Using SCT's conda environment
 
@@ -46,3 +40,28 @@ Alternatively, if you are using PyCharm, you can configure your project interpre
 If done correctly, you should be able to run/debug scripts using the same installation as the SCT scripts in your path. 
 
 Comparable steps should be available for the IDE of your choice.
+
+## Reinstalling after changes to packages, CLI, etc.
+
+The changes below require the SCT installation to be refreshed.
+
+### New CLI command
+
+If a new CLI command is added, you won't need to re-run the entire `install_sct` script. Instead, you can simply run:
+
+```bash
+# Make sure SCT's conda environment is activated first
+cd $SCT_DIR
+pip install -e .
+```
+
+And it will create an command-line entry point for the new script.
+
+### Upgraded dependency
+
+Re-running `install_sct` is also not necessary if an upstream `pip` dependency has been upgraded and you want to test it locally (e.g. `ivadomed`). Instead, you can just run:
+
+```bash
+# Make sure SCT's conda environment is activated first
+pip install --upgrade <package-name>
+```
