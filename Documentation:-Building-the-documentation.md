@@ -10,9 +10,12 @@ In our Sphinx config, `sphinx.fail_on_warning` is set, so you won't be able to m
 
 You can also locally build the docs. To do this, you will need to install a few additional dependencies:
 
+```bash
+cd $SCT_DIR
+pip install -e ".[docs]"
 ```
-pip install sphinx sphinx_rtd_theme sphinxcontrib.programoutput recommonmark
-```
+
+This will install `sphinx`, `sphinxcontrib-programoutput`, `recommonmark`, and `sphinx-rtd-theme`.
 
 Then, you can move to the documentation directory and run build commands.
 
