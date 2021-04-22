@@ -1,7 +1,5 @@
 This document describes the high-level architecture of SCT. If you want to familiarize yourself with the code base, you're in the right place!
 
-> Thanks to [**ARCHITECTURE.md**](https://matklad.github.io//2021/02/06/ARCHITECTURE.md.html) and [**JIRA is an antipattern**](https://techcrunch.com/2018/12/09/jira-is-an-antipattern/?) (specifically the section on prose) for inspiring this page.
-
 ## Bird's eye view
 
 On the highest level, `spinalcordtoolbox` is a set of command-line tools used to process spinal cord [MRI imaging data](https://nipy.org/nibabel/tutorials.html#tutorials). SCT's main uses include:
@@ -75,3 +73,5 @@ This is a configuration file containing project-wide options for several differe
 This is currently a holding area for intermediate code (e.g. for research and development). Here, you will find scripts used in the creation of machine learning models, templates, atlases, and more. While SCT may only use the end results of these scripts, it is important to preserve this training and testing code. This is because many of the contributions to SCT are made by research students, and are published as part of conference papers or workshops. So, it helps to have a static location to point back to, in order to provide transparent methodologies.
 
 (Note: There are other directories that are similar in purpose, such as `/util/` and `/flirtsch/`.)
+
+> Thanks to [**ARCHITECTURE.md**](https://matklad.github.io//2021/02/06/ARCHITECTURE.md.html) and [**JIRA is an antipattern**](https://techcrunch.com/2018/12/09/jira-is-an-antipattern/?) (specifically the section on prose) for inspiring this page.
