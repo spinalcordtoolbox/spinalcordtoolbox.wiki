@@ -70,9 +70,15 @@ This is a configuration file containing project-wide options for several differe
 
 ### `./dev/`
 
-This is currently a holding area for intermediate code (e.g. for research and development). Here, you will find scripts used in the creation of machine learning models, templates, atlases, and more. While SCT may only use the end results of these scripts, it is important to preserve this training and testing code. This is because many of the contributions to SCT are made by research students, and are published as part of conference papers or workshops. So, it helps to have a static location to point back to, in order to provide transparent methodologies.
+This is the location for scripts that are used in development, but are not part of the core `spinalcordtoolbox` package. Some examples: 
 
-(Note: There are other directories that are similar in purpose, such as `/util/` and `/flirtsch/`.)
+* Utility scripts to automate menial tasks
+* Scripts used to train machine learning models
+* Scripts used to generate templates/atlases
+
+It is especially important to preserve the training and testing code, because many of the contributions to SCT are made by research students with methods published as part of conference papers or workshops. Storing source code in a static, open location helps provide transparency for the underlying methodologies.
+
+(Note: `/flirtsch/` currently serves a similar purpose, and should be moved to this location as well.)
 
 ----
 
