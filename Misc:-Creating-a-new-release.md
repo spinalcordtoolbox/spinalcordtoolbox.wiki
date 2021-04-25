@@ -1,6 +1,22 @@
-### Checklist for creating a new release
+## Step 1: Updating CHANGES.md with newest PRs
 
 - Make sure to create a **milestone** for the new release and to include it in all relevant PRs. These are used to indicate which PRs should be included in the changelog. ([Helpful search filter](https://github.com/neuropoly/spinalcordtoolbox/pulls?q=is%3Apr+is%3Amerged+no%3Amilestone+merged%3A%3E%3D2020-11-13))
+
+<details>
+<summary> Aside: Convention for naming milestones/releases </summary>
+
+-----
+> When naming the milestone, SCT follows [Semantic Versioning](https://semver.org/), which uses the following convention: MAJOR.MINOR.PATCH, where:
+> - PATCH version when there are backwards-compatible bug fixes or enhancements, without alteration to Python's modules or data/binaries.
+> - MINOR version when there are minor API changes or new functionality in a backwards-compatible manner, or when there are alteration to Python's modules or data/binaries (which requires to re-run SCT installer for people working on the dev version),
+> - MAJOR version when there are major incompatible API changes,
+>
+> Beta releases follow the following convention:
+> - MAJOR.MINOR.PATCH-beta.x (with x = 0, 1, 2, etc.)
+>
+> SCT stable version is indicated in the file **version.txt**. For development version (on master), the version is "dev".# 
+</details>
+
 - Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct. These are used to annotate PR entries in the changelog.
 - Manually run the "[Update changelog and open a pull request](https://github.com/neuropoly/spinalcordtoolbox/actions/workflows/automate-changelog-PR.yml)" GitHub Actions workflow using the title of your milestone.
 
@@ -8,7 +24,8 @@
 
 - Request a review to approve and merge the updated CHANGES.md file.
 
-**On the release branch**
+##  Step 2: Updating the release branch 
+
 - `git checkout release`
 - Merge the latest work into the release branch `git merge --no-ff master`
   - `--no-ff` ensures a merge commit is made. This keeps the history of our `release` branch clear and informative. The pros and cons of using `--no-ff` are discussed [in this StackOverflow thread](https://stackoverflow.com/questions/18126297/when-to-use-the-no-ff-merge-option-in-git)
@@ -21,7 +38,8 @@
   - Travis does an exhaustive test on all supported platforms
   - If you discover bugs, fix them under `jca/X.Y.Z` branch
 
-**Steps on Github**
+## Step 3: Creating the release on GitHub
+
 - On [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
   - **IMPORTANT**: Tag follows the following convention: MAJOR.MINOR.PATCH. Example: 3.0.1
   - **IMPORTANT**: choose Target: `release`
@@ -35,19 +53,8 @@
     COPY/PASTE RESULTS HERE
     ~~~
 
-- Advertise new release:
+## Step 4: Advertise the new release
+
   - http://forum.spinalcordmri.org/c/sct
   - Link to Forum post on Slack Spinal Cord MRI + Mattermost BrainHack
   - [neurostar.org](https://neurostars.org/t/spinal-cord-toolbox-sct-new-release-v5-0-0/17398)
-
-### Convention for naming releases
-
-SCT follows [Semantic Versioning](https://semver.org/), which uses the following convention: MAJOR.MINOR.PATCH, where:
-- PATCH version when there are backwards-compatible bug fixes or enhancements, without alteration to Python's modules or data/binaries.
-- MINOR version when there are minor API changes or new functionality in a backwards-compatible manner, or when there are alteration to Python's modules or data/binaries (which requires to re-run SCT installer for people working on the dev version),
-- MAJOR version when there are major incompatible API changes,
-
-Beta releases follow the following convention:
-- MAJOR.MINOR.PATCH-beta.x (with x = 0, 1, 2, etc.)
-
-SCT stable version is indicated in the file **version.txt**. For development version (on master), the version is "dev".
