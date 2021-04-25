@@ -42,17 +42,17 @@ Run the following steps locally to update the `release` branch
 ## Step 3: Creating the release on GitHub
 
 - On [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
-  - **IMPORTANT**: Tag follows the following convention: MAJOR.MINOR.PATCH. Example: 3.0.1
   - **IMPORTANT**: choose Target: `release`
-  - Name of release: "SCT vX.Y.Z"
+  - Name of release: "SCT vX.Y.Z", where "X.Y.Z" matches the milestone you've already created.
   - Description: Copy/paste the following:
 
     ~~~
     [Release notes and Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md)
     
     Results of `batch_processing.sh`:
-    COPY/PASTE RESULTS HERE
+    COPY/PASTE RESULTS HERE (
     ~~~
+  - (Note: You can copy the results from the latest run of the [Test batch_processing.sh](https://github.com/neuropoly/spinalcordtoolbox/actions/workflows/test-batch-processing.yml) CI workflow.)
 
 ## Step 4: Advertise the new release
 
