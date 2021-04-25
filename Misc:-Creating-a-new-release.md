@@ -1,19 +1,12 @@
 ### Checklist for creating a new release
 
-- Make sure to create a **milestone** for the new release and to include it in all relevant PRs. ([Helpful search filter](https://github.com/neuropoly/spinalcordtoolbox/pulls?q=is%3Apr+is%3Amerged+no%3Amilestone+merged%3A%3E%3D2020-11-13))
-- Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct. ([Helpful search filter](https://github.com/neuropoly/spinalcordtoolbox/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2020-11-13+))
-- Start off from latest master branch: `git checkout master; git pull`
-- Create and switch to temp branch: `git checkout -b jca/vX.Y.Z`
-- `git clean -xdf`: Gets rid of all the files that are not part of the git repos, incl. the ones in .gitignore (that's the "x" flag), so we get a "clean" build.
-- Re-install SCT: `./install_sct` to make sure we use the latest Python's module (for testing)
-- Test the `batch_processing.sh` from an Ubuntu station (for consistency across releases) and make sure the numerical outputs as well as the fsleyes outputs are good.
-  - **Important:** Keep these results accessible for copy/pasting later.
-- Update `CHANGES.md` by running the following command (you need to install [changelog](https://github.com/neuropoly/changelog) first):
-    ~~~
-    changelog --update --name CHANGES.md neuropoly/spinalcordtoolbox
-    ~~~
-- Open PR to merge `jca/vX.Y.Z` --> `master`
-- Once PR is merged: `git checkout master; git pull`
+- Make sure to create a **milestone** for the new release and to include it in all relevant PRs. These are used to indicate which PRs should be included in the changelog. ([Helpful search filter](https://github.com/neuropoly/spinalcordtoolbox/pulls?q=is%3Apr+is%3Amerged+no%3Amilestone+merged%3A%3E%3D2020-11-13))
+- Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct. These are used to annotate PR entries in the changelog.
+- Manually run the "[Update changelog and open a pull request](https://github.com/neuropoly/spinalcordtoolbox/actions/workflows/automate-changelog-PR.yml)" GitHub Actions workflow using the title of your milestone.
+
+![Screenshot from 2021-04-25 14-27-42](https://user-images.githubusercontent.com/16181459/116004823-91a29a80-a5d2-11eb-964d-11ee77b4e6cb.png)
+
+- Once approved and merged, the master branch will be ready to be merged into the release branch (so that a release can be created).
 
 **On the release branch**
 - `git checkout release`
