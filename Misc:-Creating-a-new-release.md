@@ -43,7 +43,7 @@ Run the following steps locally to update the `release` branch
 
 - On [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
   * Tag: Same as milestone (`X.Y.Z`).
-  * Name of release: "SCT vX.Y.Z". (So, version 5.3.0 would be named "SCT v5.3.0".)
+  * Release title: "SCT vX.Y.Z". (So, version 5.3.0 would have the title "SCT v5.3.0".)
   * Description: Copy/paste the following:
 
     ~~~
