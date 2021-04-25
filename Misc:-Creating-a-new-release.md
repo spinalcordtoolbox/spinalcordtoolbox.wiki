@@ -50,7 +50,7 @@ Run the following steps locally to update the `release` branch
     [Release notes and Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md)
     
     Results of `batch_processing.sh`:
-    COPY/PASTE RESULTS HERE (
+    COPY/PASTE RESULTS HERE
     ~~~
   - (Note: You can copy the results from the latest run of the [Test batch_processing.sh](https://github.com/neuropoly/spinalcordtoolbox/actions/workflows/test-batch-processing.yml) CI workflow.)
 
