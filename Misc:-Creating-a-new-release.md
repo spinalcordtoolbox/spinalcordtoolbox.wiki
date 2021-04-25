@@ -47,6 +47,11 @@ Run the following steps locally to update the `release` branch
   - Description: Copy/paste the following:
 
     ~~~
+    Notable changes for vX.Y.Z include:
+      - Summarize the most important changes here.
+      - And here.
+      - etc.
+
     [Release notes and Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md)
     
     Results of `batch_processing.sh`:
