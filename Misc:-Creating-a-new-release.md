@@ -28,7 +28,7 @@
 
 Run the following steps locally to update the `release` branch
 
-- `git checkout master && git pull`
+- `git checkout master && git pull` to fetch the update to `CHANGES.md` you completed earlier.
 - `git checkout release`
 - Merge the latest work into the release branch `git merge --no-ff master`
   - `--no-ff` ensures a merge commit is made. This keeps the history of our `release` branch clear and informative. The pros and cons of using `--no-ff` are discussed [in this StackOverflow thread](https://stackoverflow.com/questions/18126297/when-to-use-the-no-ff-merge-option-in-git)
