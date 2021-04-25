@@ -6,7 +6,7 @@
 
 ![Screenshot from 2021-04-25 14-27-42](https://user-images.githubusercontent.com/16181459/116004823-91a29a80-a5d2-11eb-964d-11ee77b4e6cb.png)
 
-- Once approved and merged, the master branch will be ready to be merged into the release branch (so that a release can be created).
+- Request a review to approve and merge the updated CHANGES.md file.
 
 **On the release branch**
 - `git checkout release`
