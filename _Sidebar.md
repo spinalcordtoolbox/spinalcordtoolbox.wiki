@@ -15,7 +15,7 @@
     * [Moving away from sct.run](./Programming%3A-Moving-away-from-sct.run)
     * [Naming conventions (variables, files)](./Programming%3A-Naming-conventions-(variables,-files))
     * [Sentry](./Programming%3A-Sentry)
-    * [Shell scripts (install_sct, .ci.sh, .travis.sh)](./Programming%3A-Shell-scripts-(install_sct,-.ci.sh,-.travis.sh))
+    * [Shell scripts](./Programming%3A-Shell-scripts)
     * [Single or double quotes](./Programming%3A-Single-or-double-quotes)
     * [Useful file tools in Python](./Programming%3A-Useful-file-tools-in-Python)
   * [Documentation](./Documentation)
