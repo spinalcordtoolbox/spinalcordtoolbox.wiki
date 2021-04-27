@@ -65,3 +65,4 @@ Run the following steps locally to update the `release` branch
   - https://spinalcordmri.slack.com/
   - https://mattermost.brainhack.org/
   - neurostar.org [example of post](https://neurostars.org/t/spinal-cord-toolbox-sct-new-release-v5-0-0/17398)
+  - Twitter @spinaltoolbox
