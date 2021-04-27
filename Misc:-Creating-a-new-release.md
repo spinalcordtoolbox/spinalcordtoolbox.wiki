@@ -62,5 +62,6 @@ Run the following steps locally to update the `release` branch
 ## Step 4: Advertise the new release
 
   - http://forum.spinalcordmri.org/c/sct
-  - Link to Forum post on Slack Spinal Cord MRI + Mattermost BrainHack
-  - [neurostar.org](https://neurostars.org/t/spinal-cord-toolbox-sct-new-release-v5-0-0/17398)
+  - https://spinalcordmri.slack.com/
+  - https://mattermost.brainhack.org/
+  - neurostar.org [example of post](https://neurostars.org/t/spinal-cord-toolbox-sct-new-release-v5-0-0/17398)
