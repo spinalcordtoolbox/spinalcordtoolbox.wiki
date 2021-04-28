@@ -73,7 +73,7 @@ Run the following steps locally to update the `release` branch
 
 Dear SCT users,
 
-We are happy to announce the release of [SCT vX.Y.Z](https://github.com/neuropoly/spinalcordtoolbox/releases/tag/X.Y.Z).
+We are happy to announce the release of [SCT vX.Y.Z](https://github.com/neuropoly/spinalcordtoolbox/releases/tag/X.Y.Z). 🎉
 
 Outstanding changes for this MAJOR/MINOR/PATCH release include:
 
@@ -83,7 +83,7 @@ For a detailed list of changes to the release, click [here](https://spinalcordto
 
 For installation instructions, click [here](https://spinalcordtoolbox.com/en/latest/user_section/installation.html).
 
-If you have any question or feature request, please post in the [SCT forum](http://forum.spinalcordmri.org/c/sct).
+If you have any question or feature request, please post in this forum.
 
 Happy processing!
 
@@ -127,7 +127,9 @@ The Spinal Cord Toolbox Team
 <summary> Twitter post template </summary>
 
 ```
-We are happy to announce that a new version of SCT (vX.Y.Z) has been released! Check out our announcement on @INCForg's @neuroquestion forum: https://neurostars.org/t/spinal-cord-toolbox-sct-new-release-vX-Y-Z 
+We are happy to announce that a new version of SCT (vX.Y.Z) has been released! 🎉
+
+Check out our announcement on @INCForg's @neuroquestion forum: https://neurostars.org/t/spinal-cord-toolbox-sct-new-release-vX-Y-Z 
 ```
 </details>
 
@@ -140,6 +142,8 @@ We are happy to announce that a new version of SCT (vX.Y.Z) has been released! C
 <summary> Slack message template </summary>
 
 ```
-We are happy to announce that a new version of SCT (vX.Y.Z) has been released! Check out our announcement on SCT's forum: 
+We are happy to announce that a new version of SCT (vX.Y.Z) has been released! 🎉 
+
+Check out our announcement on SCT's forum: https://forum.spinalcordmri.org/t/new-release-sct-vX-Y-Z
 ```
 </details>
