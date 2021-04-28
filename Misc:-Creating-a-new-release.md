@@ -83,7 +83,7 @@ For a detailed list of changes to the release, click [here](https://spinalcordto
 
 For installation instructions, click [here](https://spinalcordtoolbox.com/en/latest/user_section/installation.html).
 
-If you have any question or feature request, please post in this forum.
+If you have any questions or feature requests, please post in this forum.
 
 Happy processing!
 
@@ -111,7 +111,7 @@ For a detailed list of changes to the release, click [here](https://spinalcordto
 
 For installation instructions, click [here](https://spinalcordtoolbox.com/en/latest/user_section/installation.html).
 
-If you have any question or feature request, please post in the [SCT forum](http://forum.spinalcordmri.org/c/sct).
+If you have any questions or feature requests, please post in the [SCT forum](http://forum.spinalcordmri.org/c/sct).
 
 Happy processing!
 
