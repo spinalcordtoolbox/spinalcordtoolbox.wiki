@@ -1,6 +1,6 @@
 ## Introduction
 
-`sct_testing` is a custom testing framework that was used before `pytest` was adopted. It can be used as follows:
+`sct_testing` is a custom testing framework that was used before `pytest` was adopted. This is how it's used:
 
 ```bash
 # Run all `sct_testing` tests
