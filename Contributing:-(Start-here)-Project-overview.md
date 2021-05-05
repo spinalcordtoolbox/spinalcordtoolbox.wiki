@@ -38,7 +38,7 @@ Like many Python packages, SCT uses `setuptools` for building the package. Howev
 Because `setup.py` is not enough, we rely on a separate shell script (`install_sct`) to take care of the following extra steps:
 
 * Handling `pytorch-cpu`, which is not available via PyPI.
-* Downloading large dependencies, e.g. deep learning model files.
+* Downloading large non-pip dependencies, e.g. deep learning model files.
 * Editing the user's shell RC file to make the command-line scripts available in the terminal.
 * Running a post-install test that verifies the installation.
 
