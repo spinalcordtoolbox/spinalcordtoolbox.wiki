@@ -68,7 +68,7 @@ This allows us to run the older tests using the newer `pytest` framework.
 
 However, this is just temporary. Eventually the following should happen:
 
-* Remove each "backwards compatibility" wrapper test.
 * Remove each of the original `sct_testing` tests.
+* Remove each "backwards compatibility" wrapper test.
 * Add new `pytest` tests that replicate the same functionality in the old test.
 * Remove `spinalcordtoolbox/scripts/sct_testing.py` itself.
