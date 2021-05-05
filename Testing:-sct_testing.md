@@ -1,4 +1,4 @@
-## Overview
+## Introduction
 
 `sct_testing` is a custom testing framework that was used before `pytest` was adopted. It can be used as follows:
 
