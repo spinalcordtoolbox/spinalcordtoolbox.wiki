@@ -9,7 +9,7 @@ On the highest level, `spinalcordtoolbox` is a set of command-line tools used to
 * **Motion correction:** Subjects may move during MRI scans, so it is helpful to correct motion artifacts and to adjust any shifts between time-axis slices of the image.
 * **Metric calculation:** Typical metrics include cross-sectional area (CSA) of the spinal cord.
 
-SCT's user base consists primarily of researchers, physicians, RF technicians, and radiologists. As such, SCT's primary application is in [medical imaging studies](https://spinalcordtoolbox.com/en/stable/overview/references.html#applications).
+SCT's user base consists primarily of [researchers, physicians, RF technicians, and radiologists](https://spinalcordtoolbox.com/en/latest/overview/testimonials.html). As such, SCT's primary application is in [medical imaging studies](https://spinalcordtoolbox.com/en/latest/overview/studies.html).
 
 ## Codemap
 
