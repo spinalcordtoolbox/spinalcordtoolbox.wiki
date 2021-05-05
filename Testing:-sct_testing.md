@@ -44,7 +44,8 @@ def test_integrity(param_test):
 
 When `sct_testing` is called, it does the following:
 
-1. Finds the test file corresponding to whichever script was specified. (e.g. `--function sct_analyze_lesion` --> `testing/test_sct_analyze_lesion.py`).
+1. Finds the test file corresponding to whichever script was specified.
+    * e.g. `--function sct_analyze_lesion` --> `testing/test_sct_analyze_lesion.py`.
 2. It then calls the `init` function.
 3. Then, it calls the CLI script using whichever arguments are in `default_args`. 
     * e.g. `sct_analyze_lesion default_args[0]` becomes `sct_analyze_lesion -m t2/t2_seg-manual.nii.gz -s t2/t2_seg-manual.nii.gz`
