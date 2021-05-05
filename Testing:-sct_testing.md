@@ -12,7 +12,7 @@ sct_testing --function sct_deepseg_sc
 
 ## How it works
 
-For each CLI script, there is a corresponding test file. For example, `sct_analyze_lesion` corresponds to `testing/test_sct_analyze_lesion.py`, which looks like this:
+For each CLI script offered by SCT, there is a corresponding test file. For example, `sct_analyze_lesion` corresponds to `testing/test_sct_analyze_lesion.py`, which looks like this:
 
 ```python
 def init(param_test):
