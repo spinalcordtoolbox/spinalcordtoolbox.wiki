@@ -21,7 +21,7 @@ Within the `spinalcordtoolbox` package is the `scripts/` submodule. This directo
 
 ### `./spinalcordtoolbox/`
 
-Besides `scripts/`, the `spinalcordtoolbox` package contains several other modules that act as a API backend for the command-line entry points. The idea here is for there to be a separation between layers, with the CLI layer being built on top of the functions in the API layer, as illustrated in the figure below.
+Besides `scripts/`, the `spinalcordtoolbox` package contains several other modules that act as an API backend for the command-line entry points. The idea here is for there to be a separation between layers, with the CLI layer being built on top of the functions in the API layer, as illustrated in the figure below.
 
 <p align="center">
   <img src="https://github.com/spinalcordtoolbox/doc-figures/raw/master/internal-dev-docs/cli-vs-api.png">
