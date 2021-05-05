@@ -17,7 +17,7 @@ The sections below highlight important areas of the code base. These are the are
 
 ### `/spinalcordtoolbox/scripts`
 
-Within the `spinalcordtoolbox` package is the `scripts/` submodule, which contains entry points for the command-line tools. The entry points contain logic for argument parsing and file I/O, but most of the image processing is separated out into other modules.
+Within the `spinalcordtoolbox` package is the `scripts/` submodule. This directory contains entry points for the command-line tools. The entry points contain logic for argument parsing and file I/O, but most of the image processing is separated out into other modules.
 
 ### `./spinalcordtoolbox/`
 
