@@ -15,7 +15,7 @@ SCT's user base consists primarily of [researchers, physicians, RF technicians, 
 
 The sections below highlight important areas of the code base. These are the areas that a recurring contributor would focus on most.
 
-> **Note:** `./` is used to denote the root of this repository.
+> **Note:** `./` is used here to denote the root of this repository.
 
 ### `./spinalcordtoolbox/scripts`
 
