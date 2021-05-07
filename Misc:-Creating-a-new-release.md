@@ -52,7 +52,7 @@ Run the following steps locally to update the `release` branch
       - And here.
       - etc.
 
-    [Release notes and Changelog](https://github.com/neuropoly/spinalcordtoolbox/blob/release/CHANGES.md)
+    [Release notes and Changelog](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/release/CHANGES.md)
     
     Results of `batch_processing.sh`:
     COPY/PASTE RESULTS HERE
