@@ -4,7 +4,7 @@ This document describes the high-level architecture of SCT. If you want to famil
 
 On the highest level, `spinalcordtoolbox` is a set of command-line tools used to process spinal cord [MRI imaging data](https://nipy.org/nibabel/tutorials.html#tutorials). Some of SCT's main uses include:
 
-* **Spinal cord segmentation:** A spinal cord MRI image will typically contain other features, such as vertebral discs and tissue, so it is useful to identify the cord within the image.
+* **Spinal cord segmentation:** A spinal cord MRI image will typically contain other visual features, such as vertebral discs and tissue, so it is useful to identify the cord within the image.
 * **Template registration:** This is a method for aligning scans from different subjects using a common reference space called a 'template'.
 * **Motion correction:** Subjects may move during MRI scans, so it is helpful to correct motion artifacts and to adjust any shifts between time-axis slices of the image.
 * **Metric calculation:** Typical metrics include cross-sectional area (CSA) of the spinal cord.
