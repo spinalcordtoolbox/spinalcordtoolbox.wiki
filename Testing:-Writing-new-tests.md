@@ -28,7 +28,11 @@ For tests, please follow these guidelines:
 
 ## Functional tests
 
-Functional tests exist in the `unit_testing/cli/` folder, and are grouped by script into test files called `sct_cli_${sct_function}.py`. As new tests are written, they should gradually phase out the [**Old functional tests**](https://github.com/neuropoly/spinalcordtoolbox/wiki/Testing:-sct_testing). So, double-check the `testing/` folder for redundancy between old and new tests, and remove older tests when possible. 
+Functional tests exist in the `unit_testing/cli/` folder.
+
+> **Yes**, this is confusing... functional tests in the "unit testing" folder. There is an open issue to reorganize the tests [here](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/3219), and I want to handle this ASAP. -JN.)
+
+The functional tests are grouped by script into test files called `sct_cli_${sct_function}.py`. As new tests are written, they should gradually phase out the [**Old functional tests**](https://github.com/neuropoly/spinalcordtoolbox/wiki/Testing:-sct_testing). So, double-check the `testing/` folder for redundancy between old and new tests, and remove older tests when possible. 
 
 For the newer tests, please follow these guidelines:
 
