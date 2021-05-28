@@ -15,7 +15,7 @@ data[_x]         array      numpy array containing data x.
 remove_tmp_file  int        defined by flag -r
 ~~~
 
-In general, add suffix (not prefix) to standard variable names. For example:
+In general, add a prefix to standard variable names. This makes lists of variables easier to parse when listed alphabetically (e.g. in a debugger). For example:
 ~~~
 path_input
 path_seg
