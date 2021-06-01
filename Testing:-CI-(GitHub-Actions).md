@@ -1,1 +1,22 @@
-TODO for @joshuacwnewton: Write summary of gotchas/tricks discovered in [**Issue #3071**](https://github.com/neuropoly/spinalcordtoolbox/issues/3071) and [**Pull Request #3125**](https://github.com/neuropoly/spinalcordtoolbox/pull/3125).
+### Overview
+
+SCT currently uses continuous integration (CI) to automatically run tests, and to perform code analysis (linting, coverage, etc.) on new contributions. The test suite is run for any commits pushed to a pull request. 
+
+SCT uses GitHub Actions. GH Actions uses 'workflows' to define what should be run. Our workflow files are stored in the [`.github/workflows`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/tree/master/.github/workflows) directory.
+
+> Note: SCT previously used Travis.org for CI testing. After Travis [changed its pricing model](https://www.jeffgeerling.com/blog/2020/travis-cis-new-pricing-plan-threw-wrench-my-open-source-works), we made the switch to GitHub Actions. 
+
+-----
+
+### Manually running workflows
+
+If you would like to run tests for a branch without making a pull request, you can navigate to the [Actions](https://github.com/spinalcordtoolbox/spinalcordtoolbox/actions/) page. Some of the workflows (for example, [`tests.yml`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/actions/workflows/tests.yml) will have a dialog that lets you run the tests manually:
+
+![Screenshot from 2021-06-01 09-49-20](https://user-images.githubusercontent.com/16181459/120334561-ba4b3d80-c2be-11eb-991d-50d93c97a8e1.png)
+
+-----
+
+### CI-related issues
+
+SCT uses a [`CI` label](https://github.com/spinalcordtoolbox/spinalcordtoolbox/labels/CI) to keep track of issues and quirks with GitHub Actions.
+
