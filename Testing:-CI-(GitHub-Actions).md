@@ -1,4 +1,4 @@
-### Overview
+## Overview
 
 SCT currently uses continuous integration (CI) to automatically run tests, and to perform code analysis (linting, coverage, etc.) on new contributions. The test suite is run for any commits pushed to a pull request. 
 
