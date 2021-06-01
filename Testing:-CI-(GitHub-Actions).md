@@ -1,6 +1,8 @@
 ## Overview
 
-SCT currently uses continuous integration (CI) to automatically run tests, and to perform code analysis (linting, coverage, etc.) on new contributions. The test suite is run for any commits pushed to a pull request. 
+SCT currently uses continuous integration (CI) to automatically run tests, and to perform code analysis (linting, coverage, etc.) on new contributions.
+
+For pull requests, only key platforms (macOS, Ubuntu, CentOS) are tested. However, we also test additional platforms (Arch, Debian, WSL) daily using a schedule trigger.
 
 SCT uses GitHub Actions. GH Actions uses 'workflows' to define what should be run. Our workflow files are stored in the [`.github/workflows`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/tree/master/.github/workflows) directory.
 
