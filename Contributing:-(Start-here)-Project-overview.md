@@ -7,7 +7,8 @@ On the highest level, `spinalcordtoolbox` is a set of command-line tools used to
 * **Spinal cord segmentation:** A spinal cord MRI image will typically contain other visual features, such as vertebral discs and tissue, so it is useful to identify the cord within the image.
 * **Template registration:** This is a method for aligning scans from different subjects using a common reference space called a 'template'.
 * **Motion correction:** Subjects may move during MRI scans, so it is helpful to correct motion artifacts and to adjust any shifts between time-axis slices of the image.
-* **Metric calculation:** Typical metrics include cross-sectional area (CSA) of the spinal cord.
+* **Metric calculation:** This includes cross-sectional area (CSA), symmetry, orientation, diameter, and other shape-based metrics of the spinal cord.
+* And many more...
 
 SCT's user base consists primarily of [researchers, physicians, RF technicians, and radiologists](https://spinalcordtoolbox.com/en/latest/overview/testimonials.html). As such, SCT's primary application is in [medical imaging studies](https://spinalcordtoolbox.com/en/latest/overview/studies.html).
 
