@@ -21,13 +21,7 @@ pytest unit_testing/cli/test_cli_sct_deepseg.py
 
 ### Global pytest configuration
 
-Entries within [`setup.cfg`](https://github.com/neuropoly/spinalcordtoolbox/blob/master/setup.cfg) file define which `pytest` settings are applied by default. At time of writing, these are:
-
-```ini
-[tool:pytest]
-addopts = --verbose
-python_files = unit_testing/test_*.py unit_testing/cli/test_*.py
-```
+Entries within [`setup.cfg`](https://github.com/neuropoly/spinalcordtoolbox/blob/master/setup.cfg) file define which `pytest` settings are applied by default.
 
 You can override these settings locally by adding a separate [`pytest.ini`](https://docs.pytest.org/en/stable/customize.html#pytest-ini) file. This takes precedence over `setup.cfg`.
 
