@@ -1,4 +1,4 @@
-![SpinalCordToolbox](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/documentation/source/_static/img/logo_sct.png)
+![SpinalCordToolbox](https://github.com/neuropoly/spinalcordtoolbox/blob/master/documentation/imgs/logo_sct.png)
 
   * [Contributing](./Contributing)
     * [(Start here) Project overview](./Contributing%3A-(Start-here)-Project-overview)
