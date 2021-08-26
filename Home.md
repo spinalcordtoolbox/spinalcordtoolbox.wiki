@@ -1,4 +1,4 @@
-<img src="https://github.com/neuropoly/spinalcordtoolbox/blob/master/documentation/imgs/logo_sct.png" width="250">
+<img src="https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/documentation/source/_static/img/logo_sct.png" width="250">
 
 ## Welcome to the spinalcordtoolbox wiki!
 
