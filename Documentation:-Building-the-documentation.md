@@ -12,6 +12,8 @@ You can also locally build the docs. To do this, you will need to install a few 
 
 ```bash
 cd $SCT_DIR
+source python/etc/profile.d/conda.sh
+conda activate venv_sct
 pip install -e ".[docs]"
 ```
 
