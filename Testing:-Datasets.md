@@ -9,13 +9,13 @@ SCT provides two types of data for use in testing and debugging:
 
 ## Real anatomical images
 
-### `sct_testing_data/`
+### [`sct_testing_data/`](https://github.com/spinalcordtoolbox/sct_testing_data)
 
 This folder contains cropped MRI images for several different modalities/contrasts (`t1`, `t2`, `dmri`, etc.). It also contains processed versions of these images (segmented spinal cords, labeled spinal cords, etc.) so that you don't have to run time-consuming SCT CLI commands to setup your test data.
 
 It is downloaded at the start of each test session using a session-scoped Pytest fixture inside `conftest.py`. Alternatively, you can manually download this folder using the command `sct_download_data -d sct_testing_data`.
 
-### `sct_example_data/`
+### [`sct_example_data/`](https://github.com/spinalcordtoolbox/sct_example_data)
 
 This folder is just like `sct_testing_data/`, except the images are uncropped, so they are larger and will take longer to process. So, to keep your tests light, you should only use images from `sct_testing_data/`. But, `sct_example_data/` is still useful for debugging or reproducing issues.
 
