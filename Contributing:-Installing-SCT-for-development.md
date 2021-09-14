@@ -35,7 +35,7 @@ Alternatively, if you are using PyCharm, you can configure your project interpre
 1. File > Settings > Project: spinalcordtoolbox > **Python interpreter**
 2. Gear in top-right > **Show all**
 3. `+` in top-right > **"Conda environment"** in top-left
-4. Check "Existing environment", then set **Interpreter:** to `/home/joshua/Repos/spinalcordtoolbox/python/envs/venv_sct/bin/python`
+4. Check "Existing environment", then set **Interpreter:** to `/home/user/spinalcordtoolbox/python/envs/venv_sct/bin/python`. (Replace "`/home/user/spinalcordtoolbox/`" with the SCT installation directory you're using for development.)
 
 If done correctly, you should be able to run/debug scripts using the same installation as the SCT scripts in your path. 
 
