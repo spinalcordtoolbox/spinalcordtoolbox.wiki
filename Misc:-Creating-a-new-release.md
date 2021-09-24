@@ -24,7 +24,11 @@
 
 - Request a review to approve and merge the updated CHANGES.md file.
 
-##  Step 2: Updating the release branch 
+##  Step 2: Updating the release branch and creating a release
+
+<TODO: Insert instructions for running new workflow
+
+## Legacy steps: (Preserved while testing new automation workflow -- delete after confirmation that it works @joshuacwnewton)
 
 Run the following steps locally to update the `release` branch
 
