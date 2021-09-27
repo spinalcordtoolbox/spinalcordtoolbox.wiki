@@ -58,11 +58,11 @@ Dear SCT users,
 
 We are happy to announce the release of [SCT vX.Y.Z](https://github.com/neuropoly/spinalcordtoolbox/releases/tag/X.Y.Z). 🎉
 
-Outstanding changes for this MAJOR/MINOR/PATCH release include:
+The most notable changes for this MAJOR/MINOR/PATCH release include:
 
 * 
 
-For a detailed list of changes to the release, click [here](https://spinalcordtoolbox.com/en/latest/dev_section/CHANGES.html).
+For the full list of changes included in this release, click [here](https://spinalcordtoolbox.com/en/latest/dev_section/CHANGES.html).
 
 For installation instructions, click [here](https://spinalcordtoolbox.com/en/latest/user_section/installation.html).
 
@@ -84,11 +84,11 @@ Dear neuroimaging community,
 
 We are happy to announce the release of [SCT vX.Y.Z](https://github.com/neuropoly/spinalcordtoolbox/releases/tag/X.Y.Z).
 
-Outstanding changes for this MAJOR/MINOR/PATCH release include:
+The most notable changes for this MAJOR/MINOR/PATCH release include:
 
 * 
 
-For a detailed list of changes to the release, click [here](https://spinalcordtoolbox.com/en/latest/dev_section/CHANGES.html).
+For the full list of changes included in this release, click [here](https://spinalcordtoolbox.com/en/latest/dev_section/CHANGES.html).
 
 For installation instructions, click [here](https://spinalcordtoolbox.com/en/latest/user_section/installation.html).
 
