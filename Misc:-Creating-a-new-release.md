@@ -46,9 +46,7 @@ A template is provided in the automatically-created release. You will need to fi
 
 # Step 3: Advertise the new release
 
-### Step 3a: Forums
-
-  - http://forum.spinalcordmri.org/c/sct
+### Forums (SCT Forum: [spinalcordmri.org](http://forum.spinalcordmri.org/c/sct), Neurostars: [neurostars.org](https://neurostars.org/c/announcements/6))
 
 <details>
 <summary> SCT forum post template </summary>
@@ -76,8 +74,6 @@ The Spinal Cord Toolbox Team
 ```
 </details>
 
-  - https://neurostars.org/c/announcements/6
-
 <details>
 <summary> Neurostars forum post template </summary>
 
@@ -104,9 +100,7 @@ The Spinal Cord Toolbox Team
 ```
 </details>
 
-### Step 3b: Twitter
-
-  - Twitter [@SpinalToolbox](https://twitter.com/SpinalToolbox)
+### Twitter [@SpinalToolbox](https://twitter.com/SpinalToolbox)
 
 <details> 
 <summary> Twitter post template </summary>
@@ -118,10 +112,7 @@ Check out our announcement on @INCForg's @neuroquestion forum: https://neurostar
 ```
 </details>
 
-### Step 3c: Slack channels
-
-  - https://mattermost.brainhack.org/
-  - https://spinalcordmri.slack.com/
+### Slack ([Spinal Cord MRI group](https://spinalcordmri.slack.com/), [BrainHack](https://mattermost.brainhack.org/))
 
 <details>
 <summary> Slack message template </summary>
@@ -132,3 +123,9 @@ We are happy to announce that a new version of SCT (vX.Y.Z) has been released! ð
 Check out our announcement on SCT's forum: https://forum.spinalcordmri.org/t/new-release-sct-vX-Y-Z
 ```
 </details>
+
+# Step 4: Informing SCT users that their requests have been addressed
+
+Some bugs and features  are reported by users on the forum. These are tagged with the `spinalcordmri.org` label. You can check the [closed issues](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues?q=label%3Aspinalcordmri.org+is%3Aclosed+is%3Aissue+sort%3Aupdated-desc) filter to see which issues have been closed since the last release.
+
+Each issue should have a corresponding SCT forum link, so please let the user know of the new release in a comment on the post.
