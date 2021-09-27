@@ -128,4 +128,8 @@ Check out our announcement on SCT's forum: https://forum.spinalcordmri.org/t/new
 
 Some bugs and features  are reported by users on the forum. These are tagged with the `spinalcordmri.org` label. You can check the [closed issues](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues?q=label%3Aspinalcordmri.org+is%3Aissue+closed%3A%3E2021-04-01+sort%3Aupdated-desc) filter to see which issues have been closed since the last release.
 
-Each issue should have a corresponding SCT forum link, so please let the user know of the new release in a comment on the post.
+Each issue should have a corresponding SCT forum link, so if you think it is useful to let them know (e.g. they were waiting for the release), please respond with a link to the new release in a comment on the post. E.g.
+
+```
+Update: This feature has now been introduced as of [SCT v5.4](https://forum.spinalcordmri.org/t/new-release-sct-v5-4). :tada:
+```
