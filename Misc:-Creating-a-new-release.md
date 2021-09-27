@@ -41,7 +41,7 @@ This workflow uses a bot account to automatically perform the following steps:
 
 A template is provided in the automatically-created release. You will need to fill out two things:
 
-1. An overview of the most important changes. (You can look at previous releases for examples of what this looks like.)
+1. An overview of the most important changes. (You can look at [previous releases](https://github.com/spinalcordtoolbox/spinalcordtoolbox/releases/tag/5.4) for examples of what this looks like.)
 2. The most recent `batch_processing.sh` results. (These can be copied and pasted from [here](https://github.com/neuropoly/spinalcordtoolbox/actions/workflows/test-batch-processing.yml).)
 
 # Step 3: Advertise the new release
