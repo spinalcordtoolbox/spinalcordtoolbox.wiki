@@ -34,7 +34,8 @@ This workflow uses a bot account to automatically perform the following steps:
 * Merges the `master` branch into the `release` branch.
 * Updates the file `./requirements-freeze.txt`, which contains up-to-date dependencies frozen for the release. 
 * Updates the file `./spinalcordtoolbox/version.txt` to match the provided milestone number.
-* Create a new GitHub release pointing to the `release` branch.
+* Creates a new tag corresponding to the milestone number (e.g. 5.4), pointing at the `release` branch.
+* Creates a new GitHub release associated with the new tag.
 
 ### Step 2b: Manually filling in the body of the release
 
