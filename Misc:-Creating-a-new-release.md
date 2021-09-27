@@ -1,71 +1,51 @@
-## Step 1: Updating CHANGES.md with newest PRs
+# Step 1: Updating the changelog
 
-- Make sure to create a **milestone** for the new release and to include it in all relevant PRs. These are used to indicate which PRs should be included in the changelog. ([Helpful search filter](https://github.com/neuropoly/spinalcordtoolbox/pulls?q=is%3Apr+is%3Amerged+no%3Amilestone+merged%3A%3E%3D2020-11-13))
+### Step 1a: Proofreading the newest PRs
 
-<details>
-<summary> Aside: Convention for naming milestones/releases </summary>
+Look over the [PRs since the last release date](https://github.com/neuropoly/spinalcordtoolbox/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2021-09-27) and check to see that they match the criteria listed below:
 
------
-> When naming the milestone, SCT follows [Semantic Versioning](https://semver.org/), which uses the following convention: MAJOR.MINOR.PATCH, where:
-> - PATCH version when there are backwards-compatible bug fixes or enhancements, without alteration to Python's modules or data/binaries.
-> - MINOR version when there are minor API changes or new functionality in a backwards-compatible manner, or when there are alteration to Python's modules or data/binaries (which requires to re-run SCT installer for people working on the dev version),
-> - MAJOR version when there are major incompatible API changes,
->
-> Beta releases follow the following convention:
-> - MAJOR.MINOR.PATCH-beta.x (with x = 0, 1, 2, etc.)
->
-> SCT stable version is indicated in the file **version.txt**. For development version (on master), the version is "dev".# 
-</details>
+1. Make sure that all relevant PRs are tagged with a milestone for the upcoming release. Milestones are used to indicate which PRs should be included in the changelog. 
+    - Currently, we number our releases using 5.X minor releases. 
+    - SCT does not currently release patch versions. This is done partially because we currently have no way to upgrade an existing installation (rendering patches equivalent to minor releases), and partially because the size of our development team does not allow us to be agile enough to release quick patches.
+2. Make sure that each PR is tagged with the necessary labels.
+    - Each pull request should have one dark-purple label, which is used to group PRs into categories (feature, bug, enhancement, etc.).
+    - Each pull request should also have one or more light-purple labels corresponding to the area of the codebase that the changes affect.
+3. Make sure that PR titles are informative, and that they don't contain any redundant info (SCT function names, periods, etc.).
+    - For example, a PR titled "Add single method to sct_compute_snr." that is also tagged with the "`sct_compute_snr`" label will come out looking like this in the changelog: "**sct_compute_snr**: Add single method to sct_compute_snr.." So, try to avoid this!
 
-- Make sure that PRs [labels](https://github.com/neuropoly/spinalcordtoolbox/blob/master/CONTRIBUTING.rst#other-pr-fields) are correct. These are used to annotate PR entries in the changelog.
-- Manually run the "[Update changelog and open a pull request](https://github.com/neuropoly/spinalcordtoolbox/actions/workflows/automate-changelog-PR.yml)" GitHub Actions workflow using the title of your milestone.
+### Step 1b: Updating the changelog (`CHANGES.md`) with the newest PRs
 
-![Screenshot from 2021-04-25 14-27-42](https://user-images.githubusercontent.com/16181459/116004823-91a29a80-a5d2-11eb-964d-11ee77b4e6cb.png)
+Once all of the PRs have been proofread, you can manually run the "[Update changelog and open a pull request](https://github.com/neuropoly/spinalcordtoolbox/actions/workflows/automate-changelog-PR.yml)" GitHub Actions workflow using the title of your milestone.
 
-- Request a review to approve and merge the updated CHANGES.md file.
+![Screenshot from 2021-09-27 14-33-13](https://user-images.githubusercontent.com/16181459/134965666-66b4a0d0-57e1-4d22-a85f-8b2ef0d1ae7d.png)
 
-##  Step 2: Updating the release branch and creating a release
+After this is run, a bot account will open a PR to automatically update the changelog, after which you can request a review to approve and merge the updated CHANGES.md file.
 
-<TODO: Insert instructions for running new workflow
+# Step 2: Creating a release 
 
-## Legacy steps: (Preserved while testing new automation workflow -- delete after confirmation that it works @joshuacwnewton)
+### Step 2a: Updating the release branch and creating a release
 
-Run the following steps locally to update the `release` branch
+Once the changelog is updated for the release, you can then manually run the "[Create release](https://github.com/spinalcordtoolbox/spinalcordtoolbox/actions/workflows/create-release.yml)" GitHub Actions workflow using the title of your milestone. 
 
-- `git checkout master && git pull` to fetch the update to `CHANGES.md` you completed earlier.
-- `git checkout release`
-- Merge the latest work into the release branch `git merge --no-ff master`
-  - `--no-ff` ensures a merge commit is made. This keeps the history of our `release` branch clear and informative. The pros and cons of using `--no-ff` are discussed [in this StackOverflow thread](https://stackoverflow.com/questions/18126297/when-to-use-the-no-ff-merge-option-in-git)
-- Generate a `requirements-freeze.txt` file using the `install/generate-requirements-freeze.sh` script in the SCT repo.
-   - This script automates a few additional steps that we need to take beyond the usual `pip freeze > requirements.txt`.
-- Commit the updated `requirements-freeze.txt`
-- Edit version.txt (example: 3.0.1), then commit
-- push to origin/release
-- Wait for GitHub Actions to [pass on `release`](https://travis-ci.org/github/neuropoly/spinalcordtoolbox/branches).
+![Screenshot from 2021-09-27 14-31-59](https://user-images.githubusercontent.com/16181459/134965748-5bab7540-e368-444a-8ce4-2e293b881cb8.png)
 
-## Step 3: Creating the release on GitHub
+This workflow uses a bot account to automatically perform the following steps:
 
-- On [GitHub/releases](https://github.com/neuropoly/spinalcordtoolbox/releases): create new release (new tag will be created automatically)
-  * Tag: Same as milestone (`X.Y.Z`).
-  * Release title: "SCT vX.Y.Z". (So, version 5.3.0 would have the title "SCT v5.3.0".)
-  * Description: Copy/paste the following:
+* Merges the `master` branch into the `release` branch.
+* Updates the file `./requirements-freeze.txt`, which contains up-to-date dependencies frozen for the release. 
+* Updates the file `./spinalcordtoolbox/version.txt` to match the provided milestone number.
+* Create a new GitHub release pointing to the `release` branch.
 
-    ~~~
-    Notable changes for vX.Y.Z include:
-      - Summarize the most important changes here.
-      - And here.
-      - etc.
+### Step 2b: Manually filling in the body of the release
 
-    [Release notes and Changelog](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/release/CHANGES.md)
-    
-    Results of `batch_processing.sh`:
-    COPY/PASTE RESULTS HERE
-    ~~~
-  - (Note: You can copy the results from the latest run of the [Test batch_processing.sh](https://github.com/neuropoly/spinalcordtoolbox/actions/workflows/test-batch-processing.yml) CI workflow.)
+A template is provided in the automatically-created release. You will need to fill out two things:
 
-## Step 4: Advertise the new release
+1. An overview of the most important changes. (You can look at previous releases for examples of what this looks like.)
+2. The most recent `batch_processing.sh` results. (These can be copied and pasted from [here](https://github.com/neuropoly/spinalcordtoolbox/actions/workflows/test-batch-processing.yml).)
 
-#### Forums
+# Step 3: Advertise the new release
+
+### Step 3a: Forums
 
   - http://forum.spinalcordmri.org/c/sct
 
@@ -123,7 +103,7 @@ The Spinal Cord Toolbox Team
 ```
 </details>
 
-#### Twitter
+### Step 3b: Twitter
 
   - Twitter [@SpinalToolbox](https://twitter.com/SpinalToolbox)
 
@@ -137,7 +117,7 @@ Check out our announcement on @INCForg's @neuroquestion forum: https://neurostar
 ```
 </details>
 
-#### Slack channels
+### Step 3c: Slack channels
 
   - https://mattermost.brainhack.org/
   - https://spinalcordmri.slack.com/
