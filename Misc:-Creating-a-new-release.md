@@ -124,7 +124,7 @@ Check out our announcement on SCT's forum: https://forum.spinalcordmri.org/t/new
 ```
 </details>
 
-# Step 4: Informing SCT users that their requests have been addressed
+# Step 4: Inform users that their requests have been addressed
 
 Some bugs and features  are reported by users on the forum. These are tagged with the `spinalcordmri.org` label. You can check the [closed issues](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues?q=label%3Aspinalcordmri.org+is%3Aclosed+is%3Aissue+sort%3Aupdated-desc) filter to see which issues have been closed since the last release.
 
