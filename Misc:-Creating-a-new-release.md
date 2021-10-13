@@ -1,6 +1,6 @@
 # Step 0: Manually testing the FSLeyes integration script
 
-SCT currently provides a GUI script that allows users to run SCT commands via FSLeyes (a popular image viewer for NIfTI files). This script is valuable to SCT and its users, but it's not easy to programmatically test this script using our `pytest` test suite for multiple reasons:
+SCT currently provides a [FSLeyes integration script](https://spinalcordtoolbox.com/user_section/fsleyes.html) that allows users to run SCT commands via FSLeyes (a popular image viewer for NIfTI files). This script is valuable to SCT and its users, but it's not easy to programmatically test this script using our `pytest` test suite for multiple reasons:
 
 * The script relies on the outer context from FSLeyes to function.
 * GUI testing for WxPython requires an entirely different skillset than testing, say, a numerical script based on NumPy. 
