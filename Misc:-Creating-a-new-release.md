@@ -15,7 +15,7 @@ To do this:
 4. Click "File > Run Script", then navigate to `${SCT_DIR}/contrib/fsl_integration` and open `sct_plugin.py`.
 5. Manually test out the script using the following procedure:
 
-* Try running the scripts for typical input data (e.g. `sct_testing_data`).
+* Try running the scripts on typical input data (e.g. `sct_testing_data`). The FSLeyes integration is just a wrapper for the commands themselves, so they should function identically to how they would in our actual `pytest` test suite.
 * Click on each button you see. Try to drag elements around. Try running a command then stopping it. Get creative! Think of outside-of-the-box ways to break it.
 
 Once you've confirmed that typical usage is error-free, continue to making the release.
