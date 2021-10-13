@@ -1,3 +1,25 @@
+# Step 0: Manually testing the FSLeyes integration script
+
+SCT currently provides a GUI script that allows users to run SCT commands via FSLeyes (a popular image viewer for NIfTI files). This script is valuable to SCT and its users, but it's not easy to programmatically test this script using our `pytest` test suite for multiple reasons:
+
+* The script relies on the outer context from FSLeyes to function.
+* GUI testing for WxPython requires an entirely different skillset than testing, say, a numerical script based on NumPy. 
+
+So, rather than writing tests for the script, we've opted to manually test this script prior to release. That way, we can at least ensure that the stable version of SCT ships with a bug-free FSLeyes integration.
+
+To do this: 
+
+1. Ensure that the development version of SCT is installed on your system, and that you've checked out the latest commit on master.
+2. Download and install the latest version of FSLeyes [into a conda environment](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FSLeyes#Install_from_conda-forge_.28recommended.29).
+3. Run `fsleyes` from the command line.
+4. Click "File > Run Script", then navigate to `${SCT_DIR}/contrib/fsl_integration` and open `sct_plugin.py`.
+5. Manually test out the script using the following procedure:
+
+* Try running the scripts for typical input data (e.g. `sct_testing_data`).
+* Click on each button you see. Try to drag elements around. Try running a command then stopping it. Get creative! Think of outside-of-the-box ways to break it.
+
+Once you've confirmed that typical usage is error-free, continue to making the release.
+
 # Step 1: Updating the changelog
 
 ### Step 1a: Proofreading the newest PRs
