@@ -57,11 +57,9 @@ This is a separate directory containing setup scripts for packaging and releasin
 
 This directory contains documentation pages written for [Sphinx](https://www.sphinx-doc.org/en/master/) and [ReadTheDocs](https://readthedocs.org/). For more information, refer to the [Documentation](https://github.com/neuropoly/spinalcordtoolbox/wiki/Documentation) Wiki section.
 
-### `./unit_testing/`
+### `./testing/`
 
-This directory is where new Pytest tests are written. For more information, refer to the [Testing](https://github.com/neuropoly/spinalcordtoolbox/wiki/Testing) Wiki page.
-
-(Note: You may notice that there are other testing directories, such as `/tests/`, `/testing/`, and `/spinalcordtoolbox/testing/`. These directories are left over from previous testing setups, and will be cleaned up as part of [Issue #3219](https://github.com/neuropoly/spinalcordtoolbox/issues/3219).)
+This directory is where new Pytest tests are written. For more information about the types of tests, how to run tests, and how to write tests, refer to the [Testing](https://github.com/neuropoly/spinalcordtoolbox/wiki/Testing) Wiki page.
 
 ### `./.github/workflows/`
 
@@ -80,8 +78,6 @@ This is the location for scripts that are used in development, but are not part 
 * Scripts used to generate templates/atlases
 
 It is especially important to preserve the training and testing code, because many of the contributions to SCT are made by research students with methods published as part of conference papers or workshops. Storing source code in a static, open location helps provide transparency for the underlying methodologies.
-
-(Note: `/flirtsch/` currently serves a similar purpose, and should be moved to this location as well.)
 
 ----
 
