@@ -32,11 +32,9 @@ Besides `scripts/`, the `spinalcordtoolbox` package contains several other modul
 
 The goal of separating out core functionality like this is to allow developers to build their own scripts on top the modules within `spinalcordtoolbox`. For more information about the separation of layers, refer to the [API code vs. CLI code](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-API-code-vs-CLI-code) page.
 
-### → `./setup.py`
+### → `./setup.py` and `./install_sct`
 
 Like many Python packages, SCT uses `setuptools` for building the package. However, `setup.py` can't currently be used to fully install the package and its dependencies for the reasons outlined in [Issue #1526: Packaging](https://github.com/neuropoly/spinalcordtoolbox/issues/1526) and [Issue #2669: Packaging Dependencies](https://github.com/neuropoly/spinalcordtoolbox/issues/2669). 
-
-### → `./install_sct`
 
 Because `setup.py` is not enough, we rely on a separate shell script (`install_sct`) to take care of the following extra steps:
 
