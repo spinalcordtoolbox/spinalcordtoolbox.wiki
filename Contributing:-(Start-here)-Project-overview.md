@@ -45,7 +45,7 @@ Because `setup.py` is not enough, we rely on a separate shell script (`install_s
 
 ### → `./bin/`
 
-After installation, this directory is where entry points and pre-compiled binary dependencies are placed. `install_sct` will edit the user's `$PATH` to include this directory so that the command-line tools can be called.
+After installation, this directory is where CLI script entry points and pre-compiled binary dependencies are placed. `install_sct` will edit the user's `$PATH` to include this directory so that the command-line tools can be called.
 
 ### → `./documentation/`
 
