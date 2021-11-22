@@ -61,7 +61,7 @@ This directory is where new Pytest tests are written. For more information about
 
 This directory contains the workflow files that define our GitHub Actions CI builds, including tests and linting style checks.
 
-### → `./setup.cfg` and `./.readthedocs.yml`, 
+### → `./setup.cfg` and `./.readthedocs.yml`
 
 These are a configuration files for various third-party services that SCT developers rely on:
 
