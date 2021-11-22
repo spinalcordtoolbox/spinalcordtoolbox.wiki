@@ -49,10 +49,6 @@ Because `setup.py` is not enough, we rely on a separate shell script (`install_s
 
 After installation, this directory is where entry points and pre-compiled binary dependencies are placed. `install_sct` will edit the user's `$PATH` to include this directory so that the command-line tools can be called.
 
-### `./install/`
-
-This is a separate directory containing setup scripts for packaging and releasing SCT. For example, SCT relies on pre-compiled binary dependencies, and this directory has scripts to help compile those files.
-
 ### `./documentation/`
 
 This directory contains documentation pages written for [Sphinx](https://www.sphinx-doc.org/en/master/) and [ReadTheDocs](https://readthedocs.org/). For more information, refer to the [Documentation](https://github.com/neuropoly/spinalcordtoolbox/wiki/Documentation) Wiki section.
@@ -76,8 +72,9 @@ This is the location for scripts that are used in development, but are not part 
 * Utility scripts to automate menial tasks
 * Scripts used to train machine learning models
 * Scripts used to generate templates/atlases
+* Scripts used to build pre-compiled binaries used by SCT.
 
-It is especially important to preserve the training and testing code, because many of the contributions to SCT are made by research students with methods published as part of conference papers or workshops. Storing source code in a static, open location helps provide transparency for the underlying methodologies.
+It is especially important to preserve the training and testing code for machine learning models, because many of the contributions to SCT are made by research students with methods published as part of conference papers or workshops. Storing source code in a static, open location helps provide transparency for the underlying methodologies.
 
 ----
 
