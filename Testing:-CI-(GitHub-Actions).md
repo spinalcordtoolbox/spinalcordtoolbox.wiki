@@ -12,7 +12,7 @@ SCT uses GitHub Actions. GH Actions uses 'workflows' to define what should be ru
 
 ### Manually running workflows
 
-If you would like to run tests for a branch without making a pull request, you can navigate to the [Actions](https://github.com/spinalcordtoolbox/spinalcordtoolbox/actions/) page. Some of the workflows (for example, [`tests.yml`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/actions/workflows/tests.yml) will have a dialog that lets you run the tests manually:
+If you would like to run tests for a branch without making a pull request, you can navigate to the [Actions](https://github.com/spinalcordtoolbox/spinalcordtoolbox/actions/) page. Some of the workflows (for example, [`tests.yml`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/actions/workflows/tests.yml)) will have a dialog that lets you run the tests manually:
 
 ![Screenshot from 2021-06-01 09-49-20](https://user-images.githubusercontent.com/16181459/120334561-ba4b3d80-c2be-11eb-991d-50d93c97a8e1.png)
 
