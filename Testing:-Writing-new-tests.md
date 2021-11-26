@@ -9,10 +9,10 @@ Below are some general recommendations that apply to all kinds of tests:
 
 * For input data, you can use real anatomical data from `sct_testing_data/`, or create dummy data using a Pytest fixture. Further details can be found on the **[Test data](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Testing%3A-Datasets)** Wiki page.
 * [**Parametrization**](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming:-Test-data#parametrization) can be used to repeat tests across multiple different test cases.
-* Use the built-in pytest fixture [`tmp_path`](https://docs.pytest.org/en/stable/reference.html#std-fixture-tmp_path) as an output folder. This ensures that no new files are left behind by your tests. Ideally, the test data directory (`sct_testing_data/`) should be left in the same state it was in prior to the test. 
-* Use logging in tests (don't print).
+* Use the built-in pytest fixture [`tmp_path`](https://docs.pytest.org/en/stable/reference.html#std-fixture-tmp_path) as an output folder (`-ofolder` in most SCT CLI scripts), or as the root directory for output filepaths (`-o` in most SCT CLI scripts). This ensures that no new files are left behind by your tests. Ideally, the test data directory (`sct_testing_data/`) should be left in the same state it was in prior to the test. 
+* Use logging in tests (don't print). (This lets SCT developers combine different logging levels with [`pytest`'s filtering options](https://docs.pytest.org/en/6.2.x/logging.html) to better analyze test results.)
 * It is a good idea to test the `pass` case and the `fail` case as well.
-* Try not to repeat yourself. If you're using the same setup/initialization steps across multiple tests, consider grouping them into a [fixture](https://docs.pytest.org/en/stable/fixture.html).
+* Try not to repeat yourself. If you're using the same setup/initialization steps across multiple tests, consider grouping them into a [fixture](https://docs.pytest.org/en/stable/fixture.html), or refactoring those tests into a single test using parametrization.
 
 
 ## API tests for `spinalcordtoolbox`
