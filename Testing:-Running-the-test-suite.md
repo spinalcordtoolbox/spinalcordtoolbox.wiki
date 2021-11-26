@@ -31,7 +31,7 @@ SCT does not currently use parallelization for tests. `pytest-xdist` was used fo
 
 ## `batch_processing.sh`
 
-In addition to the test suites above, SCT also provides a shell script called `batch_processing.sh` to demonstrate typical usage of many scripts. While not a proper test, it can sometimes catch errors that existing tests miss, so consider running this script when submitting a larger contribution. You can execute this script as follows:
+In addition to the test suites above, SCT also provides a shell script called `batch_processing.sh` to demonstrate typical usage of SCT's CLI scripts within a pipeline (i.e. chaining multiple CLI scripts together). This script is also run and checked for each pull request using SCT's continuous integration workflows. You can execute this script locally as follows:
 
 
 ```bash
