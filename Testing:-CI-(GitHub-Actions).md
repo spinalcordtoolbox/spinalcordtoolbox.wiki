@@ -1,6 +1,6 @@
 ## Overview
 
-SCT currently uses continuous integration (CI) to automatically run tests, and to perform code analysis (linting, coverage, etc.) on new contributions.
+SCT currently uses [continuous integration (CI)](https://github.com/spinalcordtoolbox/spinalcordtoolbox/actions) to automatically run tests, and to perform code analysis (linting, coverage, etc.) on new contributions.
 
 For pull requests, only key platforms (macOS, Ubuntu, CentOS) are tested. However, we also test additional platforms (Arch, Debian, WSL) daily using a schedule trigger.
 
