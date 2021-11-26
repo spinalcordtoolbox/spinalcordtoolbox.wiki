@@ -4,7 +4,7 @@ This page is about running SCT's test suite. If you would like to write new test
 
 ### Running unit/functional tests
 
-Unit tests and functional tests are run using the [`pytest`](https://docs.pytest.org/en/6.2.x/contents.html) Python package. They are run as part of SCT's [continuous integration builds](https://github.com/spinalcordtoolbox/spinalcordtoolbox/actions). If you would like to test locally, however, you can simply activate the sct `venv` and run `pytest`:
+Unit tests and functional tests are run using the [`pytest`](https://docs.pytest.org/en/6.2.x/contents.html) Python package. They are run as part of SCT's [**Continuous Integration (CI)**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Testing:-CI-(GitHub-Actions)) builds. If you would like to test locally, however, you can simply activate the sct `venv` and run `pytest`:
 
 ``` bash
 # Setup environment
