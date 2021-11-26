@@ -1,4 +1,5 @@
-We use `pytest` to verify that `spinalcordtoolbox` is working correctly. SCT has two main types of tests: [**Unit Tests**](#unit-tests), which test individual functions in SCT's Python API, and [**Functional Tests**](#functional-tests), which test SCT's CLI scripts.
+We use `pytest` to verify that `spinalcordtoolbox` is working correctly. SCT has two main types of tests: [**API Tests**](#API-tests-for-spinalcordtoolbox), which test individual functions in SCT's Python API, and [**CLI Tests**](
+##-CLI-tests-for-spinalcordtoolboxscripts), which test SCT's CLI scripts.
 
 For instructions on how to run the test suite, refer to the **[Running the test suite](https://github.com/neuropoly/spinalcordtoolbox/wiki/Testing%3A-Running-the-test-suite)** Wiki page.
 
@@ -32,9 +33,9 @@ For API tests, please follow these guidelines:
 
 CLI tests exist in the `testing/cli/` folder, and are meant to verify the functionality of each of SCT's CLI scripts found within `spinalcordtoolbox/scripts`. 
 
-Conceptually, you can think of these tests as functional/integration tests, since each CLI script is built on top of functions in SCT's Python API.
+Conceptually, you can think of these tests as functional/integration tests, since each CLI script combines various functions from SCT's Python API.
 
 For CLI tests, please follow these guidelines:
 
-* Call the CLI script using `sct_function.main(args)` instead of using `subprocess`/`sct.run`. This allows things like `pytest.raises` to be used if [checking for an expected exception.](https://docs.pytest.org/en/stable/assert.html#assertions-about-expected-exceptions)
-* Should make a best effort at testing the main functionalities provided by the `sct_function`.
+* Call the CLI script using `import sct_function`, then `sct_function.main(args)` (instead of using `subprocess`/`sct.run`). This allows things like `pytest.raises` to be used if [checking for an expected exception.](https://docs.pytest.org/en/stable/assert.html#assertions-about-expected-exceptions)
+* Tests should make a best effort at testing the main functionalities provided by the `sct_function`. You can refer to [SCT's tutorials](https://spinalcordtoolbox.com/user_section/tutorials.html) to get a sense for how each script is used in practice.
