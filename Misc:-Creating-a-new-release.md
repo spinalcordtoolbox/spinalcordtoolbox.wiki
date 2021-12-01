@@ -148,7 +148,7 @@ Check out our announcement on SCT's forum: https://forum.spinalcordmri.org/t/new
 
 # Step 4: Inform users that their requests have been addressed
 
-Some bugs and features  are reported by users on the forum. These are tagged with the [**`user requested`**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues?q=is%3Aissue+is%3Aopen+label%3A%22user+requested%22) label. You can check the [closed issues](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues?q=label%3Aspinalcordmri.org+is%3Aissue+closed%3A%3E2021-04-01+sort%3Aupdated-desc) filter to see which issues have been closed since the last release.
+Some bugs and features  are reported by users on the forum. These are tagged with the [**`user requested`**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues?q=is%3Aissue+is%3Aopen+label%3A%22user+requested%22) label. You can check the [closed issues](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues?q=label%3A%22user+requested%22+is%3Aissue+closed%3A%3E2021-04-01+sort%3Aupdated-desc+) filter to see which issues have been closed since the last release.
 
 Each issue should have a corresponding SCT forum link, so if you think it is useful for them to know (e.g. they were waiting for the release), then please respond with a kind reply to the thread with a link to the new release in a comment on the post. For example:
 
