@@ -20,11 +20,13 @@ The sections below highlight important areas of the code base. These are the are
 
 ### → `./spinalcordtoolbox/scripts`
 
-This directory contains entry point scripts for the command-line tools. The entry points contain logic for argument parsing and file I/O, but most of the image processing is separated out into other modules.
+This directory contains SCT's command-line scripts. This is the most important part of the project, and is how our users interact with SCT.
+
+These scripts mainly contain argument parsing and file I/O logic, so you can think of them as entry points into the `spinalcordtoolbox` Python package. However, most of the actual image processing is separated out into other modules within `spinalcordtoolbox`.
 
 ### → `./spinalcordtoolbox/`
 
-Besides `scripts/`, the `spinalcordtoolbox` package contains several other modules that act as an API backend for the command-line entry points. The idea here is for there to be a separation between layers, with the CLI layer being built on top of the functions in the API layer, as illustrated in the figure below.
+Besides `scripts/`, the `spinalcordtoolbox` package contains several other modules that act as an API backend for the command-line entry points. The goal is to separate the "CLI layer" from the "API layer", with the CLI layer being built on top of the functions ffrom the API layer, as illustrated in the figure below.
 
 <p align="center">
   <img src="https://github.com/spinalcordtoolbox/doc-figures/raw/master/internal-dev-docs/cli-vs-api.png">
