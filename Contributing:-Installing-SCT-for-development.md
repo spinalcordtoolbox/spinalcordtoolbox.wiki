@@ -51,7 +51,7 @@ If done correctly, you should be able to run/debug scripts using the same instal
 
 Comparable steps should be available for the IDE of your choice.
 
-## Step 5: Installing FSLeyes 
+## Step 4: Installing FSLeyes 
 
 While not strictly necessary, FSLeyes is a very useful tool for viewing and analyzing MRI data. Regular contributors to SCT often work with [NIfTI images](https://radiopaedia.org/articles/nifti-file-format), but typical image viewers cannot open this kind of image, so FSLeyes helps quite a lot for inspecting and understanding these images.
 
