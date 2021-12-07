@@ -17,7 +17,7 @@ git clone git@github.com:{YOUR_USERNAME}/spinalcordtoolbox.git
 If instead you are a recurring member of the SCT developer team, you should have write access to the SCT repository. If so, we recommend working directly from the main `spinalcordtoolbox` repository instead:
 
 ```bash
-git clone git@github.com:neuropoly/spinalcordtoolbox.git
+git clone git@github.com:spinalcordtoolbox/spinalcordtoolbox.git
 ```
 
 ## Step 2: Installing SCT
