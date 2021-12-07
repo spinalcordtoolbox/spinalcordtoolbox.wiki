@@ -62,7 +62,7 @@ source ${SCT_DIR}/python/etc/profile.d/conda.sh
 conda create -c conda-forge -p ~/fsleyes_env fsleyes -y
 ```
 
-Then, to make life even easier, we can add a symbolic link to the `fsleyes` command inside the `/usr/local/bin/` directory. This will allow you to run `fsleyes` directly from your terminal, without having to activate the FSLeyes conda environment.
+Then, to make life even easier, we can add a symbolic link to the `fsleyes` command from inside the `/usr/local/bin/` directory. This will allow you to run `fsleyes` directly from your terminal, without having to activate the FSLeyes conda environment.
 
 ```bash
 sudo ln -s ~/fsleyes_env/bin/fsleyes /usr/local/bin/fsleyes
