@@ -1,16 +1,26 @@
-## Installing for development
+# Installing for development
 
-First, check out the project using one of the methods below:
+SCT is designed for use on macOS and Linux operating systems. If you are using a Windows machine, we recommend that you look into setting up a virtual machine for development.
 
-If you're a project member, you should have ssh/https access to github.com/neuropoly:
-```sh
+## Step 1: Cloning the SCT repository
+
+If you are a first time contributor, we recommend that you first [fork the SCT repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo) to your GitHub account by clicking the **Fork** button in the top-right corner of the page:
+
+![](https://docs.github.com/assets/images/help/repository/fork_button.jpg)
+
+Then, checkout your fork into your local environment using the following command:
+
+```bash
+git clone git@github.com:{YOUR_USERNAME}/spinalcordtoolbox.git
+```
+
+If instead you are a recurring member of the SCT developer team, you should have write access to the SCT repository. If so, we recommend working directly from the main `spinalcordtoolbox` repository instead:
+
+```bash
 git clone git@github.com:neuropoly/spinalcordtoolbox.git
 ```
 
-Else, feel free to fork the project on github and checkout your fork:
-```sh
-git clone git@github.com:zougloub/spinalcordtoolbox.git
-```
+## Step 2: Installing SCT
 
 Then, run the installer using the following commands:
 
@@ -21,16 +31,16 @@ cd spinalcordtoolbox
 
 This will install SCT to a fresh conda environment using `pip install -e .`. It will also download some additional large dependencies, such as datasets, deep learning models, and template files.
 
-## Using SCT's conda environment
+## Step 3: Accessing SCT's conda environment inside your development environment
 
-To activate SCT's python, the following should be done:
+To activate SCT's conda environment, you can run the following commands:
 
-~~~
+~~~bash
 source ${SCT_DIR}/python/etc/profile.d/conda.sh
 conda activate venv_sct
 ~~~
 
-Alternatively, if you are using PyCharm, you can configure your project interpreter to be this conda environment, too.
+Alternatively, if you are using PyCharm, you can configure your project interpreter to be this Python from this conda environment, too.
 
 1. File > Settings > Project: spinalcordtoolbox > **Python interpreter**
 2. Gear in top-right > **Show all**
@@ -41,28 +51,34 @@ If done correctly, you should be able to run/debug scripts using the same instal
 
 Comparable steps should be available for the IDE of your choice.
 
-## Reinstalling after changes to packages, CLI, etc.
+## Step 5: Installing FSLeyes 
 
-The changes below require the SCT installation to be refreshed.
+While not strictly necessary, FSLeyes is a very useful tool for viewing and analyzing MRI data. Regular contributors to SCT often work with [NIfTI images](https://radiopaedia.org/articles/nifti-file-format), but typical image viewers cannot open this kind of image, so FSLeyes helps quite a lot for inspecting and understanding these images.
 
-### New CLI command
-
-If a new CLI command is added, you will need to re-run the entire `install_sct` script. This is because `install_sct` contains steps to expose the CLI entry points created inside SCT's `venv_sct` virtual environment. 
+The easiest way to install FSLeyes is via [`conda`](https://jakevdp.github.io/blog/2016/08/25/conda-myths-and-misconceptions/). And, the quickest way to create a fresh conda environment is to use the copy of Miniconda that ships with SCT:
 
 ```bash
-## Create launchers for Python scripts
-print info "Creating launchers for Python scripts..."
-mkdir -p "$SCT_DIR/$BIN_DIR"
-for file in "$SCT_DIR"/python/envs/venv_sct/bin/*sct*; do
-  cp "$file" "$SCT_DIR/$BIN_DIR/" || die "Problem creating launchers!"
-done.
+source ${SCT_DIR}/python/etc/profile.d/conda.sh
+conda create -c conda-forge -p ~/fsleyes_env fsleyes -y
 ```
 
-`pip install -e .` by itself will only make the new CLI command available in the virtual environment.
+Then, to make life even easier, we can add a symbolic link to the `fsleyes` command inside the `/usr/local/bin/` directory. This will allow you to run `fsleyes` directly from your terminal, without having to activate the FSLeyes conda environment.
 
-### Upgraded dependency
+```bash
+sudo ln -s ~/fsleyes_env/bin/fsleyes /usr/local/bin/fsleyes
+```
 
-Re-running `install_sct` isn't necessary if an upstream `pip` dependency has been upgraded and you want to test it locally (e.g. `ivadomed`). Instead, you can just run:
+Of course, if you're familiar with Anaconda/Miniconda, and know how to create and activate conda environments yourself, then feel free to use a different method if you prefer.
+
+## Reinstalling SCT after changes to packages, CLI, etc.
+
+### If a new CLI command is added
+
+In this case, you will need to re-run the entire `install_sct` script. This is because `install_sct` contains steps to expose the CLI entry points created inside SCT's `venv_sct` virtual environment. 
+
+### If a dependency has been updated
+
+In this case, you can simply activate the conda environment, then run:
 
 ```bash
 # Make sure SCT's conda environment is activated first
