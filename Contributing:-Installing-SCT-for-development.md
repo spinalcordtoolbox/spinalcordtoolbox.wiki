@@ -90,3 +90,11 @@ sudo ln -s ~/fsleyes_env/bin/fsleyes /usr/local/bin/fsleyes
 ```
 
 Of course, if you're familiar with Anaconda/Miniconda, and know how to create and activate conda environments yourself, then feel free to use a different method if you prefer.
+
+## Next steps
+
+If you've installed SCT and are looking for what to do next, we recommend:
+
+* Picking one of SCT's [**"good first issues"**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/labels/good%20first%20issue) to complete. These are small tasks that will help you get familiar with SCT's typical workflow (opening a branch, submitting a pull request, receiving a PR review, and responding to feedback).
+* Once you've found an issue to tackle, take a look at the [NeuroPoly Contributing Guidelines](https://intranet.neuro.polymtl.ca/software-development/contributing). This page provides some basic guidance on using Git/GitHub, including how to open issues, work on branches, and submit pull requests.
+* Finally, if you're interested in becoming a recurring contributor, we recommend trying out SCT's [**tutorials**](https://spinalcordtoolbox.com/user_section/tutorials.html). These pages will introduce to some of the most important commands in the SCT package, and give you a feel for how to apply SCT using real-world data.
