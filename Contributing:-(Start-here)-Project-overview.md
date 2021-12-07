@@ -1,4 +1,4 @@
-This document describes the high-level architecture of SCT. If you want to familiarize yourself with the code base, you're in the right place!
+This document describes the high-level architecture of SCT. If you're looking to familiarize yourself with SCT's codebase, you're in the right place!
 
 ## Bird's eye view
 
