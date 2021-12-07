@@ -1,6 +1,6 @@
 This document describes the high-level architecture of SCT. If you want to familiarize yourself with the code base, you're in the right place!
 
-# Bird's eye view
+## Bird's eye view
 
 On the highest level, `spinalcordtoolbox` is a set of command-line tools used to process spinal cord [MRI imaging data](https://nipy.org/nibabel/tutorials.html#tutorials). Some of SCT's main uses include:
 
@@ -12,7 +12,7 @@ On the highest level, `spinalcordtoolbox` is a set of command-line tools used to
 
 SCT's user base consists primarily of [researchers, physicians, RF technicians, and radiologists](https://spinalcordtoolbox.com/en/latest/overview/testimonials.html). As such, SCT's primary application is in [medical imaging studies](https://spinalcordtoolbox.com/en/latest/overview/studies.html).
 
-# Codemap
+## Codemap
 
 The sections below highlight important areas of the code base. These are the areas that a recurring contributor would focus on most.
 
@@ -79,9 +79,9 @@ This is the location for scripts that are used in development, but are not part 
 
 It is especially important to preserve the training and testing code for machine learning models, because many of the contributions to SCT are made by research students with methods published as part of conference papers or workshops. Storing source code in a static, open location helps provide transparency for the underlying methodologies.
 
-# Next steps
+## Next steps
 
-If you've read this page and are interested in contributing to SCT, please try installing SCT for development using 
+If you've read this page and are interested in contributing to SCT, please try [installing SCT for development](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Contributing%3A-Installing-SCT-for-development) next.
 
 ----
 
