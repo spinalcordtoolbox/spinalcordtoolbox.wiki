@@ -1,6 +1,6 @@
 # Installing for development
 
-SCT is designed for use on macOS and Linux operating systems. If you are using a Windows machine, we recommend that you look into setting up a virtual machine for development.
+> **Note:** SCT is designed for use on macOS and Linux operating systems. If you are using a Windows machine, you won't be able to install SCT natively. In that case, we recommend that you look into [setting up a Linux virtual machine](https://blog.storagecraft.com/the-dead-simple-guide-to-installing-a-linux-virtual-machine-on-windows/) for development.
 
 ## Step 1: Cloning the SCT repository
 
@@ -30,6 +30,29 @@ cd spinalcordtoolbox
 ~~~
 
 This will install SCT to a fresh conda environment using `pip install -e .`. It will also download some additional large dependencies, such as datasets, deep learning models, and template files.
+
+### Step 2b: Reinstalling SCT after changes to packages, CLI, etc.
+
+If at any point, you need to refresh your installation of SCT (to update some part of the installation), you have a few options:
+
+<details> 
+
+* **If you've changed git branches:** Thankfully, the command `./install_sct` will install the `spinalcordtoolbox` package in [Editable Mode](https://stackoverflow.com/a/35064498). So, if you change branches using `git checkout`, then those changes will be automatically reflected in SCT's command-line interface (no reinstall necessary).
+* **If a new CLI command is added:** In this case, you will need to re-run the entire `install_sct` script. This is because `install_sct` contains steps to expose the CLI entry points created inside SCT's `venv_sct` virtual environment. 
+* **If a dependency has been updated**: In this case, you can simply activate the conda environment:
+
+   ```bash
+   source ${SCT_DIR}/python/etc/profile.d/conda.sh
+   conda activate venv_sct
+   ```
+
+   Then run:
+
+   ```bash
+   pip install --upgrade {PACKAGE_NAME}
+   ```
+
+</details>
 
 ## Step 3: Accessing SCT's conda environment inside your development environment
 
@@ -69,18 +92,3 @@ sudo ln -s ~/fsleyes_env/bin/fsleyes /usr/local/bin/fsleyes
 ```
 
 Of course, if you're familiar with Anaconda/Miniconda, and know how to create and activate conda environments yourself, then feel free to use a different method if you prefer.
-
-## Reinstalling SCT after changes to packages, CLI, etc.
-
-### If a new CLI command is added
-
-In this case, you will need to re-run the entire `install_sct` script. This is because `install_sct` contains steps to expose the CLI entry points created inside SCT's `venv_sct` virtual environment. 
-
-### If a dependency has been updated
-
-In this case, you can simply activate the conda environment, then run:
-
-```bash
-# Make sure SCT's conda environment is activated first
-pip install --upgrade PackageName
-```
