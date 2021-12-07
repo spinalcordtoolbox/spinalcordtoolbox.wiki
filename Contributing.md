@@ -2,8 +2,6 @@
 
 Thank you for your interest in contributing to Spinal Cord Toolbox (SCT)! :tada: 
 
-### Getting started
-
 Because this Wiki can be a bit overwhelming at first, we've come up with some steps to get you started with contributing:
 
 1. [Project overview](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing%3A-(Start-here)-Project-overview): Start with this page, which will give you a bird's eye view of how SCT's codebase is structured, as well as provide you with some background context on what SCT is and how it's used.
