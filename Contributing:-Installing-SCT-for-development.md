@@ -63,16 +63,14 @@ source ${SCT_DIR}/python/etc/profile.d/conda.sh
 conda activate venv_sct
 ~~~
 
-Alternatively, if you are using PyCharm, you can configure your project interpreter to be this Python from this conda environment, too.
+Alternatively, if you are using [PyCharm](https://www.jetbrains.com/pycharm/), you can configure your [project's Python interpreter](https://www.jetbrains.com/help/pycharm/configuring-python-interpreter.html) to be the Python from SCT's conda environment. (Comparable steps should be available for the IDE of your choice.)
 
 1. File > Settings > Project: spinalcordtoolbox > **Python interpreter**
 2. Gear in top-right > **Show all**
 3. `+` in top-right > **"Conda environment"** in top-left
 4. Check "Existing environment", then set **Interpreter:** to `/home/user/spinalcordtoolbox/python/envs/venv_sct/bin/python`. (Replace "`/home/user/spinalcordtoolbox/`" with the SCT installation directory you're using for development.)
 
-If done correctly, you should be able to run/debug scripts using the same installation as the SCT scripts in your path. 
-
-Comparable steps should be available for the IDE of your choice.
+If done correctly, you should now be able create run/debug configurations for SCT's CLI scripts using your development installation of SCT.
 
 ## Step 4: Installing FSLeyes 
 
