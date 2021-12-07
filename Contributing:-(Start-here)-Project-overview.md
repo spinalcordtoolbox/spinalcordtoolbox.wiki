@@ -79,6 +79,10 @@ This is the location for scripts that are used in development, but are not part 
 
 It is especially important to preserve the training and testing code for machine learning models, because many of the contributions to SCT are made by research students with methods published as part of conference papers or workshops. Storing source code in a static, open location helps provide transparency for the underlying methodologies.
 
+# Next steps
+
+If you've read this page and are interested in contributing to SCT, please try installing SCT for development using 
+
 ----
 
 > Thanks to [**ARCHITECTURE.md**](https://matklad.github.io//2021/02/06/ARCHITECTURE.md.html) and [**JIRA is an antipattern**](https://techcrunch.com/2018/12/09/jira-is-an-antipattern/?) (specifically the section on prose) for inspiring this page.
