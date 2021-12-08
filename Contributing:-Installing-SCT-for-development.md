@@ -61,7 +61,9 @@ source ${SCT_DIR}/python/etc/profile.d/conda.sh
 conda activate venv_sct
 ~~~
 
-Alternatively, if you are using [PyCharm](https://www.jetbrains.com/pycharm/), you can configure your [project's Python interpreter](https://www.jetbrains.com/help/pycharm/configuring-python-interpreter.html) to be the Python from SCT's conda environment. (Comparable steps should be available for the IDE of your choice.)
+### Alternative for PyCharm users
+
+If you are using [PyCharm](https://www.jetbrains.com/pycharm/), you can configure your [project's Python interpreter](https://www.jetbrains.com/help/pycharm/configuring-python-interpreter.html) to be the Python from SCT's conda environment. (Comparable steps should be available for the IDE of your choice.)
 
 1. File > Settings > Project: spinalcordtoolbox > **Python interpreter**
 2. Gear in top-right > **Show all**
