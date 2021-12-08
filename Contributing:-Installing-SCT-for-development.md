@@ -84,7 +84,7 @@ Done!
 platform linux -- Python 3.7.11, pytest-6.2.5, py-1.11.0, pluggy-1.0.0 -- /home/joshua/repos/spinalcordtoolbox/python/envs/venv_sct/bin/python
 cachedir: .pytest_cache
 rootdir: /home/joshua/repos/spinalcordtoolbox, configfile: setup.cfg
-plugins: console-scripts-1.2.1, ordering-0.6, cov-3.0.0, 
+plugins: console-scripts-1.2.1, ordering-0.6, cov-3.0.0, forked-1.3.0, xdist-2.1.0
 collected 2 items                                                              
 
 repos/spinalcordtoolbox/testing/cli/test_cli_sct_deepseg_sc.py::test_sct_deepseg_sc_check_output_exists PASSED [ 50%]
