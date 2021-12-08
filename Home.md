@@ -4,7 +4,7 @@
 
 This knowledge base contains [internal developer documentation](https://www.danclarke.com/internal-developer-documentation) for SCT developers.
 
-If this is your first time reading this wiki, here are some important pages that will help get you started:
+If this is your first time visiting this wiki, here are some important pages that will help get you started:
 
 1. [Project overview](https://github.com/neuropoly/spinalcordtoolbox/wiki/Contributing%3A-(Start-here)-Project-overview): Start with this page, which will give you a bird's eye view of how SCT's codebase is structured, as well as provide you with some background context on what SCT is and how it's used.
 2. [Installing SCT for development](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Contributing:-Installing-SCT-for-development): After your introduction to the project, you can follow this page to prepare your working environment for development on SCT.
