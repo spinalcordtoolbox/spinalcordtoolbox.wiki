@@ -1,7 +1,5 @@
 # Installing for development
 
-> **Note:** SCT is designed for use on macOS and Linux operating systems. If you are using a Windows machine, you won't be able to install SCT natively. In that case, we recommend that you look into [setting up a Linux virtual machine](https://blog.storagecraft.com/the-dead-simple-guide-to-installing-a-linux-virtual-machine-on-windows/) for development.
-
 ## Step 1: Cloning the SCT repository
 
 If you are a first time contributor, we recommend that you first [fork the SCT repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo) to your GitHub account by clicking the **Fork** button in the top-right corner of the page:
