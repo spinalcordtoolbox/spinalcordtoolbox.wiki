@@ -61,6 +61,30 @@ source ${SCT_DIR}/python/etc/profile.d/conda.sh
 conda activate venv_sct
 ~~~
 
+You should now have access to the packages installed inside SCT's conda environment, and should be able to run commands such as these:
+
+```console
+(venv_sct) joshua@tadpole:~$ which python
+/home/joshua/repos/spinalcordtoolbox/python/envs/venv_sct/bin/python
+(venv_sct) joshua@tadpole:~$ python --version
+Python 3.7.11
+(venv_sct) joshua@tadpole:~$ pytest "${SCT_DIR}/testing/cli/test_cli_sct_deepseg_sc.py"
+Status: 100%|██████████████████████████████| 7.17M/7.17M [00:01<00:00, 5.48MB/s]
+Done!
+
+============================= test session starts ==============================
+platform linux -- Python 3.7.11, pytest-6.2.5, py-1.11.0, pluggy-1.0.0 -- /home/joshua/repos/spinalcordtoolbox/python/envs/venv_sct/bin/python
+cachedir: .pytest_cache
+rootdir: /home/joshua/repos/spinalcordtoolbox, configfile: setup.cfg
+plugins: console-scripts-1.2.1, ordering-0.6, cov-3.0.0, 
+collected 2 items                                                              
+
+repos/spinalcordtoolbox/testing/cli/test_cli_sct_deepseg_sc.py::test_sct_deepseg_sc_check_output_exists PASSED [ 50%]
+repos/spinalcordtoolbox/testing/cli/test_cli_sct_deepseg_sc.py::test_sct_deepseg_sc_qc_report_exists PASSED [100%]
+
+======================== 2 passed, 40 warnings in 7.77s ========================
+```
+
 ### Alternative for PyCharm users
 
 If you are using [PyCharm](https://www.jetbrains.com/pycharm/), you can configure your [project's Python interpreter](https://www.jetbrains.com/help/pycharm/configuring-python-interpreter.html) to be the Python from SCT's conda environment. (Comparable steps should be available for the IDE of your choice.)
