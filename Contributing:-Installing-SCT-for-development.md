@@ -1,5 +1,13 @@
 # Installing for development
 
+Table of Contents:
+
+1. [Cloning SCT](#step-1-cloning-the-sct-repository)
+2. [Installing SCT](#step-2-installing-sct)
+3. [Activating SCT's conda environment](#step-3-accessing-scts-conda-environment-inside-your-development-environment)
+4. [Installing FSLeyes](#step-4-installing-fsleyes)
+5. [Next steps](#next-steps)
+
 ## Step 1: Cloning the SCT repository
 
 If you are a first time contributor, we recommend that you first [fork the SCT repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo) to your GitHub account by clicking the **Fork** button in the top-right corner of the page:
