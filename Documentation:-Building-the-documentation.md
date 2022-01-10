@@ -17,12 +17,11 @@ conda activate venv_sct
 pip install -e ".[docs]"
 ```
 
-This will install `sphinx`, `sphinxcontrib-programoutput`, `recommonmark`, and `sphinx-rtd-theme`.
-
-Then, you can move to the documentation directory and run build commands.
+This will install the necessary dependencies required to build the documentation. Then, you can move to the documentation directory and run build commands.
 
 ```bash
 cd documentation
 # `make clean` removes previous builds, `make html` builds the docs, so combine for ease
 make clean html
+# After the first `make clean html`, you can just run `make html` to save time. :)
 ```
