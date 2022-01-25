@@ -5,7 +5,7 @@ SCT currently provides a [FSLeyes integration script](https://spinalcordtoolbox.
 * The script relies on the outer context from FSLeyes to function.
 * GUI testing for WxPython requires an entirely different skillset than testing, say, a numerical script based on NumPy (and we only have so many developers on hand!)
 
-So, rather than writing tests for the script, we're currently opting to manually test this script prior to release. That way, we can at least ensure that the stable version of SCT ships with a bug-free FSLeyes integration, and we're only required to validate the script once every few months.
+So, rather than writing tests for the script, we're currently opting to manually test this script prior to release. That way, we can at least ensure that the stable version of SCT ships with a bug-free FSLeyes integration, and we're only required to validate the script once every few months. It's not ideal, but currently it's the most pragmatic approach we've been able to come up with.
 
 To do this: 
 
