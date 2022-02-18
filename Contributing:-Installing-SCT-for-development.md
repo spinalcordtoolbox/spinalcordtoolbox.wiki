@@ -6,7 +6,8 @@ Table of Contents:
 2. [Installing SCT](#step-2-installing-sct)
 3. [Activating SCT's conda environment](#step-3-accessing-scts-conda-environment-inside-your-development-environment)
 4. [Installing FSLeyes](#step-4-installing-fsleyes)
-5. [Next steps](#next-steps)
+5. [Linting on every commit](#step-5-linting-automatically)
+6. [Next steps](#next-steps)
 
 ## Step 1: Cloning the SCT repository
 
@@ -122,6 +123,21 @@ sudo ln -s ~/fsleyes_env/bin/fsleyes /usr/local/bin/fsleyes
 ```
 
 Of course, if you're familiar with Anaconda/Miniconda, and know how to create and activate conda environments yourself, then feel free to use a different method if you prefer.
+
+## Step 5: Linting automatically
+
+This step is entirely optional, but may save you some annoyance if/when you submit a pull request.
+The SCT repository is configured to [automatically run Python linting](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/.github/workflows/lint_code.yml) on the code from every pull request, to check the source code formatting, and will prevent merging code which isn't formatted correctly.
+You can avoid failed linting checks by adding a Git pre-commit hook which will automatically run Python linting on your computer before uploading your code to the SCT repository.
+To do this, put the following code in a file called `.git/hooks/pre-commit` (with no file extension) and make it executable (that is, run `chmod +x .git/hooks/pre-commit` inside the repository):
+
+```bash
+#!/bin/bash
+set -eu -o pipefail
+git diff --cached | flake8 --diff
+```
+
+If at some point you want to make a Git commit while bypassing the linting check, you can run `git commit --no-verify`.
 
 ## Next steps
 
