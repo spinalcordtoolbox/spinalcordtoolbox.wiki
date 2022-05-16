@@ -1,5 +1,41 @@
 # Pre-compiled binaries
 
+Currently, SCT depends on 8 total external C++ tools that must be pre-built and packaged:
+
+* 4/8: `ANTs` binaries we borrow from the external ANTs package.
+* 2/8: `ctrDetect` binaries we borrow from an external contributor to SCT.
+* 2/8: `isct_` binaries (from the `spinalcordtoolbox/dev` folder).
+
+These binaries are currently built to target 3 different operating systems:
+
+1. Linux
+2. macOS
+3. Windows
+
+Compiling and packaging these binaries is tedious and error-prone. So, to improve the process, the build and packaging steps have been automated via GitHub Actions workflows. That way, you can use virtual machines to rebuild the binaries whenever you'd like.
+
+## `ANTs` binaries
+
+ANTs is a collection of dozens of command line tools for medical image processing. Of these dozens of tools, SCT uses only 4:
+
+* `antsApplyTransforms`
+* `antsRegistration`
+* `antsSliceRegularizedRegistration`
+* `antsComposeMultiTransform`
+
+These binaries are built using the [`spinalcordtoolbox/build_ANTs`](https://github.com/spinalcordtoolbox/build_ANTs) repository. 
+
+## `ctrDetect` binaries
+
+These binaries were pre-compiled by a collaborator (M. Sdika) and are available at https://www.creatis.insa-lyon.fr/site7/en/ctrDetect.
+
+## 
+
+
+> Note: This page was recently rewritten to explain the automated build process. To view the previous contents, click the dropdown below.
+
+<details>
+
 ## Overview
 
 SCT depends on pre-compiled binaries which the installer puts under `${SCT_DIR}/bin/`. This page explains where these binaries come from and how they are compiled.
@@ -90,3 +126,5 @@ N.B. It does crash sometimes. Just re-launch make and it will start from the lat
 #### DIY
 
 If you want to build your binaries, as of 2017-12-05, you're on your own, but we are working (#1526) on handling bundled vs. system dependencies and building the binaries as part of the installation process (using distribution packages and ultimately setuptools). Feel free to contribute!
+
+</details>
