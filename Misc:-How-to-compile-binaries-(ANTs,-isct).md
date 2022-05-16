@@ -12,7 +12,7 @@ These binaries are currently built to target 3 different operating systems:
 * `binaries_osx`: macOS
 * `binaries_win`: Windows
 
-The binaries are then [packaged together in a single archive](#packaging-the-8-binaries-together), and distributed alongside SCT using the https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/spinalcordtoolbox/scripts/sct_download_data.p function.
+The binaries are then [packaged together in a single archive](#packaging-the-8-binaries-together), and distributed alongside SCT using the [`sct_download_data`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/spinalcordtoolbox/scripts/sct_download_data.py) function.
 
 ----
 
@@ -53,7 +53,7 @@ Because of this, SCT developers end up recompiling the ANTs binaries much more f
 
 To make distributing the 8 binaries easier, we zip them all up into archives together. This has also been automated using the [`spinalcordtoolbox/spinalcordtoolbox-binaries`](https://github.com/spinalcordtoolbox/spinalcordtoolbox-binaries/).
 
-If you need to repackage the binaries, just open a pull request to update the links in workflow file. Then, submit a second pull request to the `spinalcordtoolbox` repository to update the links in https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/spinalcordtoolbox/scripts/sct_download_data.p.
+If you need to repackage the binaries, just open a pull request to update the links in workflow file. Then, submit a second pull request to the `spinalcordtoolbox` repository to update the links in [`sct_download_data`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/spinalcordtoolbox/scripts/sct_download_data.py).
 
 ----
 
