@@ -18,7 +18,7 @@ The binaries are then [packaged together in a single archive](#packaging-the-8-b
 
 ## `isct_` binaries
 
-We use 2 binaries are built from internal C++ source code stored in `spinalcordtoolbox/dev`:
+We use 2 binaries that are built from internal C++ source code stored in `spinalcordtoolbox/dev`:
 
 * `isct_dice_coefficient`
 * `isct_propseg`
@@ -51,7 +51,7 @@ Because of this, SCT developers end up recompiling the ANTs binaries much more f
 
 ## Packaging the 8 binaries together
 
-To make distributing the 8 binaries easier, we zip them all up into archives together. This has also been automated using the [`spinalcordtoolbox/spinalcordtoolbox-binaries`](https://github.com/spinalcordtoolbox/spinalcordtoolbox-binaries/) repository.
+To make distributing the 8 binaries easier, we zip them all up into a single archive (per operating system) together. This has also been automated using the [`spinalcordtoolbox/spinalcordtoolbox-binaries`](https://github.com/spinalcordtoolbox/spinalcordtoolbox-binaries/) repository.
 
 If you need to repackage the binaries, just open a pull request to update the links in workflow file. Then, submit a second pull request to the `spinalcordtoolbox` repository to update the links in [`sct_download_data`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/spinalcordtoolbox/scripts/sct_download_data.py).
 
