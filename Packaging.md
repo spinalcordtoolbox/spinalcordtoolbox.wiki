@@ -1,0 +1,1 @@
+This section includes pages relevant to packaging up and releasing SCT's source code.
