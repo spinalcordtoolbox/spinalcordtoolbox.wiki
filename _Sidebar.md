@@ -30,8 +30,7 @@
     * [Running the test suite](./Testing%3A-Running-the-test-suite)
     * [Writing new tests](./Testing%3A-Writing-new-tests)
     * [sct_testing](./Testing%3A-sct_testing)
-  * [Misc](./Misc)
-  * Packaging
+  * [Packaging](./Packaging)
     * [How to compile C   binaries (ANTs, isct)](./Packaging%3A-How-to-compile-C---binaries-(ANTs,-isct))
     * [How to create a new SCT release](./Packaging%3A-How-to-create-a-new-SCT-release)
     * [Release versioning](./Packaging%3A-Release-versioning)
