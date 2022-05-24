@@ -33,7 +33,7 @@
   * [Misc](./Misc)
     * [Acknowledgements for QC](./Misc%3A-Acknowledgements-for-QC)
   * Packaging
-    * [How to compile binaries (ANTs, isct)](./Packaging%3A-How-to-compile-binaries-(ANTs,-isct))
+    * [How to compile C   binaries (ANTs, isct)](./Packaging%3A-How-to-compile-C---binaries-(ANTs,-isct))
     * [How to create a new SCT release](./Packaging%3A-How-to-create-a-new-SCT-release)
     * [Release Versioning](./Packaging%3A-Release-Versioning)
 
