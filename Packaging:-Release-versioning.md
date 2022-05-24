@@ -1,8 +1,8 @@
 # Release versioning 
 
-The SCT package 
+Spinal Cord Toolbox uses 2 different versioning conventions:
 
-## (main SCT package)
+## Main SCT package
 
 Previously, SCT used Semantic Versioning for its releases. Historically, though, the dev team encountered [4 main complications](https://github.com/spinalcordtoolbox/spinalcordtoolbox/pull/3700#discussion_r819869323) with semantic versioning that, when combined, caused the team to only ever release a new version of SCT once there were significant enough changes to _warrant_ a new release. 
 
