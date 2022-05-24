@@ -12,7 +12,9 @@ NB: If/when SCT becomes pip-installable, issuing patch releases will become much
 
 ## Binary and data dependencies
 
-Currently, for binary and data dependencies, where releases are sporadic and often unplanned, the lab defaults to data-based release names:
+For our binary and data dependencies, releases are sporadic and often unplanned. 
+
+For these kinds of packages, NeuroPoly defaults to date-based release names:
 
 - `r20200101`
 - `r20220518`
