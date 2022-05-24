@@ -32,8 +32,8 @@
     * [sct_testing](./Testing%3A-sct_testing)
   * [Misc](./Misc)
     * [Acknowledgements for QC](./Misc%3A-Acknowledgements-for-QC)
-    * [How to compile binaries (ANTs, isct)](./Misc%3A-How-to-compile-binaries-(ANTs,-isct))
   * Packaging
+    * [How to compile binaries (ANTs, isct)](./Packaging%3A-How-to-compile-binaries-(ANTs,-isct))
     * [How to create a new SCT release](./Packaging%3A-How-to-create-a-new-SCT-release)
     * [Release Versioning](./Packaging%3A-Release-Versioning)
 
