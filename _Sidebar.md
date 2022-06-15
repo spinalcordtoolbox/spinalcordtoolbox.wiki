@@ -12,7 +12,7 @@
     * [General guidelines](./Programming%3A-General-guidelines)
     * [Logging](./Programming%3A-Logging)
     * [Moving away from pyplot](./Programming%3A-Moving-away-from-pyplot)
-    * [Moving away from sct.run](./Programming%3A-Moving-away-from-sct.run)
+    * [Moving away from sct.run and run_proc](./Programming%3A-Moving-away-from-sct.run-and-run_proc)
     * [Naming conventions (variables, files)](./Programming%3A-Naming-conventions-(variables,-files))
     * [Sentry](./Programming%3A-Sentry)
     * [Shell scripts](./Programming%3A-Shell-scripts)
