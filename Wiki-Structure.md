@@ -24,7 +24,7 @@ The tool used by the GitHub Actions workflow has an `options.json` config file. 
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "![SpinalCordToolbox](https://github.com/neuropoly/spinalcordtoolbox/blob/master/documentation/imgs/logo_sct.png)\n\n{{{subitems}}}\n"
+    "category-1": "![SpinalCordToolbox](https://github.com/neuropoly/spinalcordtoolbox/blob/master/documentation/source/_static/img/logo_sct.png)\n\n{{{subitems}}}\n"
   },
   "rules": {
     "exclude": [
@@ -40,7 +40,7 @@ The tool used by the GitHub Actions workflow has an `options.json` config file. 
       "Programming.md",
       "Documentation.md",
       "Testing.md",
-      "Misc"
+      "Packaging.md"
     ]
   },
   "separator": ":-",
