@@ -20,6 +20,7 @@
     * [Useful file tools in Python](./Programming%3A-Useful-file-tools-in-Python)
   * [Documentation](./Documentation)
     * [Adding new documentation (CLI, API)](./Documentation%3A-Adding-new-documentation-(CLI,-API))
+    * [Adding new figures](./Documentation%3A-Adding-new-figures)
     * [Building the documentation](./Documentation%3A-Building-the-documentation)
     * [Creating video tutorials](./Documentation%3A-Creating-video-tutorials)
     * [Sourceforge](./Documentation%3A-Sourceforge)
