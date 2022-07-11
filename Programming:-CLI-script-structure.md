@@ -16,7 +16,6 @@ At the very top of the file, we use a commented section to describe the script a
 
 ```python
 #!/usr/bin/env python
-# -*- coding: utf-8
 #
 # Segmentation of the spinal cord using convolutional neural networks
 #
