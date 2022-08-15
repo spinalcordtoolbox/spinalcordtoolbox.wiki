@@ -37,7 +37,7 @@
     * [How to create a new SCT release](./Packaging%3A-How-to-create-a-new-SCT-release)
     * [Release versioning](./Packaging%3A-Release-versioning)
   * [Websites](./Websites)
-    * [forum.spinalcordmri.org](./Websites%3A-forum.spinalcordmri.org)
+    * [forum.spinalcordmri.org ("SCT Forum")](./Websites%3A-forum.spinalcordmri.org-("SCT-Forum"))
     * [spinalcordmri.org](./Websites%3A-spinalcordmri.org)
     * [spinalcordtoolbox.com](./Websites%3A-spinalcordtoolbox.com)
 
