@@ -10,10 +10,12 @@ Typical moderation tasks include:
 
 * Responding to user questions in the [SCT subforum](https://forum.spinalcordmri.org/c/sct/8)
 
+### Administering the forum
 
-### Administrating the forum
+The web forum is hosted using DigitalOcean. Some useful links:
 
-Typical administration tasks include:
-
-* TBD
-* TBD
+* DigitalOcean Droplet: https://cloud.digitalocean.com/droplets/127632647/
+* DigitalOcean Project: https://cloud.digitalocean.com/projects/12ec554b-d344-44bc-9973-c956f11d032b
+* DigitalOcean Team: https://cloud.digitalocean.com/account/team?i=fff1bd
+* Forum source code/documentation: https://github.com/spinalcordmri/spinalcordmri.github.io
+* Aug 1, 2022 outage troubleshooting: https://neuropoly.slack.com/archives/CB22YP6K0/p1659378599061599
