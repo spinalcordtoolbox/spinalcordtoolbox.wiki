@@ -1,6 +1,6 @@
 # spinalcordtoolbox.com
 
-This website is where we host builds of our Sphinx-based [**Documentation**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Documentation%3A-Building-the-documentation). We use [ReadTheDocs](https://readthedocs.org/projects/spinalcordtoolbox/) for building and hosting the documentation. We also use a custom spinalcordtoolbox.com domain that was purchased using Namecheap.
+This website is where we host builds of SCT's Sphinx-based [**Documentation**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Documentation%3A-Building-the-documentation). We use [ReadTheDocs](https://readthedocs.org/projects/spinalcordtoolbox/) for building and hosting the documentation. We also use a custom spinalcordtoolbox.com domain that was purchased using Namecheap.
 
 ### ReadTheDocs settings
 
