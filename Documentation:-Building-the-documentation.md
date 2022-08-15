@@ -1,6 +1,8 @@
 ### Pull requests
 
-SCT uses Sphinx to build its documentation, and ReadTheDocs to host the documentation. When you create a pull request, the documentation will be automatically built and displayed in GitHub's PR UI every time you push to that branch:
+SCT uses Sphinx to build its documentation, and ReadTheDocs to host the documentation. (You can find more information about hosting on the [**spinalcordtoolbox.com**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Websites%3A-spinalcordtoolbox.com) Wiki page.)
+
+When you create a pull request, the documentation will be automatically built and displayed in GitHub's PR UI every time you push to that branch:
 
 ![](https://user-images.githubusercontent.com/2482071/104243082-0855c680-542e-11eb-9169-0c2c7d5dec9f.png)
 
