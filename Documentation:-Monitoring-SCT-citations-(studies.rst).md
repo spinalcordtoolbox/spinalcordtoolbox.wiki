@@ -10,7 +10,7 @@ To make monitoring easier, we have set up automated Google Scholar alerts that t
 
 Once you have received an alert for a new publication, please use the following steps to update `studies.rst`:
 
-1. Try to obtain a full-text version of the paper (using my [PolyMtl.ca](http://polymtl.ca/) account to log into various journals/publishers websites, or by anonymously making a request on Sci-Hub's request forum)
+1. Try to obtain a full-text version of the paper (using a [PolyMtl.ca](http://polymtl.ca/) account to log into various journals/publishers websites, or by anonymously making a request on Sci-Hub's request forum)
 2. Navigate to the "References" section of the paper to get the citation # within the paper (e.g. [14], etc.)
 3. Ctrl + F for the citation number to try to find the citation in context
 4. Evaluate the nature of the reference to see if it's worth including:
