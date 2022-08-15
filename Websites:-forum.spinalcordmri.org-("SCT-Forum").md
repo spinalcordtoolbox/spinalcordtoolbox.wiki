@@ -10,7 +10,7 @@ The SCT subsection is meant for users to ask questions and discuss their usage o
 
 Even though the parent site, spinalcordmri.org, is [created using Jekyll/GitHub Pages](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Websites%3A-spinalcordmri.org), the tech for the forum itself is completely separate. Instead, the forum is run using Discourse as its software, and DigitalOcean as the hosting platform.
 
-For admins who wish to access the server, you will need to create a Digital Ocean account, then be granted access to [NeuroPoly's DigitalOcean team](https://cloud.digitalocean.com/account/team?i=fff1bd), then navigate to the [forum.spinalcordmri.org droplet](https://cloud.digitalocean.com/droplets/127632647/) for configuration.
+For admins who wish to access the cloud server hosting the forum software, you will need to create a Digital Ocean account, then be granted access to [NeuroPoly's DigitalOcean team](https://cloud.digitalocean.com/account/team?i=fff1bd), then navigate to the [forum.spinalcordmri.org droplet](https://cloud.digitalocean.com/droplets/127632647/) for configuration.
 
 > **NB:** Additional information about the setup and configuration of the DigitalOcean droplet can be found in the [`README.md`](https://github.com/spinalcordmri/spinalcordmri.github.io#readme) within the spinalcordmri.org source code repo.
 
