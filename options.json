@@ -18,7 +18,8 @@
       "Programming.md",
       "Documentation.md",
       "Testing.md",
-      "Packaging.md"
+      "Packaging.md",
+      "Websites.md",
     ]
   },
   "separator": ":-",
