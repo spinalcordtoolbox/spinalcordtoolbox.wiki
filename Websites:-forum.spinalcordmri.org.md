@@ -1,8 +1,8 @@
 # Spinal Cord MRI Forum / SCT Forum
 
-The website ["forum.spinalcordmri.org"](https://forum.spinalcordmri.org/) was [originally envisioned](https://github.com/neuropoly/onboarding/issues/71#issuecomment-1008948573) as a general web forum and community for discussing MRI processing, acquisition, etc. Despite this original intended purpose, however, the spinalcordmri.org forum is often colloquially referred to as the "SCT Forum", because the most active part of the forum is the ["SCT"](https://forum.spinalcordmri.org/c/sct/8) subsection. 
+The website ["forum.spinalcordmri.org"](https://forum.spinalcordmri.org/) was [originally envisioned](https://github.com/neuropoly/onboarding/issues/71#issuecomment-1008948573) as a general web forum and community for discussing MRI processing, acquisition, etc. However, despite this original intended purpose, the spinalcordmri.org forum is often colloquially referred to as the "SCT Forum", because the most active part of the forum is the ["SCT"](https://forum.spinalcordmri.org/c/sct/8) subsection. 
 
-The SCT subsection is meant users to ask questions and discuss their usage of SCT (troubleshooting syntax, reporting bugs, figuring out how to properly apply SCT to their datasets, etc.)
+The SCT subsection is meant for users to ask questions and discuss their usage of SCT (troubleshooting syntax, reporting bugs, figuring out how to properly apply SCT to their datasets, etc.)
 
 > **NB:** You may be wondering why SCT doesn't use [GitHub Discussions](https://github.com/spinalcordtoolbox/spinalcordtoolbox/discussions) for this purpose instead. This is because forum.spinalcord.org was created years before GitHub Discussions was available, and in those years, we have slowly fostered a community and a knowledge bank. Migrating the forum to GitHub would be quite destructive, as we would lose the community and the bank of posts we have built.
 
