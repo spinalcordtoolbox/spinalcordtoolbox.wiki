@@ -3,7 +3,6 @@
   * [Contributing](./Contributing)
     * [(Start here) Project overview](./Contributing%3A-(Start-here)-Project-overview)
     * [Installing SCT for development](./Contributing%3A-Installing-SCT-for-development)
-    * [User questions (SCT forum)](./Contributing%3A-User-questions-(SCT-forum))
   * [Programming](./Programming)
     * [API code vs CLI code](./Programming%3A-API-code-vs-CLI-code)
     * [Argparse usage in CLI scripts](./Programming%3A-Argparse-usage-in-CLI-scripts)
@@ -38,6 +37,7 @@
     * [How to create a new SCT release](./Packaging%3A-How-to-create-a-new-SCT-release)
     * [Release versioning](./Packaging%3A-Release-versioning)
   * [Websites](./Websites)
+    * [forum.spinalcordmri.org](./Websites%3A-forum.spinalcordmri.org)
     * [spinalcordmri.org](./Websites%3A-spinalcordmri.org)
     * [spinalcordtoolbox.com](./Websites%3A-spinalcordtoolbox.com)
 
