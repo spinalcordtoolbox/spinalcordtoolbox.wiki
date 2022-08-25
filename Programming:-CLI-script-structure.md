@@ -36,7 +36,7 @@ Imports should be grouped by type into one of 3 categories. Each import should a
 import os
 import sys
 import argparse
-from typing import List
+from typing import Sequence
 
 # Third party imports
 import numpy as np
