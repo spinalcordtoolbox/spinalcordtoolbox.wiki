@@ -75,7 +75,7 @@ Command-line arguments are explicitly passed to main, rather than implicitly par
 
 ```python
 # Located directly above the `if __name__ == "__main__"` block
-def main(argv: List[str]):
+def main(argv: Sequence[str]):
     parser = get_parser()
     arguments = parser.parse_args(argv)
     verbose = arguments.v
@@ -85,7 +85,7 @@ def main(argv: List[str]):
     # Other functionality follows...
 ```
 
-##### `def main(argv: List[str]):`
+##### `def main(argv: Sequence[str]):`
 
 Each script's `main()` function takes in a list of unparsed arguments. This allows each CLI script to also be called programmatically, which is important when writing [tests for CLI scripts](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Tests#functional-tests-pytest).
 
