@@ -33,4 +33,4 @@ def send_message(sender, recipient, message_body, priority=1):
    """
 ```
 
-Formatting docstrings this way will allow Sphinx's `automodule` to automatically generate  API function descriptions. These are rendered on the [Python API](https://spinalcordtoolbox.com/en/stable/dev_section/api.html) page of the ReadTheDocs documentation website. 
+Formatting docstrings this way will allow Sphinx's `automodule` to automatically generate API function descriptions (although we don't do this currently).
