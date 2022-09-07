@@ -28,7 +28,6 @@
   * [Testing](./Testing)
     * [CI (GitHub Actions)](./Testing%3A-CI-(GitHub-Actions))
     * [Datasets](./Testing%3A-Datasets)
-    * [FSLEyes plugin](./Testing%3A-FSLEyes-plugin)
     * [Running the test suite](./Testing%3A-Running-the-test-suite)
     * [Writing new tests](./Testing%3A-Writing-new-tests)
     * [sct_testing](./Testing%3A-sct_testing)
