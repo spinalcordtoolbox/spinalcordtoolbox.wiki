@@ -11,7 +11,7 @@ These scripts are mostly wrappers around API modules and functions, to provide c
 - Stuff dealing with user input (parsing of options, input sanitization)
 - High-level logic of script
 - Stuff dealing with files, paths, converting data in the right format
-   - Ideally, 
+   - Ideally, all filepaths would be processed and converted to `Image` objects before being passed to API functions.
 - The use of `printv` for coloured/formatted status messages.
 - The use of `parser.error` for input errors, or the use of `printv(type='error')` for non-argument errors.
 
@@ -24,6 +24,7 @@ The API should not be aware of what is happening at a higher level (e.g applicat
 
 #### What goes here
 - Business logic, processing, imaging, analysis, etc
+    - Ideally, all processing would be done directly on Image objects, without any filepath-based saving/loading.
 - Low-level utility stuff (e.g convert an image from a certain format to another)
 - The use of `logging` for status messages.
 - The use of appropriately-typed `Exceptions` for errors.
