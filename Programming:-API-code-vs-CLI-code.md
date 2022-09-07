@@ -5,7 +5,7 @@ Spinalcordtoolbox offers the following:
 
 ## High-level layer (CLI scripts)
 
-These scripts are mostly wrappers around API modules and functions, to provide convenience functionality to users.  Applications developed using the API should go here.
+These scripts are mostly wrappers around API modules and functions, which helps make the API more convenient to use for our non-developer userbase. 
 
 #### What goes here
 - Stuff dealing with user input (parsing of options, input sanitization)
