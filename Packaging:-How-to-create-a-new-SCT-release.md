@@ -5,9 +5,11 @@ SCT currently provides a [FSLeyes integration script](https://spinalcordtoolbox.
 * The script relies on the outer context from FSLeyes to function.
 * GUI testing for WxPython requires an entirely different skillset than testing, say, a numerical script based on NumPy (and we only have so many developers on hand!)
 
-So, rather than writing tests for the script, we're currently opting to manually test this script prior to release. That way, we can at least ensure that the stable version of SCT ships with a bug-free FSLeyes integration, and we're only required to validate the script once every few months. It's not ideal, but currently it's the most pragmatic approach we've been able to come up with.
+Despite these challenges, there are potentially still some ways to automate testing (see [**Issue #3875**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/3875)). 
 
-To do this: 
+But for now, rather than writing tests for the script, we're currently opting to manually test this script prior to release. That way, we can at least ensure that the stable version of SCT ships with a bug-free FSLeyes integration, and we're only required to validate the script once every few months. It's not ideal, but currently it's the most pragmatic approach we've been able to come up with.
+
+### Steps to test the FSLeyes integration script
 
 1. Ensure that the development version of SCT is installed on your system, and that you've checked out the latest commit on master.
 2. Download and install the latest version of FSLeyes [into a conda environment](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FSLeyes#Install_from_conda-forge_.28recommended.29).
