@@ -40,6 +40,8 @@ Like many Python packages, SCT uses `setuptools` for building the package. Howev
 
 Because `setup.py` is not enough, we rely on separate shell scripts (`install_sct` for macOS/Linux, `install_sct.bat` for Windows) to take care of the extra steps described in [this description](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/1526#issue-274568282).
 
+Switching to a pure pip package is unlikely to be undertaken, due to the reasons outlined in [this post](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/1526#issuecomment-1149072025).
+
 ### → `./bin/`
 
 After installation, this directory is where CLI script entry points and pre-compiled binary dependencies are placed. `install_sct` will edit the user's `$PATH` to include this directory so that the command-line tools can be called.
