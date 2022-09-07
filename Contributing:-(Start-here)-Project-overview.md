@@ -63,17 +63,6 @@ These are a configuration files for various third-party services that SCT develo
 - `setup.cfg`: Contains project-wide options for several different Python development packages, including `pytest`, `flake8`, and `coverage`.
 - `.readthedocs.yml`: Contains configuration options specific to ReadTheDocs, the hosting service SCT uses for its documentation.
 
-### → `./dev/`
-
-This is the location for scripts that are used in development, but are not part of the core `spinalcordtoolbox` package. Some examples: 
-
-* Utility scripts to automate menial tasks
-* Scripts used to train machine learning models
-* Scripts used to generate templates/atlases
-* Scripts used to build pre-compiled binaries used by SCT.
-
-It is especially important to preserve the training and testing code for machine learning models, because many of the contributions to SCT are made by research students with methods published as part of conference papers or workshops. Storing source code in a static, open location helps provide transparency for the underlying methodologies.
-
 ## Next steps
 
 If you've read this page and are interested in contributing to SCT, please try [installing SCT for development](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Contributing%3A-Installing-SCT-for-development) next.
