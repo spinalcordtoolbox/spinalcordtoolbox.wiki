@@ -2,7 +2,7 @@
 
 The SCT CLI script `sct_testing` used to be a custom testing framework that SCT used prior to the adoption of `pytest`. The custom framework has since been phased out, and SCT now uses an entirely `pytest`-based test suite. The actual `sct_testing` command has been preserved, though at this point it is simply a wrapper for `pytest`.
 
-The old Wiki page description for `sct_testing` is preserved below, however at this point it is outdated:
+The old (outdated) Wiki page description for `sct_testing` is preserved below:
 
 <details>
 
