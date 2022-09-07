@@ -32,7 +32,7 @@ Besides the `scripts/` directory, the `spinalcordtoolbox` package contains sever
   <img src="https://github.com/spinalcordtoolbox/doc-figures/raw/master/internal-dev-docs/cli-vs-api.png">
 </p>
 
-The goal of separating out core functionality like this is to allow developers to build their own scripts on top the modules within `spinalcordtoolbox`. For more information about the separation of layers, refer to the [API code vs. CLI code](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-API-code-vs-CLI-code) page.
+The goal of separating out core functionality like this is to allow developers to build processing scripts on top the modules within `spinalcordtoolbox`. For more information about the separation of layers, refer to the [API code vs. CLI code](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-API-code-vs-CLI-code) Wiki page.
 
 ### → `./setup.py` and `./install_sct`
 
