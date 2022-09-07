@@ -1,6 +1,6 @@
 Spinalcordtoolbox offers the following:
-- A set of high level command-line tools located in `./spinalcordtoolbox/scripts`
-- A low-level API located in `./spinalcordtoolbox`
+- A set of high-level CLI tools located in `./spinalcordtoolbox/scripts`
+- A low-level API modules located in `./spinalcordtoolbox`
 
 
 ## High-level layer (CLI scripts)
