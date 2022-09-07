@@ -1,3 +1,11 @@
+## `sct_testing`
+
+The SCT CLI script `sct_testing` used to be a custom testing framework that SCT used prior to the adoption of `pytest`. The custom framework has since been phased out, and SCT now uses an entirely `pytest`-based test suite.
+
+The old Wiki page description for `sct_testing` is preserved below, however at this point it is outdated:
+
+<details>
+
 ## Introduction
 
 `sct_testing` is a custom testing framework that SCT created before we started using `pytest`. This is how it's used:
@@ -73,3 +81,5 @@ However, this is just temporary. Eventually the following should happen:
 * Remove each "backwards compatibility" wrapper test.
 * Add new `pytest` tests that replicate the same functionality in the old test.
 * Remove `spinalcordtoolbox/scripts/sct_testing.py` itself.
+
+</details>
