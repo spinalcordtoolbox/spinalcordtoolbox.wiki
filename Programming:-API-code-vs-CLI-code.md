@@ -31,17 +31,22 @@ The API should not be aware of what is happening at a higher level (e.g applicat
 
 #### What does not go here
 - Imports of code from the application layer!
-- High level utilities
-
-
-API code should be called via shared memory and not via subprocess calls.
-Example:
+- In other words, API code should be called via shared memory and not via subprocess calls:
 
 ```python
+# Acceptable: Importing the actual function/class from the API module
 from spinalcordtoolbox.image import Image
-```
+im_in = Image(fname_in).change_type('uint8')
 
-Or alternatively:
-```python
-import spinalcordtoolbox.image as sct_image
+# Acceptable: Importing the module, then accessing the function/class via the module
+import spinalcordtoolbox.image as api_image
+im_in = api_image.Image(fname_in).change_type('uint8')
+
+# Unacceptable: Importing an entire SCT CLI script
+from spinalcordtoolbox.scripts import sct_image
+sct_image.main('-i', fname_in, '-type', 'uint8')
+
+# Unacceptable: Using a subprocess to run an entire SCT CLI script
+from spinalcordtoolbox.utils.sys import run_proc
+run_proc(f"sct_image -i {fname_in} -type uint8")
 ```
