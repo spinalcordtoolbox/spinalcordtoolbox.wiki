@@ -1,6 +1,6 @@
 # Spinal Cord MRI Forum / SCT Forum
 
-The website ["forum.spinalcordmri.org"](https://forum.spinalcordmri.org/) was [originally envisioned](https://github.com/neuropoly/onboarding/issues/71#issuecomment-1008948573) as a general web forum and community for discussing MRI processing, acquisition, etc. However, despite this original intended purpose, the spinalcordmri.org forum is often colloquially referred to as the "SCT Forum", because the most active part of the forum is the ["SCT"](https://forum.spinalcordmri.org/c/sct/8) subsection. 
+The website ["forum.spinalcordmri.org"](https://forum.spinalcordmri.org/) is a subdomain of the [**spinalcordmri.org**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Websites%3A-spinalcordmri.org) website. The forum was [originally envisioned](https://github.com/neuropoly/onboarding/issues/71#issuecomment-1008948573) as a general web forum and community for discussing MRI processing, acquisition, etc. However, despite this original intended purpose, the spinalcordmri.org forum is often colloquially referred to as the "SCT Forum", because the most active part of the forum is the ["SCT"](https://forum.spinalcordmri.org/c/sct/8) subsection. 
 
 The SCT subsection is meant for users to ask questions and discuss their usage of SCT (troubleshooting syntax, reporting bugs, figuring out how to properly apply SCT to their datasets, etc.)
 
