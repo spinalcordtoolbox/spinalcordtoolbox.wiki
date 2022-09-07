@@ -36,11 +36,9 @@ The goal of separating out core functionality like this is to allow developers t
 
 ### → `./setup.py` and `./install_sct`
 
-Like many Python packages, SCT uses `setuptools` for building the package. However, `setup.py` can't currently be used to fully install the package and its dependencies for the reasons outlined in [Issue #1526](https://github.com/neuropoly/spinalcordtoolbox/issues/1526).
+Like many Python packages, SCT uses `setuptools` for building the package. However, `setup.py` can't currently be used to fully install the package and its dependencies.
 
-Because `setup.py` is not enough, we rely on separate shell scripts (`install_sct` for macOS/Linux, `install_sct.bat` for Windows) to take care of the extra steps described in [this description](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/1526#issue-274568282).
-
-Switching to a pure pip package is unlikely to be undertaken, due to the reasons outlined in [this post](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/1526#issuecomment-1149072025).
+Because `setup.py` is not enough, we rely on separate shell scripts (`install_sct` for macOS/Linux, `install_sct.bat` for Windows) to take care of the extra steps described in [Issue #1526](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/1526#issue-274568282). ]ate shell scripts (`install_sct` for macOS/Linux, `install_sct.bat` for Windows) to take care of some extra steps that cannot be easily replicated using a pure `pip` installation. An overview of these steps is provided [Issue #1526](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/1526#issuecomment-1149072025).
 
 ### → `./bin/`
 
