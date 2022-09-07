@@ -4,12 +4,16 @@ Spinalcordtoolbox offers the following:
 
 
 ## High-level layer (CLI scripts)
-These scripts are mostly API wrappers providing convenience functionality to users. Applications developed using the API should go here.
+
+These scripts are mostly wrappers around API modules and functions, to provide convenience functionality to users.  Applications developed using the API should go here.
 
 #### What goes here
-- Stuff dealing with user input (parsing of options, sanitization)
+- Stuff dealing with user input (parsing of options, input sanitization)
 - High-level logic of script
 - Stuff dealing with files, paths, converting data in the right format
+   - Ideally, 
+- The use of `printv` for coloured/formatted status messages.
+- The use of `parser.error` for input errors, or the use of `printv(type='error')` for non-argument errors.
 
 #### What does not go here
 - Any core/business logic related to processing/analysis
@@ -21,6 +25,8 @@ The API should not be aware of what is happening at a higher level (e.g applicat
 #### What goes here
 - Business logic, processing, imaging, analysis, etc
 - Low-level utility stuff (e.g convert an image from a certain format to another)
+- The use of `logging` for status messages.
+- The use of appropriately-typed `Exceptions` for errors.
 
 #### What does not go here
 - Imports of code from the application layer!
