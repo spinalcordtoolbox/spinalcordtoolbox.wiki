@@ -73,6 +73,12 @@ Command-line arguments are explicitly passed to main, rather than implicitly par
 
 ### 4. `main()` function
 
+The main function itself can be broken up into a number of subsections:
+
+#### 4.1 Standardized introductory steps
+
+This is what a standard opening looks like for `main()` functions in SCT CLI scripts:
+
 ```python
 # Located directly above the `if __name__ == "__main__"` block
 def main(argv: Sequence[str]):
@@ -85,25 +91,66 @@ def main(argv: Sequence[str]):
     # Other functionality follows...
 ```
 
-##### `def main(argv: Sequence[str]):`
+##### → `def main(argv: Sequence[str]):`
 
 Each script's `main()` function takes in a list of unparsed arguments. This allows each CLI script to also be called programmatically, which is important when writing [tests for CLI scripts](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-Tests#functional-tests-pytest).
 
-##### `parser = get_parser()`
+##### → `parser = get_parser()`
 
 By convention, each script has a function called `get_parser` which creates an argument parser object.
 
-##### `set_loglevel(verbose=verbose)`
+##### → `set_loglevel(verbose=verbose)`
 
-The global logging level is set here using the `-v` argument. The `set_loglevel` function from the `spinalcordtoolbox.utils` module maps verbosity values (e.g. 0/1/2 or True/False) to corresponding logging levels (`"WARNING", "INFO", "DEBUG"`).
+The global logging level is set here using the `-v` argument. The `set_loglevel` function from the `spinalcordtoolbox.utils` module maps verbosity values (i.e. 0/1/2) to corresponding logging levels (`"WARNING", "INFO", "DEBUG"`).
 
-##### `param = Param()`
+Note that `verbose` is also used beyond API logging; the 0/1/2 values are also often passed as-is to functions such as `printv` and `display_viewer_syntax`.
+
+##### → `param = Param()`
 
 Some SCT scripts use a `Param` object to store default values, and to group and pass parameters needed for specific image processing operations.
 
-##### Other functionality
+#### 4.2 Argument -> variable assignment
 
-The remainder of `main()` then uses the arguments to performing file I/O, image processing, etc.
+Once arguments are parsed by the `ArgumentParser`, they are then are converted into more descriptively-named variables. In this step, sometimes there will be further parsing, too. For example:
+
+```python
+fname_in = os.path.abspath(arguments.i)
+```
+
+#### 4.3 Loading data files
+
+Next, we take any input filepaths and convert them into `Image` objects:
+
+```python
+im_in = os.path.abspath(fname_in)
+```
+
+#### 4.4 Image processing
+
+Once all of the input data has been converted to `Image` objects, we can then import API functions from the `spinalcordtoolbox` package, and use them to process the `Image` objects:
+
+```
+from spinalcordtoolbox.image import concat_data # Imported at the top of the script
+
+im_out = concat_data(im_in, axis=3)
+```
+
+SCT recommends organizing code into discrete API functions, rather than keeping the processing logic in the CLI script itself. This way, API functionality can be reused between multiple different CLI scripts.
+
+For more information about the separation of layers, refer to the [API code vs. CLI code](https://github.com/neuropoly/spinalcordtoolbox/wiki/Programming%3A-API-code-vs-CLI-code) Wiki page.
+
+#### 4.5 Output handling
+
+Now that you have your output `Image` file, the only things left to do are to save the image, then output the path to the image using the `display_viewer_syntax` function. For example:
+
+```python
+    im_out.save(fname_out, dtype=output_type, verbose=verbose)
+    display_viewer_syntax([fname_out], verbose=verbose)
+```
+
+The purpose of the `display_viewer_syntax` function is to display some handy commands that allow the user to open any output files in their image viewer of choice. For example:
+
+![image](https://user-images.githubusercontent.com/16181459/189959788-33b44817-15a9-4478-9527-fb471339dfb2.png)
 
 ----
 
