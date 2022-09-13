@@ -2,10 +2,17 @@ Spinalcordtoolbox offers the following:
 - A set of high-level CLI tools located in `./spinalcordtoolbox/scripts`
 - A low-level API modules located in `./spinalcordtoolbox`
 
+The goal here is to separate the "CLI layer" from the "API layer", with the CLI layer being built on top of the functions from the API layer, as shown in the figure below.
+
+<p align="center">
+  <img src="https://github.com/spinalcordtoolbox/doc-figures/raw/master/internal-dev-docs/cli-vs-api.png">
+</p>
+
+The purpose of separating out core functionality like this is to allow developers to build processing scripts on top the modules within `spinalcordtoolbox`.
 
 ## High-level layer (CLI scripts)
 
-These scripts are mostly wrappers around API modules and functions, which helps make the API more convenient to use for our non-developer userbase. 
+These scripts are mostly wrappers around API modules and functions. Having a command-line interface helps to make SCT's Python API more convenient to use for our non-developer userbase. 
 
 #### What goes here
 - Stuff dealing with user input (parsing of options, input sanitization)
