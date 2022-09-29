@@ -34,7 +34,7 @@ We use 2 binaries that were pre-compiled by a collaborator (M. Sdika):
 * `spine_detect`
 * `spine_train_svm`
 
-Like the `isct_` binaries, these tools are not actively developed. Additionally, the source code is not open. Since we can't recompile these ourselves, we simply fetch them from the website they're hosted on: https://www.creatis.insa-lyon.fr/site7/en/ctrDetect
+Like the `isct_` binaries, these tools are not actively developed. Additionally, the source code is not open (though there is active discussion about this in [Issue #3438](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/3438)). Since we can't recompile these ourselves, we simply fetch them from the website they're hosted on: https://www.creatis.insa-lyon.fr/site7/en/ctrDetect
 
 ## `ANTs` binaries
 
