@@ -53,7 +53,7 @@ Because of this, SCT developers end up recompiling the ANTs binaries much more f
 
 To make distributing the 8 binaries easier, we zip them all up into a single archive (per operating system) together. This has also been automated using the [`spinalcordtoolbox/spinalcordtoolbox-binaries`](https://github.com/spinalcordtoolbox/spinalcordtoolbox-binaries/) repository.
 
-If you need to repackage the binaries, just open a pull request to update the links in workflow file. Then, submit a second pull request to the `spinalcordtoolbox` repository to update the links in [`sct_download_data`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/spinalcordtoolbox/scripts/sct_download_data.py).
+If you need to repackage the binaries, just open a pull request in the `spinalcordtoolbox-binaries` repo to update the links in the `package-binaries.yml` workflow file. Then, submit a second pull request to the `spinalcordtoolbox` repository to update the links in [`sct_download_data`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/spinalcordtoolbox/scripts/sct_download_data.py).
 
 ----
 
