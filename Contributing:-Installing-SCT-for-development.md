@@ -13,7 +13,7 @@ Table of Contents:
 
 If you are a first time contributor, we recommend that you first [fork the SCT repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo) to your GitHub account by clicking the **Fork** button in the top-right corner of the page:
 
-![](https://commons.wikimedia.org/wiki/File:Fork_button.jpg)
+![fork-button](https://upload.wikimedia.org/wikipedia/commons/2/26/Fork_button.jpg)
 
 Then, checkout your fork into your local environment using the following command:
 
