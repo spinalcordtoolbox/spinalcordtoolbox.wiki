@@ -1,13 +1,32 @@
-# Step 0: QA testing the FSLeyes integration script
+# Step 0: Manual QA testing of SCT's GUI interfaces
+
+SCT contains several GUI elements that cannot be easily tested via GitHub Actions runners due to their lack of displays. So, to avoid accidentally shipping broken GUI code, we've opted to test these elements once per release, to ensure that at least our stable releases are issue-free.
+
+Ideally, this task should be scheduled a few weeks prior to the planned release date, in order to provide time to debug and fix issues that arise during this process.
+
+## 1. Matplotlib/PyQT5 
+
+Some parts of SCT rely on PyQT5 to provide a user interface for certain tasks (e.g. `sct_label_utils -create-viewer`). Other parts of SCT display graphs and charts via Matplotlib's Pyplot. 
+
+While we do try to automate testing of these packages via the `sct_check_dependencies` command, our primary test suite is run on GitHub Actions virtual machines, which are headless (i.e. without displays). 
+
+### Steps to test Matplotlib/PyQT5
+
+- Install SCT on a number of different operating systems (minimum Ubuntu, macOS, and Windows).
+    - TODO: Try to find a way to make this process easier. (Dedicated machines in the lab? VM setup instructions?)
+- Run `sct_check_dependencies` from the command line.
+- Run `sct_testing` the command line.
+
+That's it!
+
+## 2. FSLeyes Integration Script
 
 SCT currently provides a [FSLeyes integration script](https://spinalcordtoolbox.com/user_section/fsleyes.html) that allows users to run SCT commands via FSLeyes (a popular image viewer for NIfTI files). This script is valuable to SCT and its users, but it's not easy to programmatically test this script using our `pytest` test suite for multiple reasons:
 
 * The script relies on the outer context from FSLeyes to function.
 * GUI testing for WxPython requires an entirely different skillset than testing, say, a numerical script based on NumPy (and we only have so many developers on hand!)
 
-Despite these challenges, there are potentially still some ways to automate testing (see [**Issue #3875**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/3875)). 
-
-But for now, rather than writing tests for the script, we're currently opting to manually test this script prior to release. That way, we can at least ensure that the stable version of SCT ships with a bug-free FSLeyes integration, and we're only required to validate the script once every few months. It's not ideal, but currently it's the most pragmatic approach we've been able to come up with.
+Despite these challenges, there are potentially still some ways to automate testing of the FSLeyes script (see [**Issue #3875**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/3875)). But for now, rather than writing tests for the script, we're currently opting to manually test this script prior to release.
 
 ### Steps to test the FSLeyes integration script
 
