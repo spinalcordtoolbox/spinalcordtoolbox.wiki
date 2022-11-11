@@ -169,8 +169,11 @@ Of course, if you're familiar with Anaconda/Miniconda, and know how to create an
 
 This step is entirely optional, but may save you some annoyance if/when you submit a pull request.
 The SCT repository is configured to [automatically run Python linting](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/.github/workflows/lint_code.yml) on the code from every pull request, to check the source code formatting, and will prevent merging code which isn't formatted correctly.
-You can avoid failed linting checks by adding a Git pre-commit hook which will automatically run Python linting on your computer before uploading your code to the SCT repository.
-To do this, put the following code in a file called `.git/hooks/pre-commit` (with no file extension) and make it executable (that is, run `chmod +x .git/hooks/pre-commit` inside the repository):
+
+You can avoid failed linting checks by adding a Git pre-commit hook which will automatically run Python linting on your computer before uploading your code to the SCT repository. To do this:
+
+1. First activate SCT's virtual environment and install `flake8` using `pip install flake8`. 
+2. Then, put the following code in a file called `.git/hooks/pre-commit` (with no file extension) and make it executable (that is, run `chmod +x .git/hooks/pre-commit` inside the repository):
 
 ```bash
 #!/bin/bash
@@ -178,7 +181,9 @@ set -eu -o pipefail
 git diff --cached | flake8 --diff
 ```
 
-If at some point you want to make a Git commit while bypassing the linting check, you can run `git commit --no-verify`.
+3. If you are using an IDE's commit interface such as PyCharm, you may need to also configure your commit settings (e.g. by using the gear button to set the "After commit -> Run tool" setting).
+
+Additionally, if at some point you want to make a Git commit while bypassing the linting check, you can run `git commit --no-verify`.
 
 ## Next steps
 
