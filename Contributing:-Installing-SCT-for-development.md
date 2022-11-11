@@ -4,8 +4,8 @@ Table of Contents:
 
 1. [Cloning SCT](#step-1-cloning-the-sct-repository)
 2. [Installing SCT](#step-2-installing-sct)
-3. [Activating SCT's conda environment](#step-3-accessing-scts-conda-environment-inside-your-development-environment)
-4. [Installing FSLeyes](#step-4-installing-fsleyes)
+3. [Activating SCT's virtual environment](#step-3-accessing-scts-virtual-environment-inside-your-development-environment)
+4. [Installing FSLeyes](#step-4-installing-fsleyes-linux-macos-only)
 5. [Linting on every commit](#step-5-linting-automatically)
 6. [Next steps](#next-steps)
 
@@ -15,7 +15,7 @@ If you are a first time contributor, we recommend that you first [fork the SCT r
 
 ![fork-button](https://upload.wikimedia.org/wikipedia/commons/2/26/Fork_button.jpg)
 
-Then, checkout your fork into your local environment using the following command:
+Next, make sure you have `git` installed. Once you do, you can checkout your fork into your local environment using the following command:
 
 ```bash
 git clone git@github.com:{YOUR_USERNAME}/spinalcordtoolbox.git
@@ -31,12 +31,24 @@ git clone git@github.com:spinalcordtoolbox/spinalcordtoolbox.git
 
 Then, run the installer using the following commands:
 
-~~~
+#### Linux/macOS
+
+~~~bash
 cd spinalcordtoolbox
 ./install_sct
 ~~~
 
-This will install SCT to a fresh conda environment using `pip install -e .`. It will also download some additional large dependencies, such as datasets, deep learning models, and template files.
+#### Windows
+
+```bash
+# First, you will need to make sure you have `Python 3.8` installed and added to the PATH
+# Then, run:
+cd spinalcordtoolbox
+install_sct.bat
+# Then follow the instructions to add SCT to the PATH
+```
+
+This will install SCT to a fresh virtual environment using `pip install -e .`. It will also download some additional large dependencies, such as datasets, deep learning models, and template files.
 
 ### Step 2b: Reinstalling SCT after changes to packages, CLI, etc.
 
@@ -46,11 +58,21 @@ If at any point, you need to refresh your installation of SCT (to update some pa
 
 * **If you've changed git branches:** Thankfully, the command `./install_sct` will install the `spinalcordtoolbox` package in [Editable Mode](https://stackoverflow.com/a/35064498). So, if you change branches using `git checkout`, then those changes will be automatically reflected in SCT's command-line interface (no reinstall necessary).
 * **If a new CLI command is added:** In this case, you will need to re-run the entire `install_sct` script. This is because `install_sct` contains steps to expose the CLI entry points created inside SCT's `venv_sct` virtual environment. 
-* **If a dependency has been updated**: In this case, you can simply activate the conda environment:
+* **If a dependency has been updated**: In this case, you can simply activate the virtual environment:
+
+   Linux/macOS:
 
    ```bash
-   source ${SCT_DIR}/python/etc/profile.d/conda.sh
+   cd spinalcordtoolbox
+   source python/etc/profile.d/conda.sh
    conda activate venv_sct
+   ```
+
+   Windows:
+
+   ```bash
+   cd spinalcordtoolbox
+   venv_sct\Scripts\activate.bat
    ```
 
    Then run:
@@ -61,16 +83,26 @@ If at any point, you need to refresh your installation of SCT (to update some pa
 
 </details>
 
-## Step 3: Accessing SCT's conda environment inside your development environment
+## Step 3: Accessing SCT's virtual environment inside your development environment
 
-To activate SCT's conda environment, you can run the following commands:
+To activate SCT's virtual environment, you can run the following commands:
 
-~~~bash
-source ${SCT_DIR}/python/etc/profile.d/conda.sh
+#### Linux/macOS
+
+```bash
+cd spinalcordtoolbox
+source python/etc/profile.d/conda.sh
 conda activate venv_sct
-~~~
+```
 
-You should now have access to the packages installed inside SCT's conda environment, and should be able to run commands such as these:
+#### Windows
+
+```bash
+cd spinalcordtoolbox
+venv_sct\Scripts\activate.bat
+```
+
+You should now have access to the packages installed inside SCT's virtual environment, and should be able to run commands such as these:
 
 ```console
 (venv_sct) joshua@tadpole:~$ which python
@@ -96,16 +128,25 @@ repos/spinalcordtoolbox/testing/cli/test_cli_sct_deepseg_sc.py::test_sct_deepseg
 
 ### Alternative for PyCharm users
 
-If you are using [PyCharm](https://www.jetbrains.com/pycharm/), you can configure your [project's Python interpreter](https://www.jetbrains.com/help/pycharm/configuring-python-interpreter.html) to be the Python from SCT's conda environment. (Comparable steps should be available for the IDE of your choice.)
+If you are using [PyCharm](https://www.jetbrains.com/pycharm/), you can configure your [project's Python interpreter](https://www.jetbrains.com/help/pycharm/configuring-python-interpreter.html) to be the Python from SCT's virtual environment. (Comparable steps should be available for the IDE of your choice.)
+
+#### Linux/macOS
 
 1. File > Settings > Project: spinalcordtoolbox > **Python interpreter**
 2. Gear in top-right > **Show all**
 3. `+` in top-right > **"Conda environment"** in top-left
-4. Check "Existing environment", then set **Interpreter:** to `/home/user/spinalcordtoolbox/python/envs/venv_sct/bin/python`. (Replace "`/home/user/spinalcordtoolbox/`" with the SCT installation directory you're using for development.)
+4. Check "Existing environment", then set **Interpreter:** to `${SCT_DIR}/python/envs/venv_sct/bin/python`. (NB: Replace ${SCT_DIR} with the location of the SCT installation directory.)
+
+#### Windows
+
+1. File > Settings > Project: spinalcordtoolbox > **Python interpreter**
+2. Gear in top-right > **Show all**
+3. `+` in top-right > **"Virtualenv Environment"** in top-left
+4. Check "Existing environment", then set **Interpreter:** to `${SCT_DIR}/venv_sct`. (NB: Replace ${SCT_DIR} with the location of the SCT installation directory.)
 
 If done correctly, you should now be able create run/debug configurations for SCT's CLI scripts using your development installation of SCT.
 
-## Step 4: Installing FSLeyes 
+## Step 4: Installing FSLeyes (Linux/macOS only)
 
 While not strictly necessary, FSLeyes is a very useful tool for viewing and analyzing MRI data. Regular contributors to SCT often work with [NIfTI images](https://radiopaedia.org/articles/nifti-file-format), but typical image viewers cannot open this kind of image, so FSLeyes helps quite a lot for inspecting and understanding these images.
 
