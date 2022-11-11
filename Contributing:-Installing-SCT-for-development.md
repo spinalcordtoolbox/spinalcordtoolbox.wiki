@@ -178,6 +178,9 @@ You can avoid failed linting checks by adding a Git pre-commit hook which will a
 ```bash
 #!/bin/bash
 set -eu -o pipefail
+
+source python/etc/profile.d/conda.sh
+conda activate venv_sct
 git diff --cached | flake8 --diff
 ```
 
