@@ -5,7 +5,7 @@ Table of Contents:
 1. [Cloning SCT](#step-1-cloning-the-sct-repository)
 2. [Installing SCT](#step-2-installing-sct)
 3. [Activating SCT's virtual environment](#step-3-accessing-scts-virtual-environment-inside-your-development-environment)
-4. [Installing FSLeyes](#step-4-installing-fsleyes-linux-macos-only)
+4. [Installing FSLeyes (Linux/macOS only)](#step-4-installing-fsleyes-linuxmacos-only)
 5. [Linting on every commit](#step-5-linting-automatically)
 6. [Next steps](#next-steps)
 
