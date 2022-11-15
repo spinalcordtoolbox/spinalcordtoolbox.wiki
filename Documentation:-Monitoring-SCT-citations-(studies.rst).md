@@ -25,10 +25,10 @@ Once you have received an alert for a new publication, please use the following 
     * The [studies.rst](https://github.com/spinalcordtoolbox/spinalcordtoolbox/edit/master/documentation/source/overview/studies.rst) page within the documentation. (NB: We used to open PRs for these additions, but they were almost always rubber-stamp approvals, so Julien and I have started committing directly to master.)
     * The "[studies_citing_SCT](https://docs.google.com/spreadsheets/d/1Utmf-btG7uXmu7RCBBx7fIKobm6yvXstX2Psc-UR2HA/edit#gid=0)" spreadsheet in the NeuroPoly Google Drive. (NB: If you do not have access to this document, please speak to Julien.)
 
-   Additionally, you should also share the alert from the `#sct_citations` channel to the `#sct_general` channel. This opens up a dialogue to discuss the new citation with the lab at large.
-
-6. Finally, depending on the status of the paper, mark the citation's Slack message with an emoji to indicate that it's been taken care of.
+7. Depending on the status of the paper, mark the citation's Slack message with an emoji to indicate that it's been taken care of.
 
     * ❓ = Report is unavailable through PolyMTL institutional access, and needs to be requested via sci-hub's web forum
     * ✅ = Report is available, and the citation was added to the gsheet and website
     * ❌ = Report is available, but the citation was not added to the gsheet and website
+
+8. Lastly, if the paper was included on the gsheet and website, then you should also share the alert message from the `#sct_citations` channel to the `#sct_general` channel. This helps to open up a dialogue to discuss the new citation with the lab at large.
