@@ -1,4 +1,4 @@
-[Sentry](https://sentry.io>) is used (via the ``raven`` Python bindings) to report (and prioritize) problems encountered in the
+[Sentry](https://sentry.io) is used (via the ``raven`` Python bindings) to report (and prioritize) problems encountered in the
 field by SCT users.
 
 Important considerations:
