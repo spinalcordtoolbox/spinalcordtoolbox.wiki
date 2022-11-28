@@ -4,7 +4,7 @@ SCT contains several GUI elements that cannot be easily tested via GitHub Action
 
 Ideally, this task should be scheduled a few weeks prior to the planned release date, in order to provide time to debug and fix issues that arise during this process.
 
-## 1. Matplotlib/PyQT5 
+## Step 0a: Matplotlib/PyQT5 
 
 Some parts of SCT rely on PyQT5 to provide a user interface for certain tasks (e.g. `sct_label_utils -create-viewer`). Other parts of SCT display graphs and charts via Matplotlib's Pyplot. 
 
@@ -19,7 +19,7 @@ While we do try to automate testing of these packages via the `sct_check_depende
 
 That's it!
 
-## 2. FSLeyes Integration Script
+## Step 0b: FSLeyes Integration Script
 
 SCT currently provides a [FSLeyes integration script](https://spinalcordtoolbox.com/user_section/fsleyes.html) that allows users to run SCT commands via FSLeyes (a popular image viewer for NIfTI files). This script is valuable to SCT and its users, but it's not easy to programmatically test this script using our `pytest` test suite for multiple reasons:
 
@@ -47,14 +47,21 @@ Once you've confirmed that typical usage is error-free, continue to making the r
 
 Look over the [PRs since the last release date](https://github.com/neuropoly/spinalcordtoolbox/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2021-09-27) and check to see that they match the criteria listed below:
 
-1. Make sure that all relevant PRs are tagged with a milestone for the upcoming release. Milestones are used to indicate which PRs should be included in the changelog. 
+1. **Milestones**: Make sure that all relevant PRs are tagged with a milestone for the upcoming release. 
+    - Milestones are used to indicate which PRs should be included in the changelog. 
     - Currently, we number our releases using 5.X minor releases. 
     - SCT does not currently release patch versions. This is done partially because we currently have no way to upgrade an existing installation (rendering patches equivalent to minor releases), and partially because the size of our development team does not allow us to be agile enough to release quick patches.
-2. Make sure that each PR is tagged with the necessary labels.
+2. **Labels**: Make sure that each PR is tagged with the necessary labels.
     - Each pull request should have one dark-purple label, which is used to group PRs into categories (feature, bug, enhancement, etc.).
     - Each pull request should also have one or more light-purple labels corresponding to the area of the codebase that the changes affect.
-3. Make sure that PR titles are informative, and that they don't contain any redundant info (SCT function names, periods, etc.).
-    - For example, a PR titled "Add single method to sct_compute_snr." that is also tagged with the "`sct_compute_snr`" label will come out looking like this in the changelog: "**sct_compute_snr**: Add single method to sct_compute_snr.." So, try to avoid this!
+3. **Titles**: Make sure that PR titles are informative, and that they don't contain any redundant info (SCT function names, periods, etc.).
+    - For example, a PR titled "Add `single` method to sct_compute_snr." that is also tagged with the "`sct_compute_snr`" label will come out looking like this in the changelog: 
+
+      ```
+      **sct_compute_snr**: Add `single` method to sct_compute_snr..
+      ```
+
+      So, try to avoid these duplicate-information formatting issues!
 
 ### Step 1b: Updating the changelog (`CHANGES.md`) with the newest PRs
 
