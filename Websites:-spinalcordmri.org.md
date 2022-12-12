@@ -2,7 +2,7 @@
 
 The [spinalcordmri.org](https://spinalcordmri.org/) website is a very light landing page consisting of only static HTML pages and links.
 
-In most cases, visitors will be navigating directly to [**forum.spinalcordmri.org**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Websites%3A-forum.spinalcordmri.org-(%22SCT-Forum%22)) instead, as the forum is a much richer and active website.
+In most cases, visitors will be navigating directly to the [**forum.spinalcordmri.org**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Websites%3A-forum.spinalcordmri.org-(%22SCT-Forum%22)) subsection, as the forum is a much richer and active website.
 
 ## Source Code / Web hosting
 
