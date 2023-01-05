@@ -63,9 +63,7 @@ If at any point, you need to refresh your installation of SCT (to update some pa
    Linux/macOS:
 
    ```bash
-   cd spinalcordtoolbox
-   source python/etc/profile.d/conda.sh
-   conda activate venv_sct
+   source $SCT_DIR/python/bin/activate venv_sct
    ```
 
    Windows:
@@ -90,9 +88,7 @@ To activate SCT's virtual environment, you can run the following commands:
 #### Linux/macOS
 
 ```bash
-cd spinalcordtoolbox
-source python/etc/profile.d/conda.sh
-conda activate venv_sct
+source $SCT_DIR/python/bin/activate venv_sct
 ```
 
 #### Windows
@@ -179,8 +175,7 @@ You can avoid failed linting checks by adding a Git pre-commit hook which will a
 #!/bin/bash
 set -eu -o pipefail
 
-source python/etc/profile.d/conda.sh
-conda activate venv_sct
+source $SCT_DIR/python/bin/activate venv_sct
 git diff --cached | flake8 --diff
 ```
 
