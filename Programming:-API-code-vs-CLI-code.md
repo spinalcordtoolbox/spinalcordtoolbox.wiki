@@ -8,13 +8,14 @@ The goal here is to separate the "CLI layer" from the "API layer", with the CLI 
   <img src="https://github.com/spinalcordtoolbox/doc-figures/raw/master/internal-dev-docs/cli-vs-api.png">
 </p>
 
-The purpose of separating out core functionality like this is to allow developers to build processing scripts on top the modules within `spinalcordtoolbox`.
+The purpose of separating out core functionality like this is to allow developers to build new CLI scripts on top the API modules within `spinalcordtoolbox`.
 
 ## High-level layer (CLI scripts)
 
-These scripts are mostly wrappers around API modules and functions. Having a command-line interface helps to make SCT's Python API more convenient to use for our non-developer userbase. 
+These scripts are mostly wrappers around API modules and functions. Having a command-line interface helps to make SCT's Python API more convenient to use for our non-developer userbase. In fact, for our normal users, the CLI scripts should be the _only_ way they interact with SCT; they shouldn't be accessing the underlying API functions at all.
 
 #### What goes here
+
 - Stuff dealing with user input (parsing of options, input sanitization)
 - High-level logic of script
 - Stuff dealing with files, paths, converting data in the right format
