@@ -26,7 +26,7 @@ These scripts mainly contain argument parsing and file I/O logic, so you can thi
 
 ### → `./spinalcordtoolbox/`
 
-Besides the `scripts/` directory, the `spinalcordtoolbox` package contains several other modules that act as an API backend for the command-line entry points. The goal is to separate the "CLI layer" from the "API layer", with the CLI layer being built on top of the functions ffrom the API layer, as illustrated in the figure below.
+Besides the `scripts/` directory, the `spinalcordtoolbox` package contains several other modules that act as an API backend for the command-line entry points. The goal is to separate the "CLI layer" from the "API layer", with the CLI layer being built on top of the functions from the API layer, as illustrated in the figure below.
 
 <p align="center">
   <img src="https://github.com/spinalcordtoolbox/doc-figures/raw/master/internal-dev-docs/cli-vs-api.png">
