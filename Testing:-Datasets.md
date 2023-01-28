@@ -27,13 +27,15 @@ You can manually download this folder using the command `sct_download_data -d sc
 
 Large database of data from different sites, vendors, pathologies, quality. BIDS-compatible. Data related to an SCT issue are named: `sub-issueXXXX` (with XXXX being the issue number). Data from SCT users (isolated cases) are named: `sub-userXXXX` (with XXXX being incremented). Do not forget to add the entry to the .tsv file, with the information from the site. For file naming naming conventions, please refer to sct_testing/large/README.txt.
 
-To get the data, connect with your polygrames account (using AFP) to connect to the large dataset for exhaustive testing. 
+To get the data, connect to `duke.neuro.polymtl.ca` with your PolyGRAMES account (using SMB/AFP). (SSH access is not enabled for `duke`.)
 
 To generate ground truth data, use this script to go faster: `132.207.65.40/Public_JCA/sct_testing/sct_testing/batch_generate_ground_truth_data.sh`
 
 ### `duke:sct_testing/issues`
 
 This directory contains private, user-shared image files that were passed onto Julien for the purposes of reproducing/debugging various issues. 
+
+To get the data, connect to `duke.neuro.polymtl.ca` with your PolyGRAMES account (using SMB/AFP). (SSH access is not enabled for `duke`.)
 
 If a user provides image files, be sure to upload them here, _especially_ if the issue has not been solved yet. This allows future developers to retrieve the files and debug the issue later in time.
 
