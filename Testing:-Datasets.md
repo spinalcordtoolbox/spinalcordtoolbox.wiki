@@ -31,6 +31,17 @@ To get the data, connect with your polygrames account (using AFP) to connect to 
 
 To generate ground truth data, use this script to go faster: `132.207.65.40/Public_JCA/sct_testing/sct_testing/batch_generate_ground_truth_data.sh`
 
+### `duke:sct_testing/issues`
+
+This directory contains private, user-shared image files that were passed onto Julien for the purposes of reproducing/debugging various issues. 
+
+If a user provides image files, be sure to upload them here, _especially_ if the issue has not been solved yet. This allows future developers to retrieve the files and debug the issue later in time.
+
+### `django:folder_shared/sct_issue`
+
+This directory no longer exists, and the corresponding data has been migrated to `duke:sct_testing/issues`.
+
+
 ### Dataset organization/structure
 
 If you are creating a new dataset or modifying an existing one, please respect the following path/file naming:
