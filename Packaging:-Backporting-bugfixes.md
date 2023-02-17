@@ -6,7 +6,7 @@ This page describes the process for backporting a bugfix to an older version of 
 
 ## Why backport a fix? Why not issue a patch release?
 
-SCT releases relatively infrequently (~4 times a year). (The reason we do this is because our users incorporate SCT into their research and publications, and tend to stick with a single release version over the course of a project or study. This means that it isn't really beneficial to users to issue "patch releases", as users likely will not update unless they are starting an entirely new project (for fear of behavior changes). In fact, many of our users will stick with older/outdated versions of SCT, despite newer releases!
+SCT releases relatively infrequently (~4 times a year). We do this because our users incorporate SCT into their research and publications, and tend to stick with a single release version over the course of a project or study. This means that it isn't really beneficial to users to issue "patch releases", as users likely will not update unless they are starting an entirely new project (for fear of behavior changes). In fact, many of our users will stick with older/outdated versions of SCT, despite newer releases!
 
 Still, sometimes a critical bug is discovered that affects an older version of SCT. (Critical bugs include installation issues that prevent SCT from being installed successfully.) In situations like these, it's worth quietly patching the release to ensure that the release can be installed correctly.
 
