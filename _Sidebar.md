@@ -32,6 +32,7 @@
     * [Writing new tests](./Testing%3A-Writing-new-tests)
     * [sct_testing](./Testing%3A-sct_testing)
   * [Packaging](./Packaging)
+    * [Backporting bugfixes](./Packaging%3A-Backporting-bugfixes)
     * [How to compile C   binaries (ANTs, isct)](./Packaging%3A-How-to-compile-C---binaries-(ANTs,-isct))
     * [How to create a new SCT release](./Packaging%3A-How-to-create-a-new-SCT-release)
     * [Release versioning](./Packaging%3A-Release-versioning)
