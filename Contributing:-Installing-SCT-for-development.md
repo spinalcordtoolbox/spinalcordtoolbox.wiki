@@ -168,15 +168,17 @@ The SCT repository is configured to [automatically run Python linting](https://g
 
 You can avoid failed linting checks by adding a Git pre-commit hook which will automatically run Python linting on your computer before uploading your code to the SCT repository. To do this:
 
-1. First activate SCT's virtual environment and install `flake8` using `pip install 'flake8<6.0.0'`. 
+1. First activate SCT's virtual environment and install `flake8` using `pip install flake8`.
 2. Then, put the following code in a file called `.git/hooks/pre-commit` (with no file extension) and make it executable (that is, run `chmod +x .git/hooks/pre-commit` inside the repository):
 
 ```bash
 #!/bin/bash
 set -eu -o pipefail
-
-source $SCT_DIR/python/bin/activate venv_sct
-git diff --cached | flake8 --diff
+trap 'echo "Failed pre-commit hook"' ERR
+source "$SCT_DIR"/python/bin/activate venv_sct
+git diff --name-only --diff-filter=d --cached |\
+    (grep '\.py$' || (($? < 2)) ) |\
+    xargs --delimiter='\n' --no-run-if-empty flake8
 ```
 
 3. If you are using an IDE's commit interface such as PyCharm, you may need to also configure your commit settings (e.g. by using the gear button to set the "After commit -> Run tool" setting).
