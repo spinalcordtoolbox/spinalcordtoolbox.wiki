@@ -12,12 +12,20 @@ cd $SCT_DIR
 source python/etc/profile.d/conda.sh
 conda activate venv_sct
 
+# Download a fresh copy of sct_testing_data
+sct_download_data -d sct_testing_data
+
 # Run all of the tests
-pytest . 
+pytest .
+
+# Run the same tests as .ci.sh does
+pytest testing/api/ testing/cli/
 
 # Run only one test module
-pytest unit_testing/cli/test_cli_sct_deepseg.py
+pytest testing/cli/test_sct_deepseg.py
 ```
+
+Due to [issue #2911](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/2911), it's necessary to download a fresh copy of `sct_testing_data` before each run, otherwise `pytest` fails [its integrity check](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/0e5ca305a87202465d249198aa3d4d32a32aa4e5/testing/conftest.py#L94-L96).
 
 ### Global pytest configuration
 
