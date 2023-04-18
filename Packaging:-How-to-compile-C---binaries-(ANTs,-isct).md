@@ -1,10 +1,11 @@
 # C++ binary dependencies
 
-Currently, SCT depends on 8 total external C++ tools that must be pre-built and packaged:
+Currently, SCT depends on 9 total external C++ tools that must be pre-built and packaged:
 
-* 2/8: [`isct_` binaries](#isct_-binaries) (from the `spinalcordtoolbox/dev` folder).
-* 2/8: [`ctrDetect` binaries](#ctrDetect-binaries) we borrow from an external contributor to SCT.
-* 4/8: [`ANTs` binaries](#ANTs-binaries) we borrow from the external ANTs package.
+* 2/9: [`isct_` binaries](#isct_-binaries) (from the `spinalcordtoolbox/dev` folder).
+* 2/9: [`ctrDetect` binaries](#ctrDetect-binaries) we borrow from an external contributor to SCT.
+* 4/9: [`ANTs` binaries](#ANTs-binaries) we borrow from the external ANTs package.
+* 1/9: [`stitching` binary](#stitching-binray) that we borrow from [Team MIRA - BioMedIA](https://github.com/biomedia-mira/stitching).
 
 These binaries are currently built to target 3 different operating systems:
 
@@ -12,7 +13,7 @@ These binaries are currently built to target 3 different operating systems:
 * `binaries_osx`: macOS
 * `binaries_win`: Windows
 
-The binaries are then [packaged together in a single archive](#packaging-the-8-binaries-together), and distributed alongside SCT using the [`sct_download_data`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/spinalcordtoolbox/scripts/sct_download_data.py) function.
+The binaries are then [packaged together in a single archive](#packaging-the-9-binaries-together), and distributed alongside SCT using the [`sct_download_data`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/spinalcordtoolbox/scripts/sct_download_data.py) function.
 
 ----
 
@@ -49,9 +50,13 @@ Unlike the `ctrDetect` and `isct_` binaries, ANTs is open source and actively de
 
 Because of this, SCT developers end up recompiling the ANTs binaries much more frequently. So, to aid in the process of recompiling these binaries, the [`build_ANTs`](https://github.com/spinalcordtoolbox/build_ANTs) repository was created. Please refer to the steps in that repository when you would like to update the version of ANTs used in SCT.
 
-## Packaging the 8 binaries together
+## Stitching binary
 
-To make distributing the 8 binaries easier, we zip them all up into a single archive (per operating system) together. This has also been automated using the [`spinalcordtoolbox/spinalcordtoolbox-binaries`](https://github.com/spinalcordtoolbox/spinalcordtoolbox-binaries/) repository.
+More recently, the multi-image stitching application `stitching` has been incorporated into SCT via the `sct_image -stitch` command. It is written in C++, and like ANTs, requires its own separate build process before it can be integrated into SCT. To aid in the process of recompiling this binary, the [`build_biomedia_stitching`](https://github.com/spinalcordtoolbox/build_biomedia_stitching) repository was created to automate the build procedure.
+
+## Packaging the 9 binaries together
+
+To make distributing the 9 binaries easier, we zip them all up into a single archive (per operating system), which allow them to be installed via the `sct_download_data` command. The packaging procedure has also been automated using the [`spinalcordtoolbox/spinalcordtoolbox-binaries`](https://github.com/spinalcordtoolbox/spinalcordtoolbox-binaries/) repository.
 
 If you need to repackage the binaries, just open a pull request in the `spinalcordtoolbox-binaries` repo to update the links in the `package-binaries.yml` workflow file. Then, submit a second pull request to the `spinalcordtoolbox` repository to update the links in [`sct_download_data`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/spinalcordtoolbox/scripts/sct_download_data.py).
 
