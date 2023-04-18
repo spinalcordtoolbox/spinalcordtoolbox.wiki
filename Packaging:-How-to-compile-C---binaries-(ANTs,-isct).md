@@ -52,7 +52,7 @@ Because of this, SCT developers end up recompiling the ANTs binaries much more f
 
 ## Stitching binary
 
-More recently, the multi-image stitching application `stitching` has been incorporated into SCT via the `sct_image -stitch` command. It is written in C++, and like ANTs, requires its own separate build process before it can be integrated into SCT. To aid in the process of recompiling this binary, the [`build_biomedia_stitching`](https://github.com/spinalcordtoolbox/build_biomedia_stitching) repository was created to automate the build procedure.
+More recently, the multi-image stitching application [`stitching`](https://github.com/biomedia-mira/stitching) has been incorporated into SCT via the `sct_image -stitch` command. It is written in C++, and like ANTs, requires its own separate build process before it can be integrated into SCT. To aid in the process of recompiling this binary, the [`build_biomedia_stitching`](https://github.com/spinalcordtoolbox/build_biomedia_stitching) repository was created to automate the build procedure.
 
 ## Packaging the 9 binaries together
 
