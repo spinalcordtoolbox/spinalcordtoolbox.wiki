@@ -63,7 +63,7 @@ if __name__ == '__main__':
 
 ##### `init_sct` 
 
-A function that runs a number of CLI initialization steps related to `logging`, `Sentry`, and emitting status messages. 
+A function that runs a number of CLI initialization steps related to `logging` and emitting status messages. 
 
 ##### `main(sys.argv[1:])` 
 
