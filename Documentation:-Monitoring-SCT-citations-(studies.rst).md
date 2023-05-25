@@ -27,10 +27,10 @@ Once you have received an alert for a new publication, please use the following 
 
 #### Emoji Legend
 
-* ❓ = Report is unavailable through PolyMTL institutional access, and needs to be requested via sci-hub's web forum. (Or, the status of the paper is unclear. For example, there may be uncertainty over whether SCT was actually used.) 
-* ❌ = Report is available, but the citation does not sufficiently use SCT to include in the gsheet/website.
-* ✅ = Report is available, and the citation contains a sufficient use of SCT.
-* 👍 = Report has been added to the gsheet and/or website.
+* `❔` = Report is unavailable through PolyMTL institutional access, and needs to be requested via sci-hub's web forum. (Or, the status of the paper is unclear. For example, there may be uncertainty over whether SCT was actually used.) 
+* `❌` = Report is available, but the citation does not sufficiently use SCT to include in the gsheet/website.
+* `✅` = Report is available, and the citation contains a sufficient use of SCT.
+* `👍` = Report has been added to the gsheet and/or website.
 
 8. If the paper is to be included, then it should be added to one or both of:
 
