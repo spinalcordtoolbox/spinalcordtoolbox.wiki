@@ -20,9 +20,8 @@ At the very top of the file, we use a commented section to describe the script a
 # Segmentation of the spinal cord using convolutional neural networks
 #
 # Copyright (c) 2019 Polytechnique Montreal <www.neuro.polymtl.ca>
-# Authors: Bob Dylan
 #
-# About the license: see the file LICENSE.TXT
+# License: see the file LICENSE
 ```
 
 ----
