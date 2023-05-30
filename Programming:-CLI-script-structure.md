@@ -20,7 +20,6 @@ At the very top of the file, we use a commented section to describe the script a
 # Segmentation of the spinal cord using convolutional neural networks
 #
 # Copyright (c) 2019 Polytechnique Montreal <www.neuro.polymtl.ca>
-#
 # License: see the file LICENSE
 ```
 
