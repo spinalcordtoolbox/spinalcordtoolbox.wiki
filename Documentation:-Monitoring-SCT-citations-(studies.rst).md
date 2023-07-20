@@ -25,12 +25,12 @@ Once you have received an alert for a new publication, please use the following 
 
 7. Depending on the status of the paper, mark the citation's Slack message in `#sct_citations` with an emoji to indicate that it's been taken care of.
 
-#### Emoji Legend
-
-* `❔` = The status of the paper is unclear. (e.g. it is unavailable through PolyMTL institutional access, and needs to be requested via sci-hub's web forum. Or,there may be uncertainty over whether SCT was sufficiently used.) 
-* `❌` = Paper is available, but the citation does not sufficiently use SCT to include in the gsheet/website.
-* `✅` = Paper is available, and the citation contains a sufficient use of SCT.
-* `👍` = Paper has been added to the gsheet and/or website.
+> #### Emoji Legend
+>
+> * `❔` = The status of the paper is unclear. (e.g. it is unavailable through PolyMTL institutional access, and needs to be requested via sci-hub's web forum. Or,there may be uncertainty over whether SCT was sufficiently used.) 
+> * `❌` = Paper is available, but the citation does not sufficiently use SCT to include in the gsheet/website.
+> * `✅` = Paper is available, and the citation contains a sufficient use of SCT.
+> * `👍` = Paper has been added to the gsheet and/or website.
 
 8. If the paper is to be included, then it should be added to one or both of:
 
