@@ -2,7 +2,7 @@
 
 Currently, SCT depends on 9 total external C++ tools that must be pre-built and packaged:
 
-* 2/9: [`isct_` binaries](#isct_-binaries) (from the `spinalcordtoolbox/dev` folder).
+* 2/9: [SCT binaries](#sct-binaries) (from the `spinalcordtoolbox/dev` folder).
 * 2/9: [`ctrDetect` binaries](#ctrDetect-binaries) we borrow from an external contributor to SCT.
 * 4/9: [`ANTs` binaries](#ANTs-binaries) we borrow from the external ANTs package.
 * 1/9: [`stitching` binary](#stitching-binray) that we borrow from [Team MIRA - BioMedIA](https://github.com/biomedia-mira/stitching).
@@ -17,16 +17,18 @@ The binaries are then [packaged together in a single archive](#packaging-the-9-b
 
 ----
 
-## `isct_` binaries
+## SCT binaries
 
-We use 2 binaries that are built from internal C++ source code stored in `spinalcordtoolbox/dev`:
+We use 2 binaries that are built from internally-developed C++ source code. The source code for these binaries was originally stored in the `dev` folder, but was moved to a separate [`spinalcordtoolbox-dev`](https://github.com/spinalcordtoolbox/spinalcordtoolbox-dev) repository to minimize clutter/repository file size.
+
+The two binaries are:
 
 * `isct_dice_coefficient`
 * `isct_propseg`
 
 The source code for these binaries is not actively developed. (This is because, over the years, SCT evolved into a primarily Python-driven project.)
 
-Because of this, it is rare that these binaries will ever need to be recompiled. (The last time an attempt was made to compile these binaries when SCT began supporting Windows natively.) So, we simply host the precompiled binaries on GitHub using [this release](https://github.com/spinalcordtoolbox/spinalcordtoolbox-binaries/releases/tag/binaries_dev).
+Because of this, it is rare that these binaries will ever need to be recompiled. (The last time an attempt was made to compile these binaries when SCT began supporting Windows natively.) So, for distribution purposes, we simply host the precompiled binaries on GitHub using [this release](https://github.com/spinalcordtoolbox/spinalcordtoolbox-binaries/releases/tag/binaries_dev).
 
 ## `ctrDetect` binaries
 
