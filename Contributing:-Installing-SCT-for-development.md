@@ -153,6 +153,14 @@ source ${SCT_DIR}/python/etc/profile.d/conda.sh
 conda create -c conda-forge -p ~/fsleyes_env fsleyes -y
 ```
 
+Likewise, updating fsleyes can be done in a very similar way:
+
+```
+source ${SCT_DIR}/python/etc/profile.d/conda.sh
+conda activate fsleyes_env 
+conda update fsleyes -c conda-forge
+```
+
 Then, to make life even easier, we can add a symbolic link to the `fsleyes` command from inside the `/usr/local/bin/` directory. This will allow you to run `fsleyes` directly from your terminal, without having to activate the FSLeyes conda environment.
 
 ```bash
