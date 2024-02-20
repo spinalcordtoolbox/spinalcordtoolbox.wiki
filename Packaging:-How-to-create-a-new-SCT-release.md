@@ -1,16 +1,16 @@
-# Step 0: Manual QA testing of SCT's GUI interfaces
+# Step 0: Manual QA testing
 
-SCT contains several GUI elements that cannot be easily tested via GitHub Actions runners due to their lack of displays. So, to avoid accidentally shipping broken GUI code, we've opted to test these elements once per release, to ensure that at least our stable releases are issue-free.
+SCT contains several components that cannot be easily tested via GitHub Actions runners. So, to avoid accidentally shipping broken code, we've opted to test these elements once per release, to ensure that at least our stable releases are issue-free.
 
 Ideally, this task should be scheduled a few weeks prior to the planned release date, in order to provide time to debug and fix issues that arise during this process.
 
-## Step 0a: Matplotlib/PyQT5 
+## Step 0a: GUI interfaces: Matplotlib/PyQT5 
 
 Some parts of SCT rely on PyQT5 to provide a user interface for certain tasks (e.g. `sct_label_utils -create-viewer`). Other parts of SCT display graphs and charts via Matplotlib's Pyplot. 
 
 While we do try to automate testing of these packages via the `sct_check_dependencies` command, our primary test suite is run on GitHub Actions virtual machines, which are headless (i.e. without displays). 
 
-### Steps to test Matplotlib/PyQT5
+#### Steps to test Matplotlib/PyQT5
 
 - Install SCT on a number of different operating systems (minimum Ubuntu, macOS, and Windows).
     - TODO: Try to find a way to make this process easier. (Dedicated machines in the lab? VM setup instructions?)
@@ -19,7 +19,7 @@ While we do try to automate testing of these packages via the `sct_check_depende
 
 That's it!
 
-## Step 0b: FSLeyes Integration Script
+## Step 0b: GUI interfaces: FSLeyes Integration Script
 
 SCT currently provides a [FSLeyes integration script](https://spinalcordtoolbox.com/user_section/fsleyes.html) that allows users to run SCT commands via FSLeyes (a popular image viewer for NIfTI files). This script is valuable to SCT and its users, but it's not easy to programmatically test this script using our `pytest` test suite for multiple reasons:
 
