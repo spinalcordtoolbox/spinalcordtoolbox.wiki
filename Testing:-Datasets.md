@@ -23,6 +23,12 @@ Notably, data from this folder is also used by the [`batch_processing.sh` script
 
 You can manually download this folder using the command `sct_download_data -d sct_example_data`.
 
+### Legacy datasets (`duke`, `django`)
+
+The following datasets are collections of files stored on older NeuroPoly servers, before the NeuroPoly lab switched to `data.neuro.polymtl.ca`. These datasets should not be actively relied on or added to. They are primarily useful when referencing old SCT issues, but any data that is relevant to modern SCT usage should be taken out of these locations and stored somewhere new.
+
+<details>
+
 ### `duke:sct_testing/large`
 
 Large database of data from different sites, vendors, pathologies, quality. BIDS-compatible. Data related to an SCT issue are named: `sub-issueXXXX` (with XXXX being the issue number). Data from SCT users (isolated cases) are named: `sub-userXXXX` (with XXXX being incremented). Do not forget to add the entry to the .tsv file, with the information from the site. For file naming naming conventions, please refer to sct_testing/large/README.txt.
@@ -43,6 +49,7 @@ If a user provides image files, be sure to upload them here, _especially_ if the
 
 This directory no longer exists, and the corresponding data has been migrated to `duke:sct_testing/issues`.
 
+</details>
 
 ### Dataset organization/structure
 
