@@ -34,6 +34,7 @@
     * [Backporting bugfixes](./Packaging%3A-Backporting-bugfixes)
     * [How to compile C   binaries (ANTs, isct)](./Packaging%3A-How-to-compile-C---binaries-(ANTs,-isct))
     * [How to create a new SCT release](./Packaging%3A-How-to-create-a-new-SCT-release)
+    * [Release timing](./Packaging%3A-Release-timing)
     * [Release versioning](./Packaging%3A-Release-versioning)
   * [Websites](./Websites)
     * [forum.spinalcordmri.org ("SCT Forum")](./Websites%3A-forum.spinalcordmri.org-("SCT-Forum"))
