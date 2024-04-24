@@ -23,6 +23,17 @@ Notably, data from this folder is also used by the [`batch_processing.sh` script
 
 You can manually download this folder using the command `sct_download_data -d sct_example_data`.
 
+### [`sct-testing-release/`](https://data.neuro.polymtl.ca/datasets/sct-testing-release)
+
+This is a NeuroPoly-internal repository of code and data for SCT tests that we only run around release time. For example, this could be because:
+
+* The test uses large data files.
+* The test uses private data files.
+* The test runs for a long time.
+* The test needs access to a GPU.
+
+The repository's `README.md` contains instructions on how to run the tests.
+
 ### Legacy datasets (`duke`, `django`)
 
 The following datasets are collections of files stored on older NeuroPoly servers, before the NeuroPoly lab switched to `data.neuro.polymtl.ca`. These datasets should not be actively relied on or added to. They are primarily useful when referencing old SCT issues, but any data that is relevant to modern SCT usage should be taken out of these locations and stored somewhere new.
