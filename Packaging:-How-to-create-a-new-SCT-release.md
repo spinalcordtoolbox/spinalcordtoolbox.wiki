@@ -39,7 +39,15 @@ Despite these challenges, there are potentially still some ways to automate test
 * Try running the scripts on typical input data (e.g. `sct_testing_data`). The FSLeyes integration is just a wrapper for the commands themselves, so they should function identically to how they would in our actual `pytest` test suite.
 * Click on each button you see. Try to drag elements around. Try running a command then stopping it. Get creative! Think of outside-of-the-box ways to break it.
 
-Once you've confirmed that typical usage is error-free, continue to making the release.
+Once you've confirmed that typical usage is error-free, proceed to the next step.
+
+## Step 0c: Running tests from `sct-testing-release`
+
+While we run many [CI tests](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Testing%3A-CI-%28GitHub-Actions%29) before merging every pull request, and daily on the master branch, we also have a few tests that we only run semi-manually at release time. This could be because they depend on larger/private data files, run for a long time, or require a GPU.
+
+For the necessary code, data, and instructions to run these tests, see [the `sct-testing-release` dataset](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Testing:-Datasets#sct-testing-release).
+
+Once the tests pass, continue to making the release.
 
 # Step 1: Updating the changelog
 
