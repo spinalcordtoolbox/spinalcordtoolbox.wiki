@@ -27,6 +27,8 @@ pytest testing/cli/test_sct_deepseg.py
 
 Due to [issue #2911](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/2911), it's necessary to download a fresh copy of `sct_testing_data` before each run, otherwise `pytest` fails [its integrity check](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/0e5ca305a87202465d249198aa3d4d32a32aa4e5/testing/conftest.py#L94-L96).
 
+Some of the tests may be skipped, because they depend on larger/private data files, run for a long time, or require a GPU. If you're a member of NeuroPoly and want to run these tests, check out [the `sct-testing-release` dataset](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Testing:-Datasets#sct-testing-release).
+
 ### Global pytest configuration
 
 Entries within the [`setup.cfg`](https://github.com/neuropoly/spinalcordtoolbox/blob/master/setup.cfg) file define which `pytest` settings are applied by default.
