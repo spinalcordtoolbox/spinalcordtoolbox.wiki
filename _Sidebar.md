@@ -2,6 +2,7 @@
 
   * [Contributing](./Contributing)
     * [(Start here) Project overview](./Contributing%3A-(Start-here)-Project-overview)
+    * [Installing SCT for GPU](./Contributing%3A-Installing-SCT-for-GPU)
     * [Installing SCT for development](./Contributing%3A-Installing-SCT-for-development)
   * [Programming](./Programming)
     * [API code vs CLI code](./Programming%3A-API-code-vs-CLI-code)
