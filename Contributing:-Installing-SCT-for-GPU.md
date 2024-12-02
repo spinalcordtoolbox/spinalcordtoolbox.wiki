@@ -2,7 +2,7 @@
 
 This page describes how to install SCT to use GPU inference using CUDA on Linux. This page is based on [this GitHub comment](https://github.com/spinalcordtoolbox/spinalcordtoolbox/pull/4421#issue-2225637456).
 
-Please note that GPU support is currently an internal feature recommended only to experienced users.
+Please note that GPU support is currently an internal feature recommended only to experienced users. The feature was added in v6.3 by PR [#4421](https://github.com/spinalcordtoolbox/spinalcordtoolbox/pull/4421).
 
 Table of Contents:
 
