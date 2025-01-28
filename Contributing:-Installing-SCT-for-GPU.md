@@ -80,4 +80,9 @@ To turn on the GPU inference, set `SCT_USE_GPU=1`, for example:
 CUDA_VISIBLE_DEVICES=1 SCT_USE_GPU=1 sct_deepseg -i ${file}.nii.gz -task seg_sc_lesion_t2w_sci
 ~~~
 
-Note that it is important that the command is a single line.
+> [!NOTE]  
+> If you have multiple GPUs, you can select the one you want to use using the `CUDA_VISIBLE_DEVICES` variable. The numbering starts from `0`.
+
+> [!NOTE]  
+> Note that it is important that the command is a single line.
+
