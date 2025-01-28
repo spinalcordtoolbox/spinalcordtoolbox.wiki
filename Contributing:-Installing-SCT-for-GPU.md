@@ -46,8 +46,8 @@ To find out the version of CUDA you have, run the command `nvidia-smi` in your t
 
 Depending on the value, you will want to install the corresponding CuPy package into your SCT environment:
 
-- `CUDA Version 12.x`: Install `cupy-cuda12x`
-- `CUDA Version 11.x`: Install `cupy-cuda11x`
+- `CUDA Version 12.x`: Install [`cupy-cuda12x`](https://pypi.org/project/cupy-cuda12x/)
+- `CUDA Version 11.x`: Install [`cupy-cuda11x`](https://pypi.org/project/cupy-cuda11x/)
 - `CUDA Version 10.x/9.x`: Install the package [specific to your version](https://pypi.org/search/?q=cupy-cuda).
 
 To install the extra package into the SCT environment, run:
