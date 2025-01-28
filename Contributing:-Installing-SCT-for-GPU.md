@@ -28,6 +28,34 @@ cd spinalcordtoolbox
 ./install_sct -iyg
 ~~~
 
+This will install the necessary dependencies for running GPU inference for `ivadomed` and `nnunetv2`-based models. However, if you want to use GPU inference for the contrast agnostic model (i.e. MONAI models), you will need to install an additional dependency outside of the normal installation.
+
+### Step 2b: Installing CuPy (Optional)
+
+> (Note that CPU inference for the contrast agnostic model is relatively quick, so you may wish to skip this step.) 
+
+MONAI requires that CuPy be installed, and CuPy has several packages depending on which version of CUDA is installed on your machine. 
+
+To find out the version of CUDA you have, run the command `nvidia-smi` in your terminal:
+
+```console
+> nvidia-smi
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 535.216.01             Driver Version: 535.216.01   CUDA Version: 12.2
+```
+
+Depending on the value, you will want to install the corresponding CuPy package into your SCT environment:
+
+- `CUDA Version 12.x`: Install `cupy-cuda12x`
+- `CUDA Version 11.x`: Install `cupy-cuda11x`
+- `CUDA Version 10.x/9.x`: Install the package [specific to your version](https://pypi.org/search/?q=cupy-cuda).
+
+To install the extra package into the SCT environment, run:
+
+```bash
+./python/envs/venv_sct/bin/pip install cupy-cuda12x  # replace with the version for your system
+```
+
 ## Step 3: Verify that SCT can access the GPUs
 
 Run the following command to make sure that `sct_check_dependencies` displays all the available GPUs.
