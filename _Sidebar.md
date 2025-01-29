@@ -18,6 +18,8 @@
     * [Shell scripts](./Programming%3A-Shell-scripts)
     * [Single or double quotes](./Programming%3A-Single-or-double-quotes)
     * [Useful file tools in Python](./Programming%3A-Useful-file-tools-in-Python)
+  * [DL models](./DL-models)
+    * [Inference time](./DL-models%3A-Inference-time)
   * [Documentation](./Documentation)
     * [Adding new documentation (CLI, API)](./Documentation%3A-Adding-new-documentation-(CLI,-API))
     * [Adding new figures](./Documentation%3A-Adding-new-figures)
