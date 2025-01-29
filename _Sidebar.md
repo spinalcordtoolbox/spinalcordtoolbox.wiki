@@ -18,8 +18,6 @@
     * [Shell scripts](./Programming%3A-Shell-scripts)
     * [Single or double quotes](./Programming%3A-Single-or-double-quotes)
     * [Useful file tools in Python](./Programming%3A-Useful-file-tools-in-Python)
-  * [DL models](./DL-models)
-    * [Inference time](./DL-models%3A-Inference-time)
   * [Documentation](./Documentation)
     * [Adding new documentation (CLI, API)](./Documentation%3A-Adding-new-documentation-(CLI,-API))
     * [Adding new figures](./Documentation%3A-Adding-new-figures)
@@ -43,6 +41,8 @@
     * [forum.spinalcordmri.org ("SCT Forum")](./Websites%3A-forum.spinalcordmri.org-("SCT-Forum"))
     * [spinalcordmri.org](./Websites%3A-spinalcordmri.org)
     * [spinalcordtoolbox.com](./Websites%3A-spinalcordtoolbox.com)
+  * [DL models](./DL-models)
+    * [Inference time](./DL-models%3A-Inference-time)
   * [Integration with SCT](./Integration-with-SCT)
 
 
