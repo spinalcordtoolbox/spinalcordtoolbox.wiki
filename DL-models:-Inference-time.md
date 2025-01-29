@@ -43,7 +43,7 @@ You can run a model on GPU using the following command:
 CUDA_VISIBLE_DEVICES=) SCT_USE_GPU=1 sct_deepseg -i ${file}.nii.gz -task seg_sc_lesion_t2w_sci
 ```
 
-See, the [Installing for GPU inference](Contributing:-Installing-SCT-for-GPU.md) guide for more information on how to set up SCT for GPU inference.
+See, the [Installing for GPU inference](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/DL-models%3A-Inference-time) guide for more information on how to set up SCT for GPU inference.
 
 ## CPU inference
 
