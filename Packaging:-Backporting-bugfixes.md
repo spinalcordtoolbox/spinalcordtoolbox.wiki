@@ -45,7 +45,7 @@ git commit -m "Backport fix from #3995" -m "Fixes #3994"
 # Check the date of the previous commit to make sure "GIT_COMMITTER_DATE" worked correctly
 git log 
 # In case "GIT_COMMITTER_DATE" doesn't work, you can also change the date manually
-git commit --amend --no-edit --date $GIT_COMMITTER_DATE
+git commit --amend --no-edit --date "$GIT_COMMITTER_DATE"
 
 # Update and push tag
 git tag -d $SCT_VERSION_TAG
