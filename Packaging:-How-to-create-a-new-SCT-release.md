@@ -49,6 +49,12 @@ For the necessary code, data, and instructions to run these tests, see [the `sct
 
 Once the tests pass, continue to making the release.
 
+## Step 0d: Benchmarking `sct_deepseg` inference times
+
+TODO: Automate using GitHub Actions, output as a nice table, similar to how we do with the `batch_processing.sh` results.
+
+See: https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4795
+
 # Step 1: Updating the changelog
 
 ### Step 1a: Proofreading the newest PRs
