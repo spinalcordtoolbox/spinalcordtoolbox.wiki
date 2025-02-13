@@ -15,6 +15,7 @@
     ],
     "order": [
       "Contributing.md",
+      "DL Models.md",
       "Programming.md",
       "Documentation.md",
       "Testing.md",
