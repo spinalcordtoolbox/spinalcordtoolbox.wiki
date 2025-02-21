@@ -191,13 +191,6 @@ SCT releases relatively infrequently (~4 times a year). We do this because our u
 
 Still, sometimes a critical bug is discovered that affects an older version of SCT. (Critical bugs include installation issues that prevent SCT from being installed successfully.) In situations like these, it's worth quietly patching the release to ensure that the release can be installed correctly.
 
-There have been 2 backports in SCT's history, both being installation-related issues:
-
-- https://github.com/spinalcordtoolbox/spinalcordtoolbox/commit/b4c3df1451ea28812088ef6788746679664ee55f 
-- https://github.com/spinalcordtoolbox/spinalcordtoolbox/commit/24f602b40754c7723de875c787e29644a204138d
-
-Please make sure that any changes you backport are as minimal as the changes above.
-
 ## `git` steps for backporting a fix
 
 Please follow the commands below to safely backport a fix:
