@@ -1,6 +1,99 @@
-# Backporting bugfixes
+# Summary of backported changes 
 
-This page describes the process for backporting a bugfix to an older version of SCT.
+NeuroPoly will occasionally amend existing versions of SCT if issues occur that affect the installation of the software. Thus, this page documents all changes that have been made to SCT versions after they have been released.
+
+## 6.5
+
+> - **2024-12-03**: Initial release.
+> - **2024-12-12**: Remove hardcoded `num_workers=8` that may crash older machines. ([#4750](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4750))
+> - **2025-02-03**: Limit the version of `torch` to `<2.6` ([#4775](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4775))
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 6.4
+
+> - **2024-08-08**: Initial release.
+> - **2025-02-03**: Limit the version of `torch` to `<2.6` ([#4775](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4775))
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 6.3
+
+> - **2024-04-26**: Initial release.
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 6.2
+
+> - **2024-02-24**: Initial release.
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 6.1
+
+> - **2023-11-05**: Initial release.
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 6.0
+
+> - **2023-07-14**: Initial release.
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 5.8
+
+> - **2022-01-23**: Initial release.
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 5.7
+
+> - **2022-07-26**: Initial release.
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 5.6
+
+> - **2022-04-29**: Initial release.
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 5.5
+
+> - **2022-01-27**: Initial release.
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 5.4
+
+> - **2021-09-26**: Initial release.
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 5.3.0
+
+> - **2021-04-25**: Initial release.
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 5.2.0
+
+> - **2021-02-24**: Initial release.
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+## 5.1.0
+
+> - **2021-01-23**: Initial release.
+> - **2025-02-24**: Limit the version of `pip` to `<24.1` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concenrs ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+
+----
+
+## Developer guide: Backporting
+
+The following sections describe the developer steps for backporting a bugfix to an older version of SCT.
 
 > **Warning**: _Only_ backport fixes for bugs that affect the installation and usage of SCT. Do not backport any changes that could modify the behavior or results of SCT's processing. Users trust that results from a given release will always be reproducible, and SCT developers should work hard to preserve that trust.
 
