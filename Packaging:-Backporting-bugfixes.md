@@ -3,7 +3,7 @@
 NeuroPoly will occasionally amend existing versions of SCT if issues occur that affect the installation of the software. Thus, this page documents all changes that have been made to SCT versions after they have been released.
 
 > [!IMPORTANT]
-> In August 2024, the "Anaconda" package manager changed its licensing terms, causing great impact within the Python scientific research ecosystem circa. ([More information here.](https://mivegec.pages.ird.fr/dainat/malbec-fix-conda-licensing-issues/en/))
+> In August 2024, the "Anaconda" package manager changed its licensing terms, causing concern and distress within the Python scientific research ecosystem. ([More information here.](https://mivegec.pages.ird.fr/dainat/malbec-fix-conda-licensing-issues/en/))
 >
 > As a result, NeuroPoly has decided to update all older versions of SCT to use "Miniforge" instead of "Miniconda", as well as banning the Anaconda `defaults` channel, in order to address potential licensing issues stemming from the use of Anaconda packages. 
 
