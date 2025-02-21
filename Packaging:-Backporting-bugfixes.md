@@ -2,6 +2,8 @@
 
 NeuroPoly will occasionally amend existing versions of SCT if issues occur that affect the installation of the software. Thus, this page documents all changes that have been made to SCT versions after they have been released.
 
+## Anaconda Licensing Changes
+
 > [!IMPORTANT]
 > In August 2024, the "Anaconda" package manager changed its licensing terms, causing concern and distress within the Python scientific research ecosystem. ([More information here.](https://mivegec.pages.ird.fr/dainat/malbec-fix-conda-licensing-issues/en/))
 >
