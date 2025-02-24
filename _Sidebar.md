@@ -14,6 +14,7 @@
     * [Moving away from pyplot](./Programming%3A-Moving-away-from-pyplot)
     * [Moving away from sct.run and run_proc](./Programming%3A-Moving-away-from-sct.run-and-run_proc)
     * [Naming conventions (variables, files)](./Programming%3A-Naming-conventions-(variables,-files))
+    * [QC Reports](./Programming%3A-QC-Reports)
     * [Shell scripts](./Programming%3A-Shell-scripts)
     * [Single or double quotes](./Programming%3A-Single-or-double-quotes)
     * [Useful file tools in Python](./Programming%3A-Useful-file-tools-in-Python)
