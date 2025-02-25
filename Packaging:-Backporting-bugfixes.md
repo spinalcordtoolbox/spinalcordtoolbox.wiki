@@ -50,7 +50,7 @@ NeuroPoly will occasionally amend existing versions of SCT if issues occur that 
 
 ## 5.8
 
-> - **2022-01-23**: Initial release.
+> - **2023-01-23**: Initial release.
 > - **2023-02-17**: Remove unused `gm_model` from available downloads to prevent crash. ([#3994](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/3994)) 
 > - **2023-07-19**: Update `ivadomed` package to address crash in `sct_deepseg`. ([#4148](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4148))
 > - **2023-07-19**: Fix improper submodule access causing crash in `sct_deepseg`. ([#3972](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/3972)) 
