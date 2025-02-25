@@ -12,8 +12,8 @@ NeuroPoly will occasionally amend existing versions of SCT if issues occur that 
 > - **2024-12-03**: Initial release.
 > - **2024-12-12**: Remove hardcoded `num_workers=8` that may crash older machines. ([#4750](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4750))
 > - **2025-02-03**: Limit the version of `torch` to `<2.6` ([#4775](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4775))
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 6.4
 
@@ -21,32 +21,32 @@ NeuroPoly will occasionally amend existing versions of SCT if issues occur that 
 > - **2024-10-02**: Update EPI cord segmentation model to include missing folder ([#4614](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4614))
 > - **2024-10-02**: Fix incorrectly lazy-loaded `dipy` imports ([#4636](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4636))
 > - **2025-02-03**: Limit the version of `torch` to `<2.6` ([#4775](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4775))
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 6.3
 
 > - **2024-04-26**: Initial release.
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 6.2
 
 > - **2024-02-24**: Initial release.
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 6.1
 
 > - **2023-11-05**: Initial release.
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 6.0
 
 > - **2023-07-14**: Initial release.
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 5.8
 
@@ -54,51 +54,51 @@ NeuroPoly will occasionally amend existing versions of SCT if issues occur that 
 > - **2023-02-17**: Remove unused `gm_model` from available downloads to prevent crash. ([#3994](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/3994)) 
 > - **2023-07-19**: Update `ivadomed` package to address crash in `sct_deepseg`. ([#4148](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4148))
 > - **2023-07-19**: Fix improper submodule access causing crash in `sct_deepseg`. ([#3972](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/3972)) 
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 5.7
 
 > - **2022-07-26**: Initial release.
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 5.6
 
 > - **2022-04-29**: Initial release.
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 5.5
 
 > - **2022-01-27**: Initial release.
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 5.4
 
 > - **2021-09-26**: Initial release.
 > - **2021-11-11**: Fix connection issues when installing SCT on WSL2. ([#3571](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/3571))
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 5.3.0
 
 > - **2021-04-25**: Initial release.
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 5.2.0
 
 > - **2021-02-24**: Initial release.
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ## 5.1.0
 
 > - **2021-01-23**: Initial release.
-> - **2025-02-24**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
-> - **2025-02-24**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
+> - **2025-02-25**: Freeze the versions of `pip`, `setuptools`, `packaging`, and `wheel` ([#4696](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4696))
+> - **2025-02-25**: Update package manager from Miniconda to Miniforge to address licensing concerns ([#4670](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4670))
 
 ----
 
