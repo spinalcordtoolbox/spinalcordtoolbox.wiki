@@ -161,12 +161,18 @@ def get_parser():
     parser = SCTArgumentParser(
         description="Lorum ipsum."
     )
+ 
+    # Arguments which the program needs to be run, and cannot function without
+    mandatory = parser.mandatory_arggroup
+    mandatory.add_argument(...)
 
-    mandatory = parser.add_argument_group("\nMANDATORY ARGUMENTS")
-    # Mandatory arguments defined here
+    # Arguments which change how the tool works, but are not required (i.e. they have default values)
+    optional = parser.optional_arggroup
+    optional.add_argument(...)
 
-    optional = parser.add_argument_group("\nOPTIONAL ARGUMENTS")
-    # Optional arguments defined here
+    # Arguments which don't effect how the tool runs, but instead how things are reported to the user. Verbosity `-v` is a good example.
+    misc = parser.misc_arggroup
+    misc.add_argument(...)
 
     return parser
 ```
