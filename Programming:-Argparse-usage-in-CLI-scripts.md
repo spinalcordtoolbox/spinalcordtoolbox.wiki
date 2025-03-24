@@ -4,7 +4,7 @@ This page contains notes on how SCT uses the `argparse` library in its CLI scrip
 
 1. [SCT's subclassed `ArgumentParser`](#scts-subclassed-argumentparser)
 2. [Single dash for arguments](#single-dash-for-arguments)
-3. [Typical argument names across all of our scripts](#typical-argument-names-across-all-of-our-scripts)
+3. [Common argument names](#common-argument-names)
 4. [Metavar vs. type](#metavar-vs-type)
 5. [Custom argument groups](#argument-groups)
 6. [Integer (0/1) options vs. `action="store_true"`](#integer-01-options-vs-actionstore_true)
@@ -14,9 +14,28 @@ This page contains notes on how SCT uses the `argparse` library in its CLI scrip
 
 ### SCT's subclassed `ArgumentParser`
 
-SCT uses a few unique settings when we initialize our parser. So, we have grouped these settings into [`SCTArgumentParser`](https://github.com/neuropoly/spinalcordtoolbox/blob/9dec9dfd0d37c64c337008c30d0a301a422cf230/spinalcordtoolbox/utils/shell.py#L102-L140), which subclasses `argparse.ArgumentParser` and overrides some of the default parameter values. 
+SCT uses a few unique settings when we initialize our parser. To ensure they are universally applied, we have grouped these settings into [`SCTArgumentParser`](https://github.com/neuropoly/spinalcordtoolbox/blob/9dec9dfd0d37c64c337008c30d0a301a422cf230/spinalcordtoolbox/utils/shell.py#L102-L140), which is a subclass of `argparse.ArgumentParser` with numerous utilities and overrides to default functionality. 
 
 Below are descriptions of the changes included in `SCTArgumentParser`:
+
+#### Common Argument Groups
+
+Alongside the standard `parser.add_argument_group` method for adding custom argument groups, `SCTArgumentParser` has three built in "common" argument groups which you can use a baseline:
+
+* `MANDATORY`: Accessed with `mandatory = parser.mandatory_arggroup`, this group should contain any and all arguments which are required by the CLI command to be run. To enforce this, `mandatory.add_argument(...)` will automatically set `required=True` for you; no need to specify it each time!
+* `OPTIONAL`: Accessed with `mandatory = parser.optional_arggroup`, this group should contain any arguments which will change the results of the CLI's run, but are not strictly required. A good example of this is a user-specified image mask; usually not required, but its inclusion can greatly impact the result of the corresponding analysis.
+* `MISC`: Accessed with `misc = parser.misc_arggroup`, this group should contain any arguments will only impact how the results are reported or saved. A good example designating where output should be placed; this won't (or at least, shouldn't) affect how the tool is run, just where it dumps its results too.
+
+Of course, you can still add other argument groups as usual; this may be warranted for arguments which are closely associated with one another. See [`sct_compute_mstat.py`](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/192c518c829a7d8ea7764a63c4b46748ff2ed836/spinalcordtoolbox/scripts/sct_compute_mtsat.py#L48) for a great example of when this would be warranted.
+
+#### Common Arguments
+
+Many arguments (such as `-h` and `-v`) are near universally present and allow for shared functionality across all CLI commands (in our example, enabling the "help" and "logging verbosity" respectively). To ensure they are always formatted and presented in the same way across all CLI interfaces, a number of utility functions are available to automatically add them into the ArgumentParser when desired:
+
+* `add_common_args`: Adds the aforementioned `-h` and `-v` arguments to the parser, with standardized options and help text.
+* `add_tempfile_args`: Adds the `-r` flag, which allows the user to request that temporary files be removed after the tool completes its run.
+
+By default, all functions above add their functionality to a built-in argument group; if you prefer they add their arguments elsewhere, you may provide the function with the argument group you want instead.
 
 ##### `SmartFormatter`
 
@@ -41,16 +60,14 @@ This is a custom formatter class which combines functionality from two of argpar
 
 ##### `add_help=None`
 
-This workaround is necessary because we're forced to use [manual argument groups](#argument-groups). By specifying this, we can later manually add the help to the `OPTIONAL` argument group. If we instead left `add_help` as default, then `-h` would show up in its own argument group, rather than with the `OPTIONAL` argument group.
+This workaround is necessary because we're forced to use [manual argument groups](#argument-groups). Use the `add_common_args()` utility to add this back in a standardized manner. 
 
 ```python
-    # This needs to be re-added to the OPTIONAL argument group
-    optional.add_argument(
-        "-h",
-        "--help",
-        action="help",
-        help="show this help message and exit"
-    )
+    parser = SCTArgumentParser(...)
+
+    ...
+
+    parser.add_common_args()
 ```
 
 ##### `prog=os.path.basename(__file__).strip(".py")`
@@ -67,17 +84,17 @@ We follow the following convention based on the [discussion here](https://github
 
 - Use **single dash**:
 ```python
-    parser.add_argument(
+    mandatory = parser.mandatory_arggroup
+    mandatory.add_argument(
         '-i',
         metavar=metavar.image,
-        help='Input image #1 (mandatory)',
-        required=True
+        help='Input image #1'
     )
 ```
 
 ----
 
-### Typical argument names across all of our scripts
+### Common Argument Names
 
 N.B. Rule: use "-" instead of "_" for separating words. E.g.: -init-mask
 ~~~
@@ -108,9 +125,6 @@ PARAMS:
   -c {t1,t2}       contrast type
   -coord <int,int,int>   coordinates
   -param [list: ',']   parameters for something. E.g.: param1=x,param2=y
-  -r {0,1}         remove temporary files.
-  -v               Verbose. -v basic. -vv: extended (or used for debug).
-  -h               help. Show this message
   -qc              The path where the quality control generated content will be saved
 ~~~
 
@@ -149,25 +163,34 @@ Example: Specifying `metavar=Metavar.str` will format the 'help' like this:
 
 ### Argument groups
 
-Because we use a dash for all of our arguments, `argparse` thinks we want _all_ of our arguments to be optional, even when we set `required=True`. This is a known quirk of argparse, and is discussed further in [this PR comment thread](https://github.com/neuropoly/spinalcordtoolbox/pull/2819#discussion_r476115503).
+Because we use a dash for all of our arguments, `argparse` thinks we want _all_ of our arguments to be optional, even if we set `required=True`. This is a known quirk of `argparse`, and is discussed further in [this PR comment thread](https://github.com/neuropoly/spinalcordtoolbox/pull/2819#discussion_r476115503).
 
-This means we have to manually group arguments into `MANDATORY` and `OPTIONAL` argument groups, rather than let `argparse` do it for us. See [this StackOverflow discussion](https://stackoverflow.com/questions/24180527/argparse-required-arguments-listed-under-optional-arguments) for more details.
+This means we have to manually group arguments explicit argument groups, rather than letting `argparse` do it for us. See [this StackOverflow discussion](https://stackoverflow.com/questions/24180527/argparse-required-arguments-listed-under-optional-arguments) for more details.
+
+Some examples of this, using the standard groups built into SCTArgumentParser, can be found below:
 
 ```python
-    mandatory = parser.add_argument_group("\nMANDATORY ARGUMENTS")
+    mandatory = parser.mandatory_arggroup
     mandatory.add_argument(
         '-i',
-        required=True,
-        help="Input image. Example: t1.nii.gz",
-        metavar=Metavar.file,
+        help="Input image. Example: `t1.nii.gz`",
+        metavar=Metavar.file
     )
 
-    optional = parser.add_argument_group("\nOPTIONAL ARGUMENTS")
+    optional = parser.optional_arggroup
     optional.add_argument(
-        '-h',
-        '--help',
+        '-m',
+        help="Imaging mask file. Example: `t1_mask.nii.gz`",
+        metavar=Metavar.file
+    )
+
+    misc = parser.misc_arggroup
+    misc.add_argument(
+        '-o',
         action="help",
-        help="Show this help message and exit."
+        default='t1_out.nii.gz',
+        help="Name of the output file (with an extension).",
+        metavar=Metavar.file
     )
 ```
 
@@ -183,12 +206,12 @@ Instead, SCT uses integer values to explicitly set behavior. For example:
 
 ```python
     optional.add_argument(
-        '-r',
+        '-normalize',
         metavar=Metavar.int,
         type=int,
         choices=[0, 1],
         default=1,
-        help="Remove temporary files. 0 = no, 1 = yes"
+        help="Normalize the metrics relative to the PAM50 dataset. 1 = Yes, 0 = No."
     )
 ```
 
@@ -209,6 +232,6 @@ So, in order to provide backwards compatibility, a factory function was created 
     )
 ```
 
-This works OK, but prevents us from using some of argparse's built-in features. For example, if we want to limit the number of arguments to exactly 2, we can't use `nargs=2` with this `type=list_type` work-around. 
+This works OK, but prevents us from using some of the built-in features of `argparse`. For example, if we want to limit the number of arguments to exactly 2, we can't use `nargs=2` with this `type=list_type` work-around. 
 
 **Note:** [Issue #3605](https://github.com/neuropoly/spinalcordtoolbox/issues/3065) was created to switch to space delimiting. Please revise this section of the internal dev docs when that issue has been addressed.
