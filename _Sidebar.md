@@ -6,7 +6,7 @@
   * [Programming](./Programming)
     * [API code vs CLI code](./Programming%3A-API-code-vs-CLI-code)
     * [Argparse usage in CLI scripts](./Programming%3A-Argparse-usage-in-CLI-scripts)
-    * [CLI profiling](./Programming%3A-CLI-Profiling)
+    * [CLI Profiling](./Programming%3A-CLI-Profiling)
     * [CLI script structure](./Programming%3A-CLI-script-structure)
     * [Commenting](./Programming%3A-Commenting)
     * [Exceptions](./Programming%3A-Exceptions)
