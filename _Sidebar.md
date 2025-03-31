@@ -3,6 +3,7 @@
   * [Contributing](./Contributing)
     * [(Start here) Project overview](./Contributing%3A-(Start-here)-Project-overview)
     * [Installing SCT for development](./Contributing%3A-Installing-SCT-for-development)
+    * [Submitting changes to SCT (Opening a Pull Request)](./Contributing%3A-Submitting-changes-to-SCT-(Opening-a-Pull-Request))
   * [Programming](./Programming)
     * [API code vs CLI code](./Programming%3A-API-code-vs-CLI-code)
     * [Argparse usage in CLI scripts](./Programming%3A-Argparse-usage-in-CLI-scripts)
