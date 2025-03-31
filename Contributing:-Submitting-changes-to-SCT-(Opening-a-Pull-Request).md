@@ -14,24 +14,25 @@ This page will help you prepare your changes for submission to the SCT code repo
 
 This guide is broken down into the following sections:
 
-1. Branches
-   - Naming your branch
-   - Making commits
-   - Fixing up commits
-   - Pushing your branch
-   - Is anything missing?
-2. Pull requests
-   - Picking a title
-   - Writing a good description
-   - Adding proper labels
-   - Working with reviewers
+> 1. [**Branches**](#part-1-branches)
+>    - [Naming your branch](#naming-your-branch)
+>    - [Making good commits](#making-good-commits)
+>    - [Fixing up commits](#fixing-up-commits)
+>    - [Pushing your branch](#pushing-your-branch)
+>    - [Is anything missing?](#is-anything-missing)
+>
+> 2. [**Pull requests**](#part-2-pull-requests)
+>    - [Picking a title](#picking-a-title)
+>    - [Writing a good description](#writing-a-good-description)
+>    - [Adding proper labels](#adding-proper-labels)
+>    - [Working with reviewers](#working-with-reviewers)
 
-We appreciate your time and care in reading these points! They help to save time, avoid unnecessary corrections, and make everyone's life a little easier. :)
+We appreciate your time and care in reading these points! They help to save time, avoid unnecessary corrections, and make everyone's life a little easier. :slightly_smiling_face: 
 
 ## Part 1: Branches
 
 ### Naming your branch
-### Making commits
+### Making good commits
 ### Fixing up commits
 ### Pushing your branch
 ### Is anything missing?
