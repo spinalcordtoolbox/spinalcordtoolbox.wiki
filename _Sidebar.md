@@ -18,6 +18,7 @@
     * [QC Reports](./Programming%3A-QC-Reports)
     * [Shell scripts](./Programming%3A-Shell-scripts)
     * [Single or double quotes](./Programming%3A-Single-or-double-quotes)
+    * [Time Profiling and Memory Tracing](./Programming%3A-Time-Profiling-and-Memory-Tracing)
     * [Useful file tools in Python](./Programming%3A-Useful-file-tools-in-Python)
   * [Documentation](./Documentation)
     * [Adding new documentation (CLI, API)](./Documentation%3A-Adding-new-documentation-(CLI,-API))
