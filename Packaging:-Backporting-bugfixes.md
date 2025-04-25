@@ -7,6 +7,11 @@ NeuroPoly will occasionally amend existing versions of SCT if issues occur that 
 >
 > As a result, NeuroPoly has decided to update all older versions of SCT to use "Miniforge" instead of "Miniconda", as well as banning the Anaconda `defaults` channel, in order to address potential licensing issues stemming from the use of Anaconda packages. 
 
+## 7.0
+
+> - **2025-04-24**: Initial release.
+> - **2025-04-25**: Move `graymatter` model to `gray_matter` group in `sct_deepseg -h` ([#4868](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4868)) 
+
 ## 6.5
 
 > - **2024-12-03**: Initial release.
