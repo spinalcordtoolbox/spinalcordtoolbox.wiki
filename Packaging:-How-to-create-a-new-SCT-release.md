@@ -125,9 +125,9 @@ The most notable changes for this MAJOR/MINOR/PATCH release include:
 
 * 
 
-For the full list of changes included in this release, click [here](https://spinalcordtoolbox.com/en/latest/dev_section/CHANGES.html).
+For the full list of changes included in this release, click [here](https://spinalcordtoolbox.com/stable/dev_section/CHANGES.html).
 
-For installation instructions, click [here](https://spinalcordtoolbox.com/en/latest/user_section/installation.html).
+For installation instructions, click [here](https://spinalcordtoolbox.com/stable/user_section/installation.html).
 
 If you have any questions or feature requests, please post in this forum.
 
@@ -151,9 +151,9 @@ The most notable changes for this MAJOR/MINOR/PATCH release include:
 
 * 
 
-For the full list of changes included in this release, click [here](https://spinalcordtoolbox.com/en/latest/dev_section/CHANGES.html).
+For the full list of changes included in this release, click [here](https://spinalcordtoolbox.com/stable/dev_section/CHANGES.html).
 
-For installation instructions, click [here](https://spinalcordtoolbox.com/en/latest/user_section/installation.html).
+For installation instructions, click [here](https://spinalcordtoolbox.com/stable/user_section/installation.html).
 
 If you have any questions or feature requests, please post in the [SCT forum](http://forum.spinalcordmri.org/c/sct).
 
