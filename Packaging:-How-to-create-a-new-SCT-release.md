@@ -175,7 +175,7 @@ Check out our announcement on @INCForg's @neuroquestion forum: https://neurostar
 ```
 </details>
 
-### Chatrooms [BrainHack](https://mattermost.brainhack.org/))
+### Chatrooms ([BrainHack](https://mattermost.brainhack.org/))
 
 <details>
 <summary> Slack message template </summary>
