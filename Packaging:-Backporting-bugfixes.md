@@ -11,6 +11,8 @@ NeuroPoly will occasionally amend existing versions of SCT if issues occur that 
 
 > - **2025-04-24**: Initial release.
 > - **2025-04-25**: Move `graymatter` model to `gray_matter` group in `sct_deepseg -h` ([#4868](https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4868)) 
+> - **2025-05-08**: Fix QC report bugs on Chrome due to non-unique row identifiers. [View pull request](https://github.com/spinalcordtoolbox/spinalcordtoolbox/pull/4892)
+> - **2025-05-08**: Update `rootlets` model to r20250318 (improved for MP2RAGE images). [View pull request](https://github.com/spinalcordtoolbox/spinalcordtoolbox/pull/4895)
 
 ## 6.5
 
