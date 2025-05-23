@@ -63,7 +63,7 @@ Look over the [PRs since the last release date](https://github.com/neuropoly/spi
 
 1. **Milestones**: Make sure that all relevant PRs are tagged with a milestone for the upcoming release. 
     - Milestones are used to indicate which PRs should be included in the changelog. 
-    - Currently, we number our releases using 5.X minor releases. 
+    - Currently, we number our releases using X.Y minor releases (i.e. "6.7"). 
     - SCT does not currently release patch versions. This is done partially because we currently have no way to upgrade an existing installation (rendering patches equivalent to minor releases), and partially because the size of our development team does not allow us to be agile enough to release quick patches.
 2. **Labels**: Make sure that each PR is tagged with the necessary labels.
     - Each pull request should have one dark-purple label, which is used to group PRs into categories (feature, bug, enhancement, etc.).
