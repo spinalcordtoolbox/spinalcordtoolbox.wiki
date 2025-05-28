@@ -37,7 +37,7 @@ Note: This section assumes that you have cloned the `spinalcordtoolbox` reposito
 
 You can create a branch using the command `git checkout -b {branch_name}`. We recommend using following the naming format:
 
-```
+```bash
 # template
 {INITIALS}/{ISSUE_NUMBER}_{SHORT-TEXT-DESCRIPTION}
 
