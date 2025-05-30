@@ -165,14 +165,16 @@ PR descriptions should generally provide the following information:
 
 PRs should at minimum have 2 different labels:
 
-- **Type:** This includes the "dark purple" labels such as Feature, Enhancement, Bug, CI, and Installation. 
+- **Category:** This includes the "dark purple" labels such as Feature, Enhancement, Bug, CI, and Installation. 
 - **Context:** This includes the "light purple" labels, which cover all of the different SCT scripts (`sct_deepseg`, `sct_label_vertebrae`, etc.) as well as the API functions.
 
 Optionally, you can also include other labels such as `user-requested` (for issues reported on the SCT forum), `upstream` (for issues that stem from one of SCT's dependencies), or `OS: macOS/Ubuntu/Windows` (for issues that affect a specific OS).
 
+![image](https://github.com/user-attachments/assets/ee2ed1d2-e5aa-4a74-a21e-b44380660f24)
+
 ### 2.4 Checking the automated tests
 
-Once you have all of the details ready, you can open your PR. However, after you do so, please wait a moment and check the status of our automated tests. If your PR results in a test failure (:x:), please double-check the failure by scrolling to the bottom of your PR and checking on "Details":
+Once you have all of the details ready, you can open your PR. However, after you do so, please wait a moment and check the status of our automated tests. If your PR results in a test failure ( :x: ), please double-check the failure by scrolling to the bottom of your PR and checking on "Details":
 
 ![image](https://github.com/user-attachments/assets/d38e5389-f18c-4fca-ab6a-53956f3d3b43)
 
