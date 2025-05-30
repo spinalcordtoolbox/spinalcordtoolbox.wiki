@@ -79,9 +79,16 @@ Look over the [PRs since the last release date](https://github.com/neuropoly/spi
 
 ### Step 1b: Updating the changelog (`CHANGES.md`) with the newest PRs
 
-Once all of the PRs have been proofread, you can manually run the "[Update changelog and open a pull request](https://github.com/neuropoly/spinalcordtoolbox/actions/workflows/automate-changelog-PR.yml)" GitHub Actions workflow using the title of your milestone.
+Once all of the PRs have been proofread, you can manually run the "[Update changelog and open a pull request](https://github.com/neuropoly/spinalcordtoolbox/actions/workflows/automate-changelog-PR.yml)" GitHub Actions workflow using the title of your milestone. To do this, you will need the following:
 
-![Screenshot from 2021-09-27 14-33-13](https://user-images.githubusercontent.com/16181459/134965666-66b4a0d0-57e1-4d22-a85f-8b2ef0d1ae7d.png)
+* The name of the changelog file that will be generated (default to `CHANGES.MD` unless you have a reason otherwise).
+* The GitHub index for the tag associated with the release; you can find it in the URL corresponding to the release tag, available [here](https://github.com/spinalcordtoolbox/spinalcordtoolbox/milestones)
+* The milestone version for the release you are creating.
+* The next milestone that is expected to be released.
+
+If you filled out everything correctly, it should look something like the following:
+
+![image](https://github.com/user-attachments/assets/8ec8f690-a551-4ee8-8f7f-ef64a2baae25)
 
 After this is run, a bot account will open a PR to automatically update the changelog, after which you can request a review to approve and merge the updated CHANGES.md file.
 
@@ -91,21 +98,28 @@ After this is run, a bot account will open a PR to automatically update the chan
 
 Once the changelog is updated for the release, you can then manually run the "[Create release](https://github.com/spinalcordtoolbox/spinalcordtoolbox/actions/workflows/create-release.yml)" GitHub Actions workflow using the title of your milestone. 
 
-![Screenshot from 2021-09-27 14-31-59](https://user-images.githubusercontent.com/16181459/134965748-5bab7540-e368-444a-8ce4-2e293b881cb8.png)
+![image](https://github.com/user-attachments/assets/e0befa90-ff92-4557-9d15-7f790d67ed14)
 
 This workflow uses a bot account to automatically perform the following steps:
 
+* Generates installation scripts pinned to the specific SCT version for all common operating systems (Windows, MacOS, and Linux)
+* Generates the installation bundle for Apptainer installation
 * Updates the file `./requirements-freeze.txt`, which contains up-to-date dependencies frozen for the release. 
 * Updates the file `./spinalcordtoolbox/version.txt` to match the provided milestone number.
-* Creates a new tag corresponding to the milestone number (e.g. 5.4) containing these two extra commits (which are **not** pushed to `origin/master`, only to the new tag).
-* Creates a new GitHub release associated with the new tag.
+
+When not run as a dry-run, the following changes will be made to the GitHub repo as well, in preparation for a "full" release.
+
+* Creates a new tag corresponding to the milestone number (e.g. 7.1) containing these two extra commits. These are **not** pushed to `origin/master`, but to a new tag instead.
+* Creates a draft GitHub release associated with the new tag.
 
 ### Step 2b: Manually filling in the body of the release
 
-A template is provided in the automatically-created release. You will need to fill out two things:
+Given you ran the prior as a "full" run (`Dry run` is False), a template is created in the automatically-generated release. You will need to fill out two things:
 
 1. An overview of the most important changes. (You can look at [previous releases](https://github.com/spinalcordtoolbox/spinalcordtoolbox/releases) for examples of what this looks like.)
 2. The most recent `batch_processing.sh` results. (These can be copied and pasted from [here](https://github.com/neuropoly/spinalcordtoolbox/actions/workflows/test-batch-processing.yml).)
+
+You can then publish the draft release, making it official and available for everyone to download!
 
 # Step 3: Advertise the new release
 
