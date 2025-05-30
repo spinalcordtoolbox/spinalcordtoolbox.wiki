@@ -17,15 +17,14 @@ This guide is broken down into the following sections:
 > 1. [**Branches**](#part-1-branches)
 >    - 1.1 [Naming your branch](#11-naming-your-branch)
 >    - 1.2 [Making good commits](#12-making-good-commits)
->    - 1.3 [Fixing up commits](#fixing-up-commits)
->    - 1.4 [Pushing your branch](#pushing-your-branch)
->    - 1.5 [Is anything missing?](#is-anything-missing)
+>    - 1.3 [Fixing up commits](#13-fixing-up-commits)
+>    - 1.4 [Pushing your branch](#14-pushing-your-branch)
 >
 > 2. [**Pull requests**](#part-2-pull-requests)
->    - 2.1 [Picking a title](#picking-a-title)
->    - 2.2 [Writing a good description](#writing-a-good-description)
->    - 2.3 [Adding proper labels](#adding-proper-labels)
->    - 2.4 [Working with reviewers](#working-with-reviewers)
+>    - 2.1 [Picking a title](#21-picking-a-title)
+>    - 2.2 [Writing a good description](#22-writing-a-good-description)
+>    - 2.3 [Adding proper labels](#23-adding-proper-labels)
+>    - 2.4 [Working with reviewers](#24-working-with-reviewers)
 
 We appreciate your time and care in reading these points! They help to save time, avoid unnecessary corrections, and make everyone's life a little easier. :slightly_smiling_face: 
 
@@ -48,9 +47,9 @@ jn/4905_debug-windows-dll-issues
 This serves several purposes:
 
 - Using your initials followed by a slash will allow IDEs to collapse branches into subfolders. This allows developers to view all of the branches related to a single person:
-
-    ![image](https://github.com/user-attachments/assets/6c0add0a-1e27-48f1-8dd1-549524f93492)
 - Including the issue number will help when opening a pull request. Pull requests should include the issue number in their description, so you won't have to remember the issue number when writing the description -- it will be right there in the branch name.
+
+![image](https://github.com/user-attachments/assets/eeb5b07f-8e25-45e6-9774-da83bc9a29cf)
 
 ### 1.2 Making good commits
 
@@ -62,19 +61,23 @@ Please make sure to write small, atomic commits. This means that each commit sho
 
 If you have made several changes and forgot to commit them one by one, please use your IDE's "partial commit" tools. For example, in PyCharm, you can open a file's "diff" and [unselect changes](https://www.jetbrains.com/guide/tips/partial-commit/). This will allow you to split your changes up into several small commits.
 
+![image](https://github.com/user-attachments/assets/233609fa-f740-4863-a7a2-de5ef516fe59)
+
 #### 1.2.2 Avoid irrelevant changes and noise
 
 "Noise" changes are changes that distract from the main goal of the pull request. For example, if an empty new line is added or removed, there will be an extra "diff" in the pull request window:
 
-![image](https://github.com/user-attachments/assets/8697e9ff-6243-4a77-b478-6263ffdcf6c8)
-
 It can be tempting to "clean up" the code that is nearby the code you are changing. Please practice holding back that impulse, and leave existing code alone if it isn't relevant to the issue or feature you are solving. 
+
+![image](https://github.com/user-attachments/assets/8697e9ff-6243-4a77-b478-6263ffdcf6c8)
 
 #### 1.2.3 Linting your code _before_ pushing it
 
 SCT's pull requests run a "linting" style check on your code after the commits are submitted. If you want to avoid potential errors on your pull request, you can apply the same check locally, and fix errors before they are sumitted.
 
 To do this manually, you can install `flake8` on your system, then run `flake8` in the SCT repository. If you want to run this check automatically every time you commit, please follow [this guide](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Contributing%3A-Installing-SCT-for-development#step-5-linting-automatically).
+
+![image](https://github.com/user-attachments/assets/e3356821-06c9-4c2e-aa71-a0ff4ef20d10)
 
 #### 1.2.4 Writing good commit messages
 
@@ -83,27 +86,55 @@ To do this manually, you can install `flake8` on your system, then run `flake8` 
 - **Imperative mood**: Please use the English grammar technique "imperative mood". This means using words like "Add types to..." and "Fix bug in..." rather than "Added types to..." or "Fixed bug in...".
 - **Extended commit message**: Please use the extra room in a commit message to add extra details to a commit. This could include any information that is not included in the code itself, for example: Reasons why you made a specific change, alternatives you considered, anything you're unsure of, notes and details.
 
-### 1.3 Fixing up commits
+To help with this, you can use a [template commit message](https://gist.github.com/lisawolderiksen/a7b99d94c92c6671181611be1641c733#git-configuration):
 
-> [!WARNING]
-> If you have already opened a PR, and a reviewer has already checked out your code, then we recommend skipping this section. Modifying commits after they have been reviewed can cause conflicts.
->
-> However, if a reviewer has not looked at your code yet, you are safe to fix up your commit.
+```bash
+
+# ↑ ----------------------------------------------------------- 70 → █
+
+# ↓ -------------------------------------------------------------------------------------------------- 110 → █
+
+## Context:      Why was the change needed?
+## Purpose:      What is the change supposed to accomplish?
+## Alternatives: Why did you choose this specific implementation vs. others?
+```
+
+### 1.3 Fixing up commits
 
 If you made a commit that you are unhappy with (bad description, noise changes, wrong logic, etc.), then that's OK. Instead of pushing multiple commits in a row ("fix last commit", "fix typo", etc.), you can instead "fix up" your commits.
 
 There are several ways to do this:
 
 - Using the `--amend` flag to update the last commit you made.
-- Using `git rebase -i`. This is a powerful tool that allows you to rearrange, merge, 
+- Using [`git rebase --interactive`](https://about.gitlab.com/blog/2020/11/23/keep-git-history-clean-with-interactive-rebase/). This is a powerful tool that allows you to rearrange, merge, and correct existing commits.
   The most useful parts of this "interactive rebase" mode are:
    - `fixup`: Merge the contents of one commit into another commit.
    - `edit`: Go back in time and `--amend` an older commit.
 
-> [!NOTE]
-> If you have already pushed your changes to a "remote branch", you will need to "force push" (`git push --force`) to forcefully update the remote branch.
+> [!WARNING]
+> If you have already opened a PR, and a reviewer has already checked out your code, then we recommend skipping this section. Modifying commits after they have been reviewed can cause conflicts. This is because you will need to "force push" (`git push --force`) to forcefully update the remote branch, which can cause discrepancies between your version of the code, and the reviewer's local version of the code.
+>
+> However, if a reviewer has not looked at your code yet, it is perfectly safe to fix up your commit and force push afterwards.
+
+### 1.4 Pushing your branch
+
+If you are making changes on your working machine, you will need to create a matching branch called a "remote tracking branch" in the remote repository (e.g. your fork). You can do this by running the following command:
+
+```
+git push -u origin <branch>
+```
+
+You will only need to do this once. Afterwards, you can `git push` (or `git push --force`) like normal.
 
 ## Part 2: Pull requests
+
+Once your branch is ready, and has been pushed to the remote repository (e.g. your fork), you can open up the repo in your web browser, and GitHub will display a dialogue for opening a Pull Request:
+
+![image](https://github.com/user-attachments/assets/1d65306d-d35c-40ba-9ee8-e5041a544e6c)
+
+Clicking on this will start the "Open a Pull Request" page, where you can begin drafting your pull request:
+
+![image](https://github.com/user-attachments/assets/ed6dfc4a-83f7-47e0-94db-066f826c9c83)
 
 ### 2.1 Picking a title
 ### 2.2 Writing a good description
