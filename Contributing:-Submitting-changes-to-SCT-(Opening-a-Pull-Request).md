@@ -23,7 +23,7 @@ This guide is broken down into the following sections:
 >    - 2.1 [Picking a title](#21-picking-a-title)
 >    - 2.2 [Writing a good description](#22-writing-a-good-description)
 >    - 2.3 [Adding proper labels](#23-adding-proper-labels)
->    - 2.4 [Working with reviewers](#24-working-with-reviewers)
+>    - 2.4 [Checking the automated tests](#24-checking-the-automated-tests)
 
 We appreciate your time and care in reading these points! They help to save time, avoid unnecessary corrections, and make everyone's life a little easier. :slightly_smiling_face: 
 
@@ -136,6 +136,46 @@ Clicking on this will start the "Open a Pull Request" page, where you can begin 
 ![image](https://github.com/user-attachments/assets/ed6dfc4a-83f7-47e0-94db-066f826c9c83)
 
 ### 2.1 Picking a title
+
+PR titles should largely follow the same guidelines as commit messages (imperative mood, 70 characters, etc.).
+
+However, PR titles are also used to automatically generate SCT's [changelog](https://github.com/spinalcordtoolbox/spinalcordtoolbox/blob/master/CHANGES.md), so they should also follow the guidelines written [here](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Packaging%3A-How-to-create-a-new-SCT-release#step-1-updating-the-changelog):
+
+> **Titles**: Make sure that PR titles are informative, and that they don't contain any redundant info (SCT function names, periods, etc.).
+>
+> For example, a PR titled "Add `single` method to sct_compute_snr." that is also tagged with the "`sct_compute_snr`" label will come out looking like this in the changelog: 
+>
+> ```
+> **sct_compute_snr**: Add `single` method to sct_compute_snr..
+> ```
+>
+> To prevent this, you can rewrite the title to use more general terms, such as "Add `single` method for computing SNR" (without the period).
+
 ### 2.2 Writing a good description
+
+PR descriptions should generally provide the following information:
+
+- **Context:* Information that a reviewer would need to know to understand the issue (e.g. a description of the bug, any related changes that caused the bug, etc.)
+- **Summary:** A clear overview of the changes within the PR.
+- **Alternate approaches:** Anything else you considered as an alternative to fixing the issue.
+- **How to test the PR:** If the bug requires sample data and commands in order to reproduce the bug, provide those as well. If you have written a test for the PR, make sure that it fails (without your fix) but passes (with your fix), so that reviewers can see the difference in behavior.
+- **Related issues/PRs**: This is very important. At the bare minimum, please add a "Fixes Issue #1234" at the bottom of the PR description. 
+ 
 ### 2.3 Adding proper labels
-### 2.4 Working with reviewers
+
+PRs should at minimum have 2 different labels:
+
+- **Type:** This includes the "dark purple" labels such as Feature, Enhancement, Bug, CI, and Installation. 
+- **Context:** This includes the "light purple" labels, which cover all of the different SCT scripts (`sct_deepseg`, `sct_label_vertebrae`, etc.) as well as the API functions.
+
+Optionally, you can also include other labels such as `user-requested` (for issues reported on the SCT forum), `upstream` (for issues that stem from one of SCT's dependencies), or `OS: macOS/Ubuntu/Windows` (for issues that affect a specific OS).
+
+### 2.4 Checking the automated tests
+
+Once you have all of the details ready, you can open your PR. However, after you do so, please wait a moment and check the status of our automated tests. If your PR results in a test failure (:x:), please double-check the failure by scrolling to the bottom of your PR and checking on "Details":
+
+![image](https://github.com/user-attachments/assets/d38e5389-f18c-4fca-ab6a-53956f3d3b43)
+
+Once you know what the issue is, please try to fix it on your own if you can, that way you save reviewers some time and effort.
+
+If your tests all pass, you can request a review from the core SCT developers (@joshuacwnewton and @mguaypaq), and we will help you to get your changes merged.
