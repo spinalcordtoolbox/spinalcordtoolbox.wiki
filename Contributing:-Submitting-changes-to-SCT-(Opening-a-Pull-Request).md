@@ -19,7 +19,6 @@ This guide is broken down into the following sections:
 >    - 1.2 [Making good commits](#12-making-good-commits)
 >    - 1.3 [Fixing up commits](#13-fixing-up-commits)
 >    - 1.4 [Pushing your branch](#14-pushing-your-branch)
->
 > 2. [**Pull requests**](#part-2-pull-requests)
 >    - 2.1 [Picking a title](#21-picking-a-title)
 >    - 2.2 [Writing a good description](#22-writing-a-good-description)
