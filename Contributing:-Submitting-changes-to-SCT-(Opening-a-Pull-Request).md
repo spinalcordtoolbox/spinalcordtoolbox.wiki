@@ -155,7 +155,7 @@ However, PR titles are also used to automatically generate SCT's [changelog](htt
 
 PR descriptions should generally provide the following information:
 
-- **Context:* Information that a reviewer would need to know to understand the issue (e.g. a description of the bug, any related changes that caused the bug, etc.)
+- **Context:** Information that a reviewer would need to know to understand the issue (e.g. a description of the bug, any related changes that caused the bug, etc.)
 - **Summary:** A clear overview of the changes within the PR.
 - **Alternate approaches:** Anything else you considered as an alternative to fixing the issue.
 - **How to test the PR:** If the bug requires sample data and commands in order to reproduce the bug, provide those as well. If you have written a test for the PR, make sure that it fails (without your fix) but passes (with your fix), so that reviewers can see the difference in behavior.
