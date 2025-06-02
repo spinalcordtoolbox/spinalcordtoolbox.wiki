@@ -186,7 +186,7 @@ Please assign yourself. However, if you are busy, please let us know and we will
 
 PRs should include the following labels:
 
-- **EXACTLY ONE** "dark purple" label such as Feature, Enhancement, Bug, CI, and Installation. (This will be used to assign a category to the pull request in the Changelog.)
+- **EXACTLY ONE** "dark purple" label such as `Bug`, `Feature`, `Enhancement`, `CI`, and `Installation`. (This will be used to assign a category to the pull request in the Changelog.)
 - **ONE OR MORE** "light purple" labels, which cover all of the different SCT scripts (`sct_deepseg`, `sct_label_vertebrae`, etc.) as well as the API functions.
 
 ![labels](https://github.com/user-attachments/assets/530578ed-aab8-4b76-bbcc-c6d247038aa1)
@@ -197,7 +197,7 @@ Optionally, you can also include other labels such as `user-requested` (for issu
 
 #### 2.3.4 Milestone
 
-Typically, there will be 1-2 numbered milestones (e.g. 7.0, 7.1, 7.2, etc.) available to choose form. Choose the numbered milestone that is closest to today's date.
+Typically, there will be 1-2 numbered milestones (e.g. 7.0, 7.1, 7.2, etc.) available to choose from. Choose the numbered milestone that is closest to today's date.
 
 Alternatively, in some cases, you may want to choose a "special" milestone:
 
