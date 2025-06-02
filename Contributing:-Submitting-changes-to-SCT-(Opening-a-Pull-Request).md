@@ -220,6 +220,10 @@ Once you have all of the details ready, you can open your PR. However, after you
 
 ![image](https://github.com/user-attachments/assets/d38e5389-f18c-4fca-ab6a-53956f3d3b43)
 
-Once you know what the issue is, please try to fix it on your own if you can, that way you save reviewers some time and effort.
+Once you know what the issue is, please try to fix it on your own if you can, that way you save reviewers some time and effort. 
 
-If your tests all pass, you can request a review from the core SCT developers (@joshuacwnewton and @mguaypaq), and we will help you to get your changes merged.
+If you need some time to fix the issue, and wish to temporarily delay any reviews, please mark your PR as "Draft":
+
+![image](https://github.com/user-attachments/assets/d345c907-975d-4a9e-953a-9073635cebaa)
+
+This will signal to reviewers that your PR is not yet ready for review.
