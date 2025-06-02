@@ -46,7 +46,8 @@ jn/4905_debug-windows-dll-issues
 This serves several purposes:
 
 - Using your initials followed by a slash will allow IDEs to collapse branches into subfolders. This allows developers to view all of the branches related to a single person:
-- Including the issue number will help when opening a pull request. Pull requests must mention the issue number in their description ("Fixes #XXXX), so by including the number in your branch name, you won't have to remember the issue number when writing the description -- it will be right there! :) 
+- Including the issue number will help when opening a pull request. Pull requests must mention the issue number in their description ("`Fixes #XXXX`"). By including the number in your branch name, you won't have to remember the issue number when writing the description -- it will be right there! :) 
+
     ![image](https://github.com/user-attachments/assets/eeb5b07f-8e25-45e6-9774-da83bc9a29cf)
 
 ### 1.2 Making good commits
