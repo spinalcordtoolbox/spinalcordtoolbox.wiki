@@ -80,7 +80,7 @@ To do this manually, you can install `flake8` on your system, then run `flake8` 
 
 #### 1.2.4 Writing good commit messages
 
-- **Line length**: There are many recommendations for how long a commit message should be. SCT prioritizes how commits should look on GitHub, so please limit the "commit message" to 70 characters, and the "extended commit message" to 110 characters.
+- **Line length**: There are many recommendations for how long a commit message should be. SCT prioritizes how commits should look on GitHub, so please limit the "commit message" to 70 characters, and the "extended commit message" to 110 characters. Doing so will prevent commits from exceeding GitHub's own line length limits on the GitHub webpage.
 - **Filename**: (Optional) If you append the filename to the start of your commit message (e.g. "`studies.rst`: Blah blah..."), it can help make it easier to skim through large PRs and find the commits that affect specific files. 
 - **Imperative mood**: Please use the English grammar technique "imperative mood". This means using words like "Add types to..." and "Fix bug in..." rather than "Added types to..." or "Fixed bug in...".
 - **Extended commit message**: Please use the extra room in a commit message to add extra details to a commit. This could include any information that is not included in the code itself, for example: Reasons why you made a specific change, alternatives you considered, anything you're unsure of, notes and details.
