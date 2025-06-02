@@ -22,7 +22,7 @@ This guide is broken down into the following sections:
 > 2. [**Pull requests**](#part-2-pull-requests)
 >    - 2.1 [Picking a title](#21-picking-a-title)
 >    - 2.2 [Writing a good description](#22-writing-a-good-description)
->    - 2.3 [Adding proper labels](#23-adding-proper-labels)
+>    - 2.3 [Filling out the PR sidebar (labels, milestone, reviewers)](#23-filling-the-pr-sidebar)
 >    - 2.4 [Checking the automated tests](#24-checking-the-automated-tests)
 
 We appreciate your time and care in reading these points! They help to save time, avoid unnecessary corrections, and make everyone's life a little easier. :slightly_smiling_face: 
@@ -161,16 +161,58 @@ PR descriptions should generally provide the following information:
 - **How to test the PR:** If the bug requires sample data and commands in order to reproduce the bug, provide those as well. If you have written a test for the PR, make sure that it fails (without your fix) but passes (with your fix), so that reviewers can see the difference in behavior.
 - **Related issues/PRs**: This is very important. At the bare minimum, please add a "Fixes Issue #1234" at the bottom of the PR description. 
  
-### 2.3 Adding proper labels
+### 2.3 Filling the PR Sidebar
 
-PRs should at minimum have 2 different labels:
+Once the PR title and description are written, you should make sure to also fill out the sidebar on the PR.
 
-- **Category:** This includes the "dark purple" labels such as Feature, Enhancement, Bug, CI, and Installation. 
-- **Context:** This includes the "light purple" labels, which cover all of the different SCT scripts (`sct_deepseg`, `sct_label_vertebrae`, etc.) as well as the API functions.
+#### 2.3.1 Reviewers
+
+Reviewers indicate who is expected to provide feedback on the pull request. Review requests also help when tracking your global contributions, as all PRs with requested reviews will show here: https://github.com/pulls/review-requested
+
+Feel free to request a review from both @joshuacwnewton and @mguaypaq.
+
+![image](https://github.com/user-attachments/assets/6a808997-e6bb-4338-91de-03288e6aba99)
+
+#### 2.3.2 Assignees
+
+Assignees indicate who is responsible for updating the pull request in response to feedback. Assignment also helps when tracking your global contributions, as all assigned PRs will show here: https://github.com/pulls/assigned
+
+Please assign yourself. However, if you are busy, please let us know and we will assign someone else.
+
+![image](https://github.com/user-attachments/assets/f2717090-2164-4c12-ba67-e71e05d3a380)
+
+
+#### 2.3.3 Labels
+
+PRs should include the following labels:
+
+- **EXACTLY ONE** "dark purple" label such as Feature, Enhancement, Bug, CI, and Installation. (This will be used to assign a category to the pull request in the Changelog.)
+- **ONE OR MORE** "light purple" labels, which cover all of the different SCT scripts (`sct_deepseg`, `sct_label_vertebrae`, etc.) as well as the API functions.
+
+![labels](https://github.com/user-attachments/assets/530578ed-aab8-4b76-bbcc-c6d247038aa1)
 
 Optionally, you can also include other labels such as `user-requested` (for issues reported on the SCT forum), `upstream` (for issues that stem from one of SCT's dependencies), or `OS: macOS/Ubuntu/Windows` (for issues that affect a specific OS).
 
-![image](https://github.com/user-attachments/assets/ee2ed1d2-e5aa-4a74-a21e-b44380660f24)
+![image](https://github.com/user-attachments/assets/21d83853-7dc2-4986-8588-a382fa3d3a43)
+
+#### 2.3.4 Milestone
+
+Typically, there will be 1-2 numbered milestones (e.g. 7.0, 7.1, 7.2, etc.) available to choose form. Choose the numbered milestone that is closest to today's date.
+
+Alternatively, in some cases, you may want to choose a "special" milestone:
+
+- [**Sub PR**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/milestone/60): Use this milestone for PRs that got merged into another PR.
+- [**Closed PR**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/milestone/61): Use this milestone is for PRs that were never merged to master.
+
+Assigning either of these milestones will help to avoid having the PR show up in the list of "PRs with no milestones", saving some work when creating a release.
+
+![image](https://github.com/user-attachments/assets/6fb59b33-0a1d-4d7a-a142-b9024213631b)
+
+#### 2.3.5 Development
+
+Make sure that your PR closes an issue. If there is no issue to close, then that is OK, but in the future please try to remember to open an issue before opening a PR.
+
+![image](https://github.com/user-attachments/assets/c61b815b-fe62-4672-95ab-4a5b058aedb0)
 
 ### 2.4 Checking the automated tests
 
