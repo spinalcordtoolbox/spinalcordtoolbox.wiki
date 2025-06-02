@@ -56,9 +56,9 @@ Below are some guidelines that will help create easy-to-review commits.
 
 #### 1.2.1 Atomic commits
 
-Please make sure to write small, atomic commits. This means that each commit should contain only a single focused change, so that each commit can be read individually (one by one) to understand the pull request 
+Please make sure to write small, atomic commits. This means that each commit should serve a single purpose (i.e. a collection of closely-related changes). This allows reviewers to read each commit individually (one by one) to understand the pull request.
 
-If you have made several changes and forgot to commit them one by one, please use your IDE's "partial commit" tools. For example, in PyCharm, you can open a file's "diff" and [unselect changes](https://www.jetbrains.com/guide/tips/partial-commit/). This will allow you to split your changes up into several small commits.
+If you have made several unrelated changes and forgot to split them up into multiple commits, please use your IDE's "partial commit" tools. For example, in PyCharm, you can open a file's "diff" and [unselect changes](https://www.jetbrains.com/guide/tips/partial-commit/). This will allow you to select individual lines of code to combine into several small commits.
 
 ![image](https://github.com/user-attachments/assets/233609fa-f740-4863-a7a2-de5ef516fe59)
 
