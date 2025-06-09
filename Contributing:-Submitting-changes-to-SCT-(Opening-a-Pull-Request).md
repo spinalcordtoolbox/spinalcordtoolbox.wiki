@@ -72,7 +72,7 @@ It can be tempting to "clean up" the code that is nearby the code you are changi
 
 #### 1.2.3 Linting your code _before_ pushing it
 
-SCT's pull requests run a "linting" style check on your code after the commits are submitted. If you want to avoid potential errors on your pull request, you can apply the same check locally, and fix errors before they are sumitted.
+SCT's pull requests run a "linting" style check on your code after the commits are submitted. If you want to avoid potential errors on your pull request, you can apply the same check locally, and fix errors before they are submitted.
 
 To do this manually, you can install `flake8` on your system, then run `flake8` in the SCT repository. If you want to run this check automatically every time you commit, please follow [this guide](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Contributing%3A-Installing-SCT-for-development#step-5-linting-automatically).
 
