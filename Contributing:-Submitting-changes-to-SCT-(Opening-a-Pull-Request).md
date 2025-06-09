@@ -222,7 +222,15 @@ Once you have all of the details ready, you can open your PR. However, after you
 
 Once you know what the issue is, please try to fix it on your own if you can, that way you save reviewers some time and effort. 
 
-If you need some time to fix the issue, and wish to temporarily delay any reviews, please mark your PR as "Draft":
+If you really get stuck, then that's okay. Just review your own PR asking for help, and one of the reviewers will provide guidance on how to fix the issue. You can review your own PR by going to the "Files Changed" tab on your PR, then selecting the relevant file and clicking the :speech_balloon: button. Then, once you've written your comment, click "Add single comment".
+
+![image](https://github.com/user-attachments/assets/a9ebd26e-67fa-495d-8696-f5e62de154f9)
+
+![image](https://github.com/user-attachments/assets/a4eca958-d17c-45a0-b60b-a6fd33801f11)
+
+#### Draft PRs
+
+If you need some extra time to fix the issues, and wish to temporarily delay any reviews, please mark your PR as "Draft":
 
 ![image](https://github.com/user-attachments/assets/d345c907-975d-4a9e-953a-9073635cebaa)
 
