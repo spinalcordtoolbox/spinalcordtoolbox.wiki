@@ -117,7 +117,7 @@ NeuroPoly will occasionally amend existing versions of SCT if issues occur that 
 
 ## Developer guide: Backporting documentation changes
 
-Backporting documentation changes is very simple: Just update the [`stable` documentation branch](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Websites:-spinalcordtoolbox.com) like you would a normal branch, and the changes will go live immediately.
+Backporting documentation changes is very simple: Just update the [`stable` documentation branch](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Websites:-spinalcordtoolbox.com#updating-the-stable-branch) like you would a normal branch, and the changes will go live immediately.
 
 (There is no need to remake any releases just to fix the current documentation.)
 
