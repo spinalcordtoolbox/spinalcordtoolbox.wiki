@@ -186,7 +186,11 @@ Once this note is added, you're done! :smile:
 
 ----
 
-## Developer guide: Backporting
+## Developer guide: Backporting documentation changes
+
+It is much easier to backport documentation changes, since SCT maintains [a `stable` documentation branch](https://github.com/spinalcordtoolbox/spinalcordtoolbox/wiki/Websites:-spinalcordtoolbox.com) that is easy to update in between releases. (There is no need to remake the release just to fix the documentation.)
+
+## Developer guide: Backporting code changes
 
 The following sections describe the developer steps for backporting a bugfix to an older version of SCT.
 
