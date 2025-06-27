@@ -66,7 +66,12 @@ If you have made several unrelated changes and forgot to split them up into mult
 
 "Noise" changes are changes that distract from the main goal of the pull request. For example, if an empty new line is added or removed, there will be an extra "diff" in the pull request window.
 
-It is generally good practice to skim through the diff of your PR every time you push a new change, and ask yourself "Did I mean to make all of these changes? Are all of these changes suitable to be looked at by a reviewer?" If there are unrelated changes, then the reviewer will have to spend more time reviewing your PR and spending more time/energy thinking about the changes. It is usually better to try keep the diff smaller and simpler when possible.
+To catch these noise changes, you should do a quick self-review of your own PR every time you push new changes. You should ask yourself: 
+
+- Did I mean to make all of these changes? 
+- Are all of these changes suitable to be looked at by a reviewer?
+
+If there are noise changes in your PR, then the reviewer will have to spend more time reviewing your PR and spend more time/energy thinking about the changes. So, it is usually better to try keep the diff small and simple when possible.
 
 ![image](https://github.com/user-attachments/assets/8697e9ff-6243-4a77-b478-6263ffdcf6c8)
 
