@@ -59,16 +59,18 @@ See: https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4795
 
 ### Step 1a: Proofreading the newest PRs
 
-Look over the [PRs since the last release date](https://github.com/neuropoly/spinalcordtoolbox/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2021-09-27) and check to see that they match the criteria listed below:
+First, make sure all of the most recent PRs are associated with the upcoming release's milestone. You can do this using the following search filter: [**PRs with no milestone**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/pulls?q=is%3Apr+no%3Amilestone)):
 
-1. **Milestones**: Make sure that all relevant PRs are tagged with a milestone for the upcoming release. 
-    - Milestones are used to indicate which PRs should be included in the changelog. 
-    - Currently, we number our releases using X.Y minor releases (i.e. "6.7"). 
-    - SCT does not currently release patch versions. This is done partially because we currently have no way to upgrade an existing installation (rendering patches equivalent to minor releases), and partially because the size of our development team does not allow us to be agile enough to release quick patches.
-2. **Labels**: Make sure that each PR is tagged with the necessary labels.
+- Milestones are used to indicate which PRs should be included in `CHANGES.md` (auto-generated using the `neuropoly-changelog` Python package). 
+- Currently, we number our releases using X.Y minor releases (i.e. "6.7"). 
+- SCT does not currently release patch versions. This is done partially because we currently have no way to upgrade an existing installation (rendering patches equivalent to minor releases), and partially because the size of our development team does not allow us to be agile enough to release quick patches.
+
+Once all PRs have an associated milestone, make sure that all of the PRs for the current milestone follow these requirements:
+
+1. **Labels**: Make sure that each PR is tagged with the necessary labels.
     - Each pull request should have one dark-purple label, which is used to group PRs into categories (feature, bug, enhancement, etc.).
     - Each pull request should also have one or more light-purple labels corresponding to the area of the codebase that the changes affect.
-3. **Titles**: Make sure that PR titles are informative, and that they don't contain any redundant info (SCT function names, periods, etc.).
+2. **Titles**: Make sure that PR titles are informative, and that they don't contain any redundant info (SCT function names, periods, etc.).
     - For example, a PR titled "Add `single` method to sct_compute_snr." that is also tagged with the "`sct_compute_snr`" label will come out looking like this in the changelog: 
 
       ```
