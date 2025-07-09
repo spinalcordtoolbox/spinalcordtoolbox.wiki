@@ -59,7 +59,7 @@ See: https://github.com/spinalcordtoolbox/spinalcordtoolbox/issues/4795
 
 ### Step 1a: Proofreading the newest PRs
 
-First, make sure all of the most recent PRs are associated with the upcoming release's milestone. You can do this using the following search filter: [**PRs with no milestone**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/pulls?q=is%3Apr+no%3Amilestone)):
+First, make sure all of the most recent PRs are associated with the upcoming release's milestone. You can find PRs missing a milestone by using the following search filter: [**PRs with no milestone**](https://github.com/spinalcordtoolbox/spinalcordtoolbox/pulls?q=is%3Apr+no%3Amilestone):
 
 - Milestones are used to indicate which PRs should be included in `CHANGES.md` (auto-generated using the `neuropoly-changelog` Python package). 
 - Currently, we number our releases using X.Y minor releases (i.e. "6.7"). 
