@@ -1,6 +1,6 @@
 # Release timing
 
-## Tri-annual releases
+## 2-3 releases per year
 
 We try to make at least 2 releases of Spinal Cord Toolbox each year. We should always plan at least:
 
