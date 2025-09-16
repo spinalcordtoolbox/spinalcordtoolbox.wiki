@@ -32,7 +32,13 @@ This will install the necessary dependencies for running GPU inference for `ivad
 
 ### Step 2b: Installing CuPy (Optional)
 
-> (Note that CPU inference for the contrast agnostic model is relatively quick, so you may wish to skip this step.) 
+If you are using the newest version of SCT, you can skip this step.
+
+If you are using an older version of SCT that relies on the MONAI-based version of the contrast agnostic model, follow this step. _(Note that CPU inference for the contrast agnostic model is relatively quick even without CuPy, so you may wish to skip this step anyway.)_
+
+<details>
+
+> 
 
 MONAI requires that CuPy be installed, and CuPy has several packages depending on which version of CUDA is installed on your machine. 
 
@@ -55,6 +61,8 @@ To install the extra package into the SCT environment, run:
 ```bash
 ./python/envs/venv_sct/bin/pip install cupy-cuda12x  # replace with the version for your system
 ```
+
+</details>
 
 ## Step 3: Verify that SCT can access the GPUs
 
