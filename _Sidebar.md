@@ -26,6 +26,7 @@
     * [Building the documentation](./Documentation%3A-Building-the-documentation)
     * [Creating video tutorials](./Documentation%3A-Creating-video-tutorials)
     * [Monitoring SCT citations (studies.rst)](./Documentation%3A-Monitoring-SCT-citations-(studies.rst))
+    * [SCT Course Email Template](./Documentation%3A-SCT-Course-Email-Template)
     * [Sourceforge](./Documentation%3A-Sourceforge)
   * [Testing](./Testing)
     * [CI (GitHub Actions)](./Testing%3A-CI-(GitHub-Actions))
