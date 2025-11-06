@@ -176,7 +176,7 @@ Reviewers indicate who is expected to provide feedback on the pull request. Revi
 
 Feel free to request a review from both @joshuacwnewton and @mguaypaq.
 
-![image](https://github.com/user-attachments/assets/6a808997-e6bb-4338-91de-03288e6aba99)
+<img width="313" height="211" alt="image" src="https://github.com/user-attachments/assets/8f69d86d-089e-47e1-92b0-7b3f3a61be52" />
 
 #### 2.3.2 Assignees
 
