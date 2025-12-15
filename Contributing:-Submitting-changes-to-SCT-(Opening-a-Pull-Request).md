@@ -24,6 +24,7 @@ This guide is broken down into the following sections:
 >    - 2.2 [Writing a good description](#22-writing-a-good-description)
 >    - 2.3 [Filling out the PR sidebar (labels, milestone, reviewers)](#23-filling-the-pr-sidebar)
 >    - 2.4 [Checking the automated tests](#24-checking-the-automated-tests)
+>    - 2.5 [Responding to feedback](#25-responding-to-feedback)
 
 We appreciate your time and care in reading these points! They help to save time, avoid unnecessary corrections, and make everyone's life a little easier. :slightly_smiling_face: 
 
@@ -240,3 +241,22 @@ If you need some extra time to fix the issues, and wish to temporarily delay any
 ![image](https://github.com/user-attachments/assets/d345c907-975d-4a9e-953a-9073635cebaa)
 
 This will signal to reviewers that your PR is not yet ready for review.
+
+### 2.5 Responding to Feedback
+
+Once you have requested a review and a reviewer has given some feedback, please address each piece of feedback by either pushing a new commit (one per conversation), or by discussing the feedback with the reviewer if you have questions/concerns/etc.
+
+After you push fixes, it is good etiquette to leave a note for the reviewer:
+
+- Scroll down to the bottom of your PR, then copy the link to one of your commits.
+
+  <img width="319" height="226" alt="image" src="https://github.com/user-attachments/assets/a3e29660-30e3-41db-819f-c914f2be80f5" />
+
+- Find the conversation with the feedback associated with that commit.
+- Comment "Addressed by <LINK>" and paste the link to your commit.
+- Mark the conversation as resolved.
+
+  <img width="545" height="335" alt="image" src="https://github.com/user-attachments/assets/119d0d08-10cf-41cd-b00e-42f0b669fc49" />
+
+This helps the reviewer understand which conversations have been addressed, and which conversations have not been done yet. It also helps the reviewer find the commits for each conversation.
+
