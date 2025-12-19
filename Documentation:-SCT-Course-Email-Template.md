@@ -86,6 +86,24 @@ Julien
 
 </details>
 
+
+<details> 
+<summary> Follow-up email (recordings + certificate) </summary>
+
+Dear all,
+
+Thank you for attending the SCT course 20XX.
+
+The recordings have been uploaded to the [Spinal Cord Toolbox YouTube channel](https://www.youtube.com/@sctspinalcordtoolbox4189). 
+
+For those who need a certificate of attendance, please fill this [Google Form](FORM LINK), and we will respond with a signed certificate.
+
+Best,
+
+Julien, on behalf of the SCT team
+
+</details>
+
 ## Previous year's emails
 
 ### 2025
@@ -171,6 +189,23 @@ Looking forward to seeing you all next week!
 
 Julien
 ```
+
+</details>
+
+<details> 
+<summary> Follow-up email (recordings + certificate) </summary>
+
+Dear all,
+
+Thank you for attending the SCT course 2025.
+
+The recordings have been uploaded to the [Spinal Cord Toolbox YouTube channel](https://www.youtube.com/@sctspinalcordtoolbox4189). 
+
+For those who need a certificate of attendance, please fill this [Google Form](https://forms.gle/GRUu4wvr61U89S7y6), and we will respond with a signed certificate.
+
+Best,
+
+Julien, on behalf of the SCT team
 
 </details>
 
@@ -267,5 +302,23 @@ Looking forward to seeing you all next week!
 
 Julien
 ```
+
+</details>
+
+
+<details> 
+<summary> Follow-up email (recordings + certificate) </summary>
+
+Dear all,
+
+Thank you for attending the SCT course 2024.
+
+The recordings will soon be uploaded to the [Spinal Cord Toolbox YouTube channel](https://www.youtube.com/@sctspinalcordtoolbox4189). We will send an email to all participants once it is available.
+
+For those who need a certificate of attendance, please fill this [Google Form](https://forms.gle/6n16r3pzhoq7tPSp7), and we will respond with a signed certificate.
+
+Best,
+
+Julien, on behalf of the SCT team
 
 </details>
