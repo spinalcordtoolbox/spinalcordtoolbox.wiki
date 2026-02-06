@@ -13,6 +13,15 @@ NeuroPoly will occasionally amend existing versions of SCT if issues occur that 
 >
 > As a result, NeuroPoly has decided to update all older versions of SCT to use "Miniforge" instead of "Miniconda", as well as banning the Anaconda `defaults` channel, in order to address potential licensing issues stemming from the use of Anaconda packages. 
 
+## 7.2
+
+> - **2025-12-05**: Initial release.
+> - **2025-02-06**: Bump version of `totalspineseg` package to avoid installation crash for Apptainer installation. ([#5158](https://github.com/spinalcordtoolbox/spinalcordtoolbox/pull/5158))
+
+## 7.1
+
+> - **2025-08-19**: Initial release.
+
 ## 7.0
 
 > - **2025-04-24**: Initial release.
