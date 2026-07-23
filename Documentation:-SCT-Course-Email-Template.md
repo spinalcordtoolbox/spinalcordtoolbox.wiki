@@ -5,19 +5,19 @@
 <details> 
 <summary> First announcement email (1 month before) </summary>
 
-```
-## [SCT] - Spinal Cord Toolbox course ➤ December XXX 20XX
+```markdown
+## [SCT] - Spinal Cord Toolbox course ➤ December <XX> 20<XX>
 
 Dear Spinal Cord MRI community,
 
 We will be offering a free course on the Spinal Cord Toolbox (SCT).
 
-WHEN: December XXX 20XX
+WHEN: December <XX> 20<XX>
 
 WHERE: Virtual (on Zoom)
 
 More details and registration link:
-https://spinalcordmri.org/REPLACE_ME_WITH_LINK
+https://spinalcordmri.org/<XX>
 
 Have a lovely day,
 
@@ -31,19 +31,19 @@ P.S. If you would like to be removed from (or add someone to) this mailing list,
 <details> 
 <summary> Announcement post on forum </summary>
 
-```
-## 📢 Announcement: SCT Course (Dec XXX, 20XX)
+```markdown
+## 📢 Announcement: SCT Course (Dec <XX>, 20<XX>)
 
 Dear Spinal Cord MRI community,
 
 We will be offering a free course on the Spinal Cord Toolbox (SCT).
 
-WHEN: December XXX 20XX
+WHEN: December <XX> 20<XX>
 WHERE: Virtual (on Zoom)
 
 More details and registration link:
 
-https://spinalcordmri.org/REPLACE_ME_WITH_LINK
+https://spinalcordmri.org/<XX>
 
 Have a lovely day,
 Joshua on behalf of the SCT Team
@@ -54,23 +54,23 @@ Joshua on behalf of the SCT Team
 <details> 
 <summary> Second announcement email (1 week before) </summary>
 
-```
-## Preparation for the SCT course on December XXth 20XX
+```markdown
+## Preparation for the SCT course on December <XX> 20<XX>
 
 Dear participants of the SCT course, 
 
-The SCT course will start on December 9th at 10am (Eastern Time Zone UTC-05:00). 
+The SCT course will start on December <XX>th at 10:00AM (Eastern Time Zone UTC-05:00). 
 
 Zoom link:
-https://polymtl-ca.zoom.us/j/87975574519
+https://polymtl-ca.zoom.us/j/<XX>
 
 Agenda:
-https://spinalcordmri.org/REPLACE_ME_WITH_LINK
+https://spinalcordmri.org/<XX>
 
 Course material:
-https://docs.google.com/presentation/d/1uUOpgshwnyC2p8r2GalXlUczQLpX6PfJbtzNELxbqdI
+https://docs.google.com/presentation/d/<XX>
 
-So far, XX people have registered to the event. This is a new world record! 🚀 
+So far, <XX> people have registered to the event. This is a new world record! 🚀 
 
 In preparation for the course, the SCT team would like to ask you to install SCT vX.X in advance. The course will be more efficient and interesting for all of you if we don't need to spend too much time on installing the software. You can find the installation instructions here:
 https://spinalcordtoolbox.com/user_section/installation.html
@@ -90,17 +90,19 @@ Julien
 <details> 
 <summary> Follow-up email (recordings + certificate) </summary>
 
+```markdown
 Dear all,
 
-Thank you for attending the SCT course 20XX.
+Thank you for attending the SCT course 20<XX>.
 
 The recordings have been uploaded to the [Spinal Cord Toolbox YouTube channel](https://www.youtube.com/@sctspinalcordtoolbox4189). 
 
-For those who need a certificate of attendance, please fill this [Google Form](FORM LINK), and we will respond with a signed certificate.
+For those who need a certificate of attendance, please fill this [Google Form]()<XX>, and we will respond with a signed certificate.
 
 Best,
 
 Julien, on behalf of the SCT team
+```
 
 </details>
 
